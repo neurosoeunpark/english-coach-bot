@@ -922,5 +922,27 @@
         "my_line": "I fell behind on my reading goals this month because I was too busy."
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "sent_at": "2026-11-30T09:40:24.659849+00:00",
+    "verbs": [
+      {
+        "verb": "fight off",
+        "meaning_ko": "질병이나 감기를 물리치다",
+        "replaces": "defeat",
+        "nuance_ko": "감기나 피로 같은 보이지 않는 적과 맞서 이겨낼 때 주로 사용하는 자연스러운 표현입니다.",
+        "example": "I drank plenty of warm lemon water to fight off a mild cold yesterday.",
+        "my_line": "I am trying to eat more fruits and vegetables to fight off seasonal sickness this week."
+      },
+      {
+        "verb": "fuel up",
+        "meaning_ko": "에너지를 채우다, 식사로 기력을 충전하다",
+        "replaces": "eat",
+        "nuance_ko": "차에 기름을 넣듯 사람도 본격적인 활동 전에 음식을 먹어 에너지를 보충할 때 캐주얼하게 씁니다.",
+        "example": "We should stop by a nice café to fuel up before our afternoon meeting.",
+        "my_line": "I always need to fuel up with a hearty breakfast before starting my busy workday."
+      }
+    ]
   }
 ]
