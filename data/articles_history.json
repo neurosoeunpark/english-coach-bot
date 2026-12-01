@@ -7070,5 +7070,179 @@
         "Do you think modern technology can help solve the issues of rural depopulation?"
       ]
     }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/cyclists-in-japan-receive-16-000-blue-tickets-in-6-months/YMGMCtxKEfGRjpf-LHhAlA",
+    "title": "Cyclists in Japan Receive 16,000 'Blue Tickets' in 6 Months",
+    "source": "engoo",
+    "published": "2026-11-13",
+    "level": 5,
+    "sent_date": "2026-12-02",
+    "message_id": "1577459545809358964",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "Japan's New Blue Ticket System For Cyclists",
+      "summary_en": "This article covers the introduction of the blue ticket system for cycling violations in Japan and current enforcement trends. It examines how this new system impacts bicycle accident rates and urban traffic safety.",
+      "vocab": [
+        {
+          "word": "violation",
+          "definition_en": "An instance of breaking a law or rule.",
+          "example": "He received a fine for a traffic violation."
+        },
+        {
+          "word": "enforcement",
+          "definition_en": "The act of making sure that people obey a law.",
+          "example": "Police increased the enforcement of cycling rules."
+        },
+        {
+          "word": "offense",
+          "definition_en": "An illegal act or crime.",
+          "example": "Running a red light is a serious offense."
+        },
+        {
+          "word": "fine",
+          "definition_en": "Money that must be paid as punishment.",
+          "example": "She had to pay a heavy fine for speeding."
+        },
+        {
+          "word": "impact",
+          "definition_en": "A powerful effect that something has on a situation.",
+          "example": "The new law had a huge impact on safety."
+        },
+        {
+          "word": "accident rate",
+          "definition_en": "The frequency with which accidents occur.",
+          "example": "The city wants to lower the accident rate."
+        },
+        {
+          "word": "infrastructure",
+          "definition_en": "The basic systems and services that a city needs.",
+          "example": "Better cycling infrastructure is needed in town."
+        }
+      ],
+      "questions": [
+        "How often do you ride a bicycle in your daily life?",
+        "Have you ever broken a traffic rule while riding a bike?",
+        "What do you think about Japan's decision to crack down on cyclists?",
+        "Are bike lanes in your city safe enough for everyday commuters?",
+        "How would stricter police fines change the behavior of local cyclists?"
+      ]
+    }
+  },
+  {
+    "url": "https://en.sedaily.com/business/2026/12/02/korea-links-gpus-supercomputers-on-16tbps-national-ai",
+    "title": "Korea Links GPUs, Supercomputers on 1.6Tbps National AI Highway",
+    "source": "sedaily",
+    "published": "2026-12-02",
+    "level": null,
+    "sent_date": "2026-12-02",
+    "message_id": "1577459550892859535",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "Korea Builds National AI Highway",
+      "summary_en": "Korea has built a national AI highway connecting supercomputers and GPUs at ultra-high speeds. This infrastructure boosts large-scale data transfer speeds and strengthens national science and technology competitiveness.",
+      "vocab": [
+        {
+          "word": "deploy",
+          "definition_en": "To bring into action or make use of something.",
+          "example": "The lab decided to deploy a new supercomputer."
+        },
+        {
+          "word": "transmission",
+          "definition_en": "The process of sending data or signals across a network.",
+          "example": "Data transmission speeds have increased significantly."
+        },
+        {
+          "word": "infrastructure",
+          "definition_en": "The foundational physical and organizational structures needed for operation.",
+          "example": "Strong digital infrastructure is vital for AI growth."
+        },
+        {
+          "word": "backbone",
+          "definition_en": "The main high-speed network line that connects different systems.",
+          "example": "The network backbone was upgraded last month."
+        },
+        {
+          "word": "utilize",
+          "definition_en": "To make practical and effective use of something.",
+          "example": "We must utilize these resources efficiently."
+        },
+        {
+          "word": "surging",
+          "definition_en": "Increasing very quickly and suddenly.",
+          "example": "There is a surging demand for AI training tools."
+        },
+        {
+          "word": "competitiveness",
+          "definition_en": "The ability to compete successfully against others.",
+          "example": "Tech investments improve national competitiveness."
+        }
+      ],
+      "questions": [
+        "How much do you rely on artificial intelligence tools every day?",
+        "What was the most surprising fact you learned about this network upgrade?",
+        "Why do you think countries are racing to build better supercomputing networks?",
+        "How will faster data speeds change the future of scientific research?",
+        "What potential risks come with relying heavily on national AI highways?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.ted.com/talks/tonya_hicks_the_skilled_workers_that_the_economy_is_overlooking",
+    "title": "The skilled workers that the economy is overlooking",
+    "source": "ted",
+    "published": "2026-11-24",
+    "level": null,
+    "sent_date": "2026-12-02",
+    "message_id": "1577459556362227824",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "The Skilled Workers Our Economy Overlooks",
+      "summary_en": "This talk highlights how skilled trade workers have been overlooked by the economy. It emphasizes that current labor shortages present a crucial window to rethink workforce training for the future.",
+      "vocab": [
+        {
+          "word": "overlook",
+          "definition_en": "To fail to notice or consider something important.",
+          "example": "We should not overlook the value of trade jobs."
+        },
+        {
+          "word": "shortage",
+          "definition_en": "A state in which there is not enough of something.",
+          "example": "The construction sector is facing a severe labor shortage."
+        },
+        {
+          "word": "assumption",
+          "definition_en": "A belief that something is true without proof.",
+          "example": "She had to fight gender assumptions in her career."
+        },
+        {
+          "word": "contractor",
+          "definition_en": "A person or company that undertakes a contract to provide materials or labor.",
+          "example": "He runs his own electrical contracting business."
+        },
+        {
+          "word": "workforce",
+          "definition_en": "The people engaged in or available for work.",
+          "example": "The modern workforce is changing rapidly."
+        },
+        {
+          "word": "crucial",
+          "definition_en": "Extremely important or decisive.",
+          "example": "Training young workers is a crucial step."
+        },
+        {
+          "word": "trade",
+          "definition_en": "A skilled job, typically one requiring manual skills and special training.",
+          "example": "More students are choosing to learn a trade."
+        }
+      ],
+      "questions": [
+        "What jobs are generally considered prestigious in your country?",
+        "Have you ever considered learning a skilled trade like electrical work?",
+        "Why do you think society often overlooks manual labor jobs?",
+        "How can schools better prepare students for careers in skilled trades?",
+        "What changes are needed to make technical industries more inclusive for everyone?"
+      ]
+    }
   }
 ]
