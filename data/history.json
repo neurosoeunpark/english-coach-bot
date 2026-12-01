@@ -944,5 +944,27 @@
         "my_line": "I always need to fuel up with a hearty breakfast before starting my busy workday."
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "sent_at": "2026-12-01T09:40:27.092692+00:00",
+    "verbs": [
+      {
+        "verb": "burn out",
+        "meaning_ko": "지치다, 번아웃되다",
+        "replaces": "get exhausted",
+        "nuance_ko": "과도한 업무나 스트레스로 인해 에너지가 완전히 소모되어 무기력해질 때 원어민들이 가장 많이 쓰는 표현입니다.",
+        "example": "If you work too many hours without a break, you will quickly burn out.",
+        "my_line": "I felt like I was going to burn out after working on that huge project all week."
+      },
+      {
+        "verb": "bottle up",
+        "meaning_ko": "감정을 억누르다, 숨기다",
+        "replaces": "hide emotions",
+        "nuance_ko": "화나 슬픔 같은 감정을 겉으로 드러내지 않고 마음속에 꾹꾹 담아두는 모습을 시각적으로 표현할 때 씁니다.",
+        "example": "It is never a good idea to bottle up your stress for too long.",
+        "my_line": "Instead of bottling up my frustrations, I tried to talk openly with my close friend."
+      }
+    ]
   }
 ]
