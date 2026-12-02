@@ -7244,5 +7244,179 @@
         "What changes are needed to make technical industries more inclusive for everyone?"
       ]
     }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/worlds-most-common-passwords-revealed/xakk8uUUEfGLaqNRhqJJoA",
+    "title": "World's Most Common Passwords Revealed",
+    "source": "engoo",
+    "published": "2026-12-01",
+    "level": 7,
+    "sent_date": "2026-12-03",
+    "message_id": "1577821964238725161",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "World's Most Common Passwords",
+      "summary_en": "The article reports on the passwords most frequently used worldwide and examines habits across different countries. It also offers tips for creating stronger, more secure passwords.",
+      "vocab": [
+        {
+          "word": "common",
+          "definition_en": "frequently occurring or widely used",
+          "example": "123456 is a common password worldwide."
+        },
+        {
+          "word": "habit",
+          "definition_en": "regular practice or routine behavior",
+          "example": "Password habits differ between cultures."
+        },
+        {
+          "word": "stronger",
+          "definition_en": "more resistant to attack or failure",
+          "example": "Use a stronger password with symbols."
+        },
+        {
+          "word": "security",
+          "definition_en": "protection against danger or unauthorized access",
+          "example": "Password security is essential online."
+        },
+        {
+          "word": "tip",
+          "definition_en": "a piece of practical advice",
+          "example": "Here’s a tip for remembering passwords."
+        },
+        {
+          "word": "unique",
+          "definition_en": "one of a kind; not duplicated",
+          "example": "Create a unique password for each site."
+        },
+        {
+          "word": "vulnerable",
+          "definition_en": "easily harmed or attacked",
+          "example": "Simple passwords make accounts vulnerable."
+        }
+      ],
+      "questions": [
+        "What password do you think is too easy to guess?",
+        "How often do you change your online passwords?",
+        "Do you use the same password for multiple apps? Why?",
+        "What tips would you give friends to improve password security?",
+        "Do you think strong passwords can fully protect personal data?"
+      ]
+    }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/think-youre-a-perfectionist-youre-probably-right/reNAXOhBEfGw6GNU4s0Diw",
+    "title": "Think You're a Perfectionist? You're Probably Right!",
+    "source": "engoo",
+    "published": "2026-11-26",
+    "level": 7,
+    "sent_date": "2026-12-03",
+    "message_id": "1577821969334665267",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "The Benefits and Drawbacks of Perfectionism",
+      "summary_en": "The piece defines perfectionism and reviews research on self‑identified perfectionists, highlighting both advantages and disadvantages. It helps readers understand how perfectionism can affect everyday life.",
+      "vocab": [
+        {
+          "word": "perfectionist",
+          "definition_en": "someone who strives for flawlessness",
+          "example": "She is a true perfectionist in her work."
+        },
+        {
+          "word": "drawback",
+          "definition_en": "a negative aspect or disadvantage",
+          "example": "One drawback of perfectionism is stress."
+        },
+        {
+          "word": "benefit",
+          "definition_en": "an advantage or positive effect",
+          "example": "Attention to detail is a benefit of perfectionism."
+        },
+        {
+          "word": "self‑identified",
+          "definition_en": "describing oneself as something",
+          "example": "He is self‑identified as a perfectionist."
+        },
+        {
+          "word": "research",
+          "definition_en": "systematic investigation to discover facts",
+          "example": "Recent research links perfectionism to anxiety."
+        },
+        {
+          "word": "habit",
+          "definition_en": "a regular practice or routine",
+          "example": "Perfectionist habits can be hard to break."
+        },
+        {
+          "word": "balance",
+          "definition_en": "a state of equilibrium between opposing forces",
+          "example": "Finding a balance prevents burnout."
+        }
+      ],
+      "questions": [
+        "Do you consider yourself a perfectionist? Why or why not?",
+        "What situations make your perfectionist side appear?",
+        "How can perfectionism help you achieve goals?",
+        "What negative effects have you experienced from being too perfect?",
+        "How might you keep a healthy balance between quality and stress?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.ted.com/talks/geoffrey_hinton_the_godfather_of_ai_on_the_risks_that_worry_him_most",
+    "title": "The \"godfather of AI\" on the risks that worry him most",
+    "source": "ted",
+    "published": "2026-11-18",
+    "level": null,
+    "sent_date": "2026-12-03",
+    "message_id": "1577821974682402877",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "Hinton Discusses AI Risks and Future Outlook",
+      "summary_en": "Geoffrey Hinton, a pioneer of neural networks, warns about the biggest risks of today’s AI and shares his vision of an ideal future, including advice for super‑intelligent systems. The conversation is presented as an interview.",
+      "vocab": [
+        {
+          "word": "risk",
+          "definition_en": "the possibility of loss or harm",
+          "example": "AI poses several societal risks."
+        },
+        {
+          "word": "pioneer",
+          "definition_en": "a person who is among the first to explore",
+          "example": "Hinton is a pioneer of deep learning."
+        },
+        {
+          "word": "neural network",
+          "definition_en": "computing system modeled after the brain",
+          "example": "Neural networks power modern chatbots."
+        },
+        {
+          "word": "super‑intelligent",
+          "definition_en": "extremely advanced intelligence beyond humans",
+          "example": "Super‑intelligent AI could reshape economies."
+        },
+        {
+          "word": "advice",
+          "definition_en": "guidance or recommendation",
+          "example": "He gives advice on AI safety."
+        },
+        {
+          "word": "scenario",
+          "definition_en": "a possible future situation",
+          "example": "One scenario involves AI misuse."
+        },
+        {
+          "word": "ethical",
+          "definition_en": "relating to moral principles",
+          "example": "Ethical AI development is crucial."
+        }
+      ],
+      "questions": [
+        "What AI risks mentioned by Hinton concern you most?",
+        "How do you think society should handle super‑intelligent AI?",
+        "Do you believe AI can ever have subjective experience?",
+        "What positive outcomes could arise from safe AI development?",
+        "Which rule would you give to a future super‑intelligent AI?"
+      ]
+    }
   }
 ]
