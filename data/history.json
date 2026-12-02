@@ -966,5 +966,27 @@
         "my_line": "Instead of bottling up my frustrations, I tried to talk openly with my close friend."
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "sent_at": "2026-12-02T09:40:26.712151+00:00",
+    "verbs": [
+      {
+        "verb": "pencil in",
+        "meaning_ko": "잠정적으로 일정을 잡다",
+        "replaces": "schedule",
+        "nuance_ko": "확정되지 않은 약속이나 일정을 가볍게 잡을 때 자주 사용하는 표현입니다.",
+        "example": "Let us pencil in our next meeting for Thursday afternoon just in case.",
+        "my_line": "I need to pencil in some time for my English study this weekend."
+      },
+      {
+        "verb": "clear out",
+        "meaning_ko": "비우다, 치우다",
+        "replaces": "empty",
+        "nuance_ko": "서랍이나 방, 일정 등 가득 찬 공간을 깨끗하게 비워낼 때 주로 씁니다.",
+        "example": "I plan to clear out my inbox before I leave the office today.",
+        "my_line": "I will clear out my schedule on Friday morning to focus on the project."
+      }
+    ]
   }
 ]
