@@ -7418,5 +7418,179 @@
         "Which rule would you give to a future super‑intelligent AI?"
       ]
     }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/nvidia-investigates-ceos-affair-with-alleged-chinese-spy/nPN0Tt3MEfGbgJ_xVARFcw",
+    "title": "Nvidia Investigates CEO's Affair with Alleged Chinese Spy",
+    "source": "engoo",
+    "published": "2026-11-11",
+    "level": 9,
+    "sent_date": "2026-12-04",
+    "message_id": "1578184328888713257",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "Nvidia CEO Investigated Over Alleged Spy Affair",
+      "summary_en": "Nvidia is currently investigating its CEO following reports of an affair with an alleged Chinese spy. This case is gaining major attention for its potential impact on national security and business operations.",
+      "vocab": [
+        {
+          "word": "investigate",
+          "definition_en": "To examine a crime, problem, or statement to discover the truth.",
+          "example": "The company decided to investigate the serious security breach."
+        },
+        {
+          "word": "alleged",
+          "definition_en": "Said to have happened or been done, but not yet proven.",
+          "example": "The alleged spy denied all accusations against her."
+        },
+        {
+          "word": "national security",
+          "definition_en": "The safety and defense of a nation against foreign threats.",
+          "example": "Tech leaks can sometimes pose a threat to national security."
+        },
+        {
+          "word": "impact",
+          "definition_en": "A powerful effect that something has on a situation.",
+          "example": "The scandal could have a huge impact on the stock price."
+        },
+        {
+          "word": "rumor",
+          "definition_en": "A currently circulating story or report of uncertain truth.",
+          "example": "They tried to stop the rumor from spreading online."
+        },
+        {
+          "word": "confidential",
+          "definition_en": "Kept secret, especially in a professional or official context.",
+          "example": "He had access to highly confidential business documents."
+        },
+        {
+          "word": "consequence",
+          "definition_en": "A result or effect of an action or condition.",
+          "example": "Every major corporate decision carries serious consequences."
+        }
+      ],
+      "questions": [
+        "Have you heard about any shocking corporate news stories recently?",
+        "Why do you think high-profile CEOs are often targeted by foreign spies?",
+        "How much should a CEO's personal life affect their role in a company?",
+        "What kind of security measures should tech giants take to protect secrets?",
+        "If you were on the board, would you demand the CEO's resignation immediately?"
+      ]
+    }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/many-us-teens-are-better-with-money-than-parents/dp2wuOKxEfGEp3OmbMsZCw",
+    "title": "Many US Teens Are Better with Money than Parents",
+    "source": "engoo",
+    "published": "2026-11-25",
+    "level": 6,
+    "sent_date": "2026-12-04",
+    "message_id": "1578184335323046131",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "US Teens Outperforming Parents in Financial Management",
+      "summary_en": "A recent survey reveals that many US teenagers excel at earning, saving, and managing money compared to their parents. They are learning personal finance early through digital tools and education.",
+      "vocab": [
+        {
+          "word": "manage money",
+          "definition_en": "To handle financial resources effectively through budgeting and saving.",
+          "example": "Teens today are learning how to manage money from YouTube."
+        },
+        {
+          "word": "surpass",
+          "definition_en": "To be better or greater than someone or something else.",
+          "example": "These young investors might soon surpass their parents in wealth."
+        },
+        {
+          "word": "budget",
+          "definition_en": "An estimate of income and expenditure for a set period.",
+          "example": "Creating a monthly budget helps you save more money."
+        },
+        {
+          "word": "financial literacy",
+          "definition_en": "The ability to understand and effectively use various financial skills.",
+          "example": "Schools should teach practical financial literacy to all students."
+        },
+        {
+          "word": "side hustle",
+          "definition_en": "A job taken in addition to one's primary employment for extra income.",
+          "example": "Many modern teenagers start a digital side hustle online."
+        },
+        {
+          "word": "save up",
+          "definition_en": "To accumulate money over time for a specific purpose.",
+          "example": "She decided to save up for her college tuition."
+        },
+        {
+          "word": "independent",
+          "definition_en": "Free from outside control or not needing financial support.",
+          "example": "Learning about finance helps young adults become independent."
+        }
+      ],
+      "questions": [
+        "Were you good at saving money when you were a teenager?",
+        "How did you learn about managing money while growing up?",
+        "Why do you think today's teenagers are becoming more financially savvy?",
+        "Do you think schools should make financial literacy a mandatory subject?",
+        "What is the best way for young people to start building wealth early?"
+      ]
+    }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/ichiran-releases-at-home-ramen-booth/c_GUMOH2EfGkwLO0KslOvA",
+    "title": "Ichiran Releases At-Home Ramen Booth",
+    "source": "engoo",
+    "published": "2026-11-20",
+    "level": 6,
+    "sent_date": "2026-12-04",
+    "message_id": "1578184340918112397",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "topic_en": "Ichiran Launches At-Home Ramen Booth Kit",
+      "summary_en": "Famous ramen chain Ichiran has released a miniature booth kit that lets people recreate its unique solo-dining restaurant experience at home. This product helps consumers fully enjoy a private dining atmosphere by themselves.",
+      "vocab": [
+        {
+          "word": "recreate",
+          "definition_en": "To create something again or make it exist in a new way.",
+          "example": "This kit lets you recreate the restaurant feeling at home."
+        },
+        {
+          "word": "private dining",
+          "definition_en": "Eating a meal in a secluded space away from other people.",
+          "example": "Many introverts prefer private dining experiences over noisy restaurants."
+        },
+        {
+          "word": "novelty",
+          "definition_en": "The quality of being new, original, or unusual.",
+          "example": "Buying home ramen booths might just be a passing novelty."
+        },
+        {
+          "word": "authentic",
+          "definition_en": "Of undisputed origin and not a copy; genuine.",
+          "example": "The package promises an authentic Japanese ramen flavor."
+        },
+        {
+          "word": "dine out",
+          "definition_en": "To eat a meal at a restaurant rather than at home.",
+          "example": "We usually dine out on Friday nights with friends."
+        },
+        {
+          "word": "comfort food",
+          "definition_en": "Food that provides consolation or a feeling of well-being.",
+          "example": "Spicy ramen is my ultimate comfort food on rainy days."
+        },
+        {
+          "word": "release",
+          "definition_en": "To make a product available for purchase to the public.",
+          "example": "The restaurant plans to release new merchandise next week."
+        }
+      ],
+      "questions": [
+        "Have you ever eaten at an Ichiran ramen restaurant before?",
+        "What do you think about eating alone in a private booth?",
+        "Would you ever buy a miniature ramen booth kit for your home?",
+        "Why do people love buying special food kits or restaurant merchandise?",
+        "What is your absolute favorite comfort food to eat when staying home?"
+      ]
+    }
   }
 ]
