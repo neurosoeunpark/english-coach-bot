@@ -988,5 +988,27 @@
         "my_line": "I will clear out my schedule on Friday morning to focus on the project."
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "sent_at": "2026-12-03T09:40:24.692714+00:00",
+    "verbs": [
+      {
+        "verb": "hold back",
+        "meaning_ko": "참다, 감정을 억누르다",
+        "replaces": "suppress",
+        "nuance_ko": "눈물이나 감정을 겉으로 드러내지 않고 억지로 참을 때 자연스럽게 쓰입니다.",
+        "example": "I tried hard to hold back my tears during the emotional movie scene.",
+        "my_line": "Sometimes I tend to hold back my true feelings when I am stressed."
+      },
+      {
+        "verb": "grow on",
+        "meaning_ko": "점점 마음에 들다",
+        "replaces": "like",
+        "nuance_ko": "처음에는 별로였지만 시간이 지날수록 좋아질 때 원어민들이 아주 즐겨 쓰는 표현입니다.",
+        "example": "At first, I hated this song, but it slowly grew on me.",
+        "my_line": "This strange new music style is finally starting to grow on me."
+      }
+    ]
   }
 ]
