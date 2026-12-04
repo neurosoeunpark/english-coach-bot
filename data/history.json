@@ -1010,5 +1010,27 @@
         "my_line": "This strange new music style is finally starting to grow on me."
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "sent_at": "2026-12-04T09:40:27.869978+00:00",
+    "verbs": [
+      {
+        "verb": "fork out",
+        "meaning_ko": "돈을 (마지못해) 쓰다, 지불하다",
+        "replaces": "pay",
+        "nuance_ko": "원하지 않지만 어쩔 수 없이 큰돈을 지출할 때 원어민들이 아주 생생하게 쓰는 표현입니다.",
+        "example": "I had to fork out a lot of money to fix my broken car.",
+        "my_line": "I had to fork out extra money for my utility bill this month."
+      },
+      {
+        "verb": "save up",
+        "meaning_ko": "돈을 모으다",
+        "replaces": "save",
+        "nuance_ko": "목돈을 만들기 위해 평소에 꾸준히 돈을 저축할 때 강조해서 쓰기 좋은 표현입니다.",
+        "example": "She is trying to save up enough money to travel around Europe.",
+        "my_line": "I am trying to save up for a nice weekend trip this winter."
+      }
+    ]
   }
 ]
