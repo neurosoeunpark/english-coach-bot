@@ -8286,5 +8286,119 @@
         "If you were a policymaker, how would you support both tech industries and local small businesses?"
       ]
     }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+    "title": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”",
+    "source": "sciencedaily",
+    "published": "2026-12-05",
+    "level": null,
+    "sent_date": "2026-12-09",
+    "message_id": "1579996429575913582",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Culture & History",
+      "title": "Tiny Masterpieces Uncovered in a German Ice Age Cave",
+      "deck": "Archaeologists in southwestern Germany have uncovered two astonishingly small bird sculptures carved from mammoth ivory by early humans forty thousand years ago.",
+      "topic_ko": "얼음 시대의 초소형 조각품",
+      "paragraphs": [
+        "Deep inside a famous cave in southwestern Germany, researchers recently made a stunning archaeological discovery. They found two tiny bird sculptures carved from mammoth ivory about forty years ago. These amazing items date back roughly forty thousand years to early modern humans. Despite being no bigger than a thumbnail, they show incredible artistic skill and detail. Experts quickly named this remarkable find as one of the best discoveries of the year.",
+        "The two delicate figurines were uncovered by archaeologists from the University of Tübingen. They turned up in the same archaeological layer just a short distance apart. Because they share a similar age and style, scientists think one talented artist might have made both pieces. Professor Nicholas Conard points out that these ancient creators were master carvers. They could easily work with miniature forms to capture complex natural shapes.",
+        "Each sculpture measures only about two centimeters long and weighs less than a single gram. Even with their tiny size, they feature carefully rendered anatomical details like distinct beaks and feathers. One sculpture shows a resting bird that might be tending to its eggs. The second piece features extended wings, making it look like it is flying or landing. Researchers suspect both artworks might represent a local bird species known as a ptarmigan.",
+        "Finding these miniature treasures leads to many fascinating questions about ancient human life. Their extreme smallness suggests people might have carried them around as personal talismans. They could also have served as unique symbols of identity for their creators. Interestingly, while other caves in the region feature different animals, Hohle Fels Cave seems special. It is the only place where archaeologists have found these specific bird carvings so far.",
+        "As experts continue to study these prehistoric masterpieces, we are reminded of our shared creative roots. It turns out that people thousands of years ago loved to capture the beauty of nature in art. Would you ever carry a tiny handmade talisman around in your pocket today? Looking at these small birds helps us connect with artists from a very different era of human history."
+      ],
+      "pull_quote": "These amazing items date back roughly forty thousand years to early modern humans.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "no bigger than a thumbnail",
+          "word": "thumbnail",
+          "meaning_ko": "손톱 크기",
+          "definition_en": "The nail of a person's thumb, used to describe something very small.",
+          "example": "The tiny screen is no bigger than a thumbnail."
+        },
+        {
+          "type": "word",
+          "in_text": "two tiny bird sculptures",
+          "word": "figurine",
+          "meaning_ko": "작은 조각상",
+          "definition_en": "A small statuette or figure representing a human or an animal.",
+          "example": "She collects small glass figurines of wild animals."
+        },
+        {
+          "type": "word",
+          "in_text": "anatomical details",
+          "word": "anatomical",
+          "meaning_ko": "해부학의",
+          "definition_en": "Relating to the bodily structure of organisms.",
+          "example": "Medical students study human anatomical structures closely."
+        },
+        {
+          "type": "word",
+          "in_text": "personal talismans",
+          "word": "talisman",
+          "meaning_ko": "부적",
+          "definition_en": "An object thought to have magic powers to bring good luck.",
+          "example": "He wears a small stone talisman for good luck."
+        },
+        {
+          "type": "word",
+          "in_text": "prehistoric masterpieces",
+          "word": "prehistoric",
+          "meaning_ko": "선사 시대의",
+          "definition_en": "Relating to the period before written records.",
+          "example": "The cave walls are covered with prehistoric paintings."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "They turned up",
+          "word": "turn up",
+          "meaning_ko": "나타나다",
+          "definition_en": "To be found or appear unexpectedly.",
+          "example": "My missing keys finally turned up under the sofa."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "work with miniature forms",
+          "word": "work with",
+          "meaning_ko": "함께 일하다",
+          "definition_en": "To handle, use, or collaborate with something or someone.",
+          "example": "She loves to work with wood and clay."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look like it is flying",
+          "word": "look like",
+          "meaning_ko": "처럼 보이다",
+          "definition_en": "To have an appearance that resembles something else.",
+          "example": "That cloud looks like a running rabbit."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carried them around",
+          "word": "carry around",
+          "meaning_ko": "들고 다니다",
+          "definition_en": "To transport something with you wherever you go.",
+          "example": "I always carry around a notebook for ideas."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "tending to its eggs",
+          "word": "tend to",
+          "meaning_ko": "~를 돌보다",
+          "definition_en": "To care for someone or something.",
+          "example": "The farmer went outside to tend to the sheep."
+        }
+      ],
+      "questions": [
+        "What do you find most surprising about the tiny bird sculptures from the Ice Age?",
+        "Why do you think ancient humans spent time carving such detailed miniature art?",
+        "Would you be interested in visiting a cave where archaeologists discovered prehistoric artifacts?",
+        "If you could carry a personal talisman today, what animal or object would it be?",
+        "How do you think modern art will be viewed by people forty thousand years from now?"
+      ]
+    }
   }
 ]
