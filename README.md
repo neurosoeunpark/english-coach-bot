@@ -76,6 +76,7 @@ english-coach-bot/
 | `LLM_ORDER` | `gemini,groq` | Gemini가 자주 붐비면 `groq,gemini`로 바꿔 Groq를 먼저 시도 |
 | `ARTICLE_WEIGHTS` | 위 표 참고 | 소재 소스 가중치 (예전에 engoo를 넣어 두었어도 자동으로 무시됨) |
 | `CLASS_TIME` | `19:20` | 치트시트 제목에 표시되는 수업 시각 |
+| `LLM_TIME_BUDGET` | `720` | LLM이 실패하면 성공할 때까지 다시 시도하는 최대 시간(초). 서버 혼잡이나 규칙 위반 시 Gemini·Groq을 번갈아 계속 시도 |
 | `ISSUE_START` | `2026-12-08` | 이 날짜부터 보낸 아티클로 PDF의 No. 번호를 셉니다. 바꾸면 그날 첫 발송이 No. 1 |
 
 **Settings → Actions → General → Workflow permissions**는 **Read and write**로 설정해야 합니다.
