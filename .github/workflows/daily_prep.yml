@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'prep=치트시트 / morning=복습+아티클 / translate=영어 버전 / review / articles / sources=소스 점검'
+        description: 'prep=치트시트 / morning=복습+아티클 / translate=복사용 텍스트 / review / articles / sources=소스 점검'
         type: choice
         options: [prep, morning, review, articles, sources, translate]
         default: prep
@@ -33,6 +33,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Check Chrome (PDF 렌더링용, ubuntu-latest에 기본 설치)
+        run: google-chrome --version
+
       - name: Run coach bot
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -45,7 +48,7 @@ jobs:
           LLM_ORDER: ${{ vars.LLM_ORDER }}
           CLASS_TIME: ${{ vars.CLASS_TIME }}
           ARTICLE_WEIGHTS: ${{ vars.ARTICLE_WEIGHTS }}
-          ENGOO_LIST_URL: ${{ vars.ENGOO_LIST_URL }}
+          ISSUE_START: ${{ vars.ISSUE_START }}
         run: python scripts/send_cheat_sheet.py --mode ${{ inputs.mode }}
 
       - name: Commit history
