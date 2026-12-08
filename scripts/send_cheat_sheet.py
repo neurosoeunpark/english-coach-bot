@@ -484,8 +484,8 @@ Rules:
   * first 5 with type "word": useful single words, collocations or idioms (e.g. "substantial", "steadily", "pay the price", "a growing body of"), but NOT phrasal verbs. word = dictionary form.
   * then 5 with type "phrasal_verb": true phrasal verbs (verb + particle such as up/off/out/down/on/into), e.g. "level off", "back up", "soak up". word = base form only, without objects (write "put on", not "put on weight"). Make sure the article naturally uses at least 5 different phrasal verbs.
   * in_text: the exact form as it appears in the article (e.g. word "soak up" → in_text "soaks up"; "back up" → "back him up").
-  * meaning_ko is short; definition_en is a concise learner's-dictionary-style English definition (at most 20 words, no Korean); example is one new natural English sentence (at most 12 words).
-- questions: exactly 5 open-ended small-talk questions in English (8-20 words each) for discussing the article with a tutor, going from easy and personal to opinion-based."""
+  * meaning_ko is short; definition_en is a short learner's-dictionary-style English definition (at most 14 words, no Korean); example is one new natural English sentence (at most 10 words).
+- questions: exactly 5 open-ended small-talk questions in English (8-16 words each) for discussing the article with a tutor, going from easy and personal to opinion-based."""
 
 
 def article_words(a: dict) -> int:

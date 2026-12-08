@@ -102,8 +102,8 @@ h1 { font-family: 'Playfair'; font-weight: 700; font-size: 31pt; line-height: 1.
   font-size: 14.5pt; line-height: 1.28; text-align: left; color: #2A2A2A; }
 .end { color: #9E1B1F; font-size: 8pt; }
 
-.notes-title { font-family: 'Playfair'; font-weight: 700; font-size: 26pt; margin: 8mm 0 1mm; }
-.notes-sub { font-style: italic; color: #555; margin: 0 0 6mm; font-size: 11pt; }
+.notes-title { font-family: 'Playfair'; font-weight: 700; font-size: 24pt; margin: 5.5mm 0 .5mm; }
+.notes-sub { font-style: italic; color: #555; margin: 0 0 4.5mm; font-size: 10.5pt; }
 .notes { font-size: 10pt; }   /* JS가 페이지를 채우도록 조정 */
 .notes h2 { font-family: 'Playfair'; font-weight: 700; font-size: 1.4em; margin: 0 0 .9em; letter-spacing: .01em; }
 .notes h2 span { color: #9E1B1F; font-family: 'SourceSerif'; font-size: .55em; font-weight: 700;
@@ -208,7 +208,7 @@ def render_html(a: dict, *, issue_no: int, day: date, source_line: str) -> str:
 <div class="body">{''.join(blocks)}</div>
 {colophon}
 </section>
-<section class="page" data-fit=".notes" data-min="8.5" data-max="12.5">
+<section class="page" data-fit=".notes" data-min="7" data-max="12.5">
 <div class="mini"><span class="name">{MASTHEAD}</span><span class="meta">Study Notes · No. {issue_no} · {day:%b} {day.day}, {day.year}</span></div>
 <div class="notes-title">Before You Talk</div>
 <p class="notes-sub">Notes on “{_esc(a["title"])}”</p>
