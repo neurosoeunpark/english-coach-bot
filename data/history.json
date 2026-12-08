@@ -1054,5 +1054,27 @@
         "my_line": "I need to buy some coffee beans this week because I am running out."
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "sent_at": "2026-12-08T04:01:17.991925+00:00",
+    "verbs": [
+      {
+        "verb": "fight off",
+        "meaning_ko": "질병이나 피로를 물리치다",
+        "replaces": "defeat",
+        "nuance_ko": "감기 같은 질병이나 밀려오는 피로를 이겨내려고 애쓸 때 원어민들이 아주 자주 씁니다.",
+        "example": "I am trying to drink lots of water to fight off this annoying cold.",
+        "my_line": "I managed to fight off a bad cold earlier this week."
+      },
+      {
+        "verb": "fuel up",
+        "meaning_ko": "에너지를 보충하다",
+        "replaces": "eat",
+        "nuance_ko": "차에 기름을 넣듯이 사람이 음식으로 에너지를 채울 때 비유적이고 경쾌하게 쓰입니다.",
+        "example": "Let us take a quick fifteen-minute break to fuel up with some snacks.",
+        "my_line": "I always need to fuel up with a good breakfast before working out."
+      }
+    ]
   }
 ]
