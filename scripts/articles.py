@@ -3,21 +3,17 @@
 
 소스별로 여러 방법을 차례로 시도한다 (사이트 구조가 바뀌어도 하나는 살아남도록).
   sedaily : RSS 후보 → 홈/섹션 페이지 링크 (URL에 날짜 포함: /finance/2026/08/07/slug)
-  ted     : RSS 후보 → 홈/최신 강연 페이지 링크 → 강연 페이지에서 날짜 추출
-  engoo   : ENGOO_LIST_URL(직접 지정) → sitemap → 목록 페이지 링크
+  ted     : RSS 후보 → 홈/최신 강연 페이지 링크 → 강연 페이지에서 날짜·연사·설명 추출
 `python scripts/send_cheat_sheet.py --mode sources` 로 각 소스에서 뭐가 잡히는지 점검할 수 있다.
 """
 from __future__ import annotations
 
-import base64
 import email.utils
 import html
 import json
-import os
 import random
 import re
 import time
-import uuid
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
@@ -35,8 +31,20 @@ TIMEOUT = 20
 RECENT_DAYS = 92          # "최근 3개월"
 MAX_ENRICH_PER_SOURCE = 15
 
-SOURCE_LABELS = {"engoo": "Engoo Daily News", "sedaily": "Seoul Economic Daily", "ted": "TED"}
-SOURCE_COLORS = {"engoo": 0x00A4E4, "sedaily": 0x1F3A93, "ted": 0xE62B1E}
+# RSS 하나로 충분한 소스: 키 → (표시 이름, 피드 주소들, 링크 필터 정규식, Discord 색)
+RSS_SOURCES = {
+    "conversation": ("The Conversation", ["https://theconversation.com/global/articles.atom"], r"", 0xD8352A),
+    "npr": ("NPR", ["https://feeds.npr.org/1001/rss.xml"], r"", 0x3366CC),
+    "restofworld": ("Rest of World", ["https://restofworld.org/feed/latest/"], r"", 0x111111),
+    "koreaherald": ("The Korea Herald", ["https://www.koreaherald.com/rss/newsAll"], r"", 0x00529B),
+    "sciencedaily": ("ScienceDaily", ["https://www.sciencedaily.com/rss/top.xml"], r"/releases/", 0x2E7D32),
+    "psyche": ("Psyche", ["https://psyche.co/feed"], r"", 0x6A1B9A),
+    "bbc": ("BBC News", ["https://feeds.bbci.co.uk/news/rss.xml"], r"/news/articles/", 0xBB1919),
+    "bbckorea": ("BBC News Korea", ["https://feeds.bbci.co.uk/korean/rss.xml"], r"/korean/", 0xBB1919),  # 한국어 기사
+}
+SOURCE_LABELS = {"sedaily": "Seoul Economic Daily", "ted": "TED",
+                 **{k: v[0] for k, v in RSS_SOURCES.items()}}
+SOURCE_COLORS = {"sedaily": 0x1F3A93, "ted": 0xE62B1E, **{k: v[3] for k, v in RSS_SOURCES.items()}}
 
 
 @dataclass
@@ -49,6 +57,8 @@ class Candidate:
     text: str = ""
     enriched: bool = False
     level: int | None = None
+    speaker: str = ""
+    event: str = ""
 
 
 # ───────────────────────── 공통 유틸 ─────────────────────────
@@ -195,11 +205,37 @@ def enrich(c: Candidate) -> Candidate:
         c.description = m.get("og:description") or m.get("description") or ""
     if not c.published:
         c.published = find_page_date(page, m)
-    paras = [strip_tags(p) for p in re.findall(r"<p\b[^>]*>(.*?)</p>", page, re.S | re.I)]
-    body = " ".join(p for p in paras if len(p) > 40)
-    c.text = body[:4000]
+    if not (c.source == "ted" and ted_details(c, page)):
+        paras = [strip_tags(p) for p in re.findall(r"<p\b[^>]*>(.*?)</p>", page, re.S | re.I)]
+        c.text = " ".join(p for p in paras if len(p) > 40)[:4000]
     time.sleep(0.5)  # 사이트에 부담 주지 않도록
     return c
+
+
+def ted_details(c: Candidate, page: str) -> bool:
+    """TED 강연 페이지의 __NEXT_DATA__ → 연사·행사·길이·주제·설명. 성공하면 True."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
+    if not m:
+        return False
+    try:
+        v = json.loads(m.group(1))["props"]["pageProps"]["videoData"]
+    except (ValueError, KeyError, TypeError):
+        return False
+    c.title = v.get("title") or c.title
+    c.speaker = v.get("presenterDisplayName") or ""
+    c.event = v.get("videoContext") or ""
+    c.published = c.published or parse_date(v.get("publishedAt") or v.get("recordedOn"))
+    topics = [t.get("name") for t in ((v.get("topics") or {}).get("nodes") or []) if t.get("name")]
+    mins = round((v.get("duration") or 0) / 60)
+    desc = v.get("description") or c.description
+    c.description = desc
+    lines = [f"TED talk by {c.speaker or 'unknown speaker'}"
+             + (f" at {c.event}" if c.event else "") + (f" ({mins} min)." if mins else ".")]
+    if topics:
+        lines.append(f"Topics: {', '.join(topics)}.")
+    lines.append(f"Talk description: {desc}")
+    c.text = "\n".join(lines)
+    return True
 
 
 def title_from_slug(url: str) -> str:
@@ -293,80 +329,26 @@ def collect_ted() -> list[Candidate]:
     return list(found.values())
 
 
-# Engoo Daily News 공개 API (브라우저 개발자 도구에서 확인한 주소)
-#   - 5개 카테고리 × count 개의 최신 기사 헤더를 돌려준다
-#   - 기사 링크 = /app/daily-news/article/{제목 slug}/{master_id를 base64url로 줄인 값}
-ENGOO_API = ("https://api.engoo.com/api/lesson_headers/by_course"
-             "?category=0225ae09-5d63-41c2-bd75-693985d07d78&count={count}"
-             "&for_brand=5a4657f2-e151-4c48-9cce-000000000002"
-             "&max_level=9&min_level=4&published_latest=true&type=Published")
-ENGOO_HEADERS = {**UA, "Accept": "application/json", "Origin": "https://engoo.com",
-                 "Referer": "https://engoo.com/app/daily-news"}
+def make_rss_collector(key: str):
+    label, feeds, link_filter, _ = RSS_SOURCES[key]
+
+    def collect() -> list[Candidate]:
+        found: dict[str, Candidate] = {}
+        for feed in feeds:
+            r = http_get(feed)
+            if not (r and r.text.lstrip().startswith("<")):
+                continue
+            for it in parse_feed(r.text):
+                url = (it["link"] or "").split("?")[0]
+                if not url.startswith("http") or (link_filter and not re.search(link_filter, url)):
+                    continue
+                found.setdefault(norm_url(url), Candidate(key, url, it["title"], it["date"], it["desc"]))
+        return list(found.values())
+    return collect
 
 
-def engoo_clean_title(title: str) -> str:
-    return re.sub(r"_([^_]+)_", r"\1", title).strip()          # _Tsukimi:_ → Tsukimi:
-
-
-def engoo_slug(title: str) -> str:
-    t = engoo_clean_title(title).lower()
-    t = re.sub(r"['’`]", "", t)                                 # don't → dont
-    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
-
-
-def engoo_short_id(master_id: str) -> str:
-    return base64.urlsafe_b64encode(uuid.UUID(master_id).bytes).decode().rstrip("=")
-
-
-def parse_engoo_api(payload: dict) -> list[Candidate]:
-    out = []
-    for v in (payload.get("references") or {}).values():
-        if v.get("_type") != "LessonHeader" or v.get("hidden") or v.get("requires_plan"):
-            continue
-        title = engoo_clean_title(((v.get("title_text") or {}).get("text") or ""))
-        mid = v.get("master_id") or v.get("id")
-        if not title or not mid:
-            continue
-        try:
-            url = f"https://engoo.com/app/daily-news/article/{engoo_slug(title)}/{engoo_short_id(mid)}"
-        except ValueError:
-            continue
-        intro = ((v.get("introduction_text") or {}).get("text") or "").strip()
-        c = Candidate("engoo", url, title, parse_date(v.get("first_published_at")), intro)
-        c.text = intro
-        c.level = v.get("content_level")
-        c.enriched = True          # 기사 페이지는 JS 앱이라 따로 열어도 얻을 게 없음
-        out.append(c)
-    return out
-
-
-def collect_engoo() -> list[Candidate]:
-    urls = []
-    custom = (os.getenv("ENGOO_LIST_URL") or "").strip()
-    if custom:
-        urls.append(custom)
-    urls += [ENGOO_API.format(count=25), ENGOO_API.format(count=9)]
-    for u in urls:
-        try:
-            r = requests.get(u, headers=ENGOO_HEADERS, timeout=TIMEOUT)
-        except requests.RequestException as e:
-            print(f"[fetch] engoo api → {e.__class__.__name__}")
-            continue
-        if not r.ok:
-            print(f"[fetch] engoo api → HTTP {r.status_code}")
-            continue
-        try:
-            cands = parse_engoo_api(r.json())
-        except ValueError:
-            print("[fetch] engoo api → JSON 아님")
-            continue
-        if cands:
-            uniq = {norm_url(c.url): c for c in cands}
-            return list(uniq.values())
-    return []
-
-
-COLLECTORS = {"engoo": collect_engoo, "sedaily": collect_sedaily, "ted": collect_ted}
+COLLECTORS = {"sedaily": collect_sedaily, "ted": collect_ted,
+              **{k: make_rss_collector(k) for k in RSS_SOURCES}}
 
 
 def parse_weights(spec: str) -> dict[str, float]:

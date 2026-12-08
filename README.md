@@ -5,7 +5,7 @@
 | 시각 (KST) | 모드 | 보내는 것 |
 |---|---|---|
 | 월~금 18:40 | `prep` | 🎯 오늘의 구동사 치트시트 |
-| 화~토 08:00 | `morning` | 🌅 복습 카드 + 📰 오늘의 아티클 3선 (각각 별도 메시지) |
+| 화~토 08:00 | `morning` | 🌅 복습 카드 + 📰 오늘의 아티클 (봇이 쓴 매거진 기사 PDF, 각각 별도 메시지) |
 
 정확한 시각에 실행되도록 **cron-job.org**가 GitHub Actions를 호출합니다. GitHub 자체 예약은 몇 시간씩 밀릴 수 있어서 쓰지 않아요.
 
@@ -13,7 +13,9 @@
 english-coach-bot/
 ├── .github/workflows/daily_prep.yml   # 실행 정의 (수동·외부 호출 전용)
 ├── scripts/send_cheat_sheet.py        # 메인 (모드별 실행, LLM, Discord 발송)
-├── scripts/articles.py                # 기사 수집·가중치 선택
+├── scripts/articles.py                # 소재 기사 수집·가중치 선택
+├── scripts/journal.py                 # 저널 스타일 PDF·미리보기 렌더링 (헤드리스 Chrome)
+├── assets/fonts/                      # Playfair Display, Source Serif 4 (OFL)
 ├── data/history.json                  # 보낸 구동사 기록
 ├── data/articles_history.json         # 보낸 기사 기록 (중복 방지)
 └── requirements.txt
@@ -23,14 +25,34 @@ english-coach-bot/
 
 ## 오늘의 아티클
 
-- 세 사이트에서 가중치에 따라 무작위로 3개를 고릅니다. 기본 가중치는 Engoo 0.5, 서울경제 영문판 0.3, TED 0.2예요.
-- 최근 3개월 기사를 우선 고르고, 부족하면 날짜를 모르는 기사, 그다음 오래된 기사 순으로 고릅니다.
-- 한 번 보낸 링크는 `articles_history.json`에 기록돼서 다시 나오지 않아요.
-- 기사마다 주제, 2문장 요약, vocab 7개, 스몰톡 질문 5개를 붙여서 보냅니다.
+- 아래 10개 소스에서 가중치에 따라 **소재 1개**를 고릅니다.
+
+  | 키 | 소스 | 기본 가중치 |
+  |---|---|---|
+  | `conversation` | The Conversation (전문가 해설) | 0.2 |
+  | `sedaily` | 서울경제 영문판 | 0.15 |
+  | `npr` | NPR | 0.15 |
+  | `restofworld` | Rest of World (세계 테크) | 0.1 |
+  | `koreaherald` | The Korea Herald | 0.1 |
+  | `ted` | TED (강연 소개글) | 0.1 |
+  | `bbc` | BBC News | 0.08 |
+  | `bbckorea` | BBC 코리아 (한국어 기사 → 영어로 작성) | 0.07 |
+  | `sciencedaily` | ScienceDaily | 0.07 |
+  | `psyche` | Psyche (심리 에세이) | 0.05 |
+
+  RSS 소스를 더 넣으려면 `scripts/articles.py`의 `RSS_SOURCES`에 한 줄 추가하고 `ARTICLE_WEIGHTS`에 키를 넣으면 됩니다.
+- LLM(Gemini → Groq 폴백)이 소재를 바탕으로 **B1-B2 수준, 250-350단어의 매거진 기사**를 새로 씁니다. 섹션명, 부제, 인용구도 함께 씁니다. 원문 문장은 베끼지 않고, 사실은 원문에 있는 것만 씁니다.
+- 결과는 **해외 매거진 스타일 PDF 2페이지**로 만들어 보냅니다.
+  - 1페이지: 제호 *The Morning Reader*, 헤드라인, 2단 본문, 드롭캡, 인용구
+  - 2페이지: 단어장 10개(왼쪽 단어·연어·숙어 5, 오른쪽 구동사 5, 영영 뜻 + 예문), 토론 질문 5개
+- 페이지가 꽉 차도록 글자 크기와 문단 간격이 기사 길이에 맞춰 자동 조절됩니다. 레벨 표시(B1–B2)는 프롬프트의 목표 수준을 적은 고정값입니다.
+- Discord에는 1페이지 미리보기 이미지와 vocab 한국어 뜻이 함께 표시됩니다.
+- **TED 소재:** 강연 페이지의 제목, 연사, 행사, 설명(2~3문장)만 씁니다. 강연 대본(스크립트)은 쓰지 않아요. 그래서 TED 기사는 "이 강연이 다루는 아이디어"를 소개하는 글이 되고, 연사가 하지 않은 말은 지어내지 않도록 했습니다.
+- 한 번 쓴 소재는 `articles_history.json`에 기록돼서 다시 나오지 않아요.
+- 카드에 반응(이모지)을 달고 `translate` 모드를 실행하면, 튜터에게 붙여넣을 복사용 텍스트를 보냅니다.
+- **로컬 미리보기:** `DRY_RUN=1 python scripts/send_cheat_sheet.py --mode articles`를 실행하면 `out/` 폴더에 PDF가 저장됩니다(Chrome 또는 Edge 필요).
 
 **소스 점검:** Actions → Run workflow → `sources`로 실행하면, 각 사이트에서 기사를 몇 개 찾았는지 로그로만 보여줍니다. 발송은 하지 않아요. 사이트 구조가 바뀌어 기사가 안 잡힐 때 이걸로 확인하세요.
-
-**Engoo가 0개로 나올 때:** Engoo는 자바스크립트 앱이라 기사 목록을 못 찾을 수 있어요. 크롬 개발자 도구(F12 → Network → Fetch/XHR)에서 기사 목록 JSON 주소를 찾은 뒤, Variable `ENGOO_LIST_URL`에 넣으면 그 주소를 사용합니다. Engoo에서 하나도 못 찾으면 나머지 두 사이트의 가중치로 자동 재분배돼요.
 
 ---
 
@@ -52,9 +74,9 @@ english-coach-bot/
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | 모델이 단종되면 여기서 변경 |
 | `GROQ_MODEL` | `openai/gpt-oss-120b` | |
 | `LLM_ORDER` | `gemini,groq` | Gemini가 자주 붐비면 `groq,gemini`로 바꿔 Groq를 먼저 시도 |
-| `ARTICLE_WEIGHTS` | `engoo:0.5,sedaily:0.3,ted:0.2` | 기사 소스 가중치 |
-| `ENGOO_LIST_URL` | (없음) | Engoo 목록 JSON 주소 |
+| `ARTICLE_WEIGHTS` | 위 표 참고 | 소재 소스 가중치 (예전에 engoo를 넣어 두었어도 자동으로 무시됨) |
 | `CLASS_TIME` | `19:20` | 치트시트 제목에 표시되는 수업 시각 |
+| `ISSUE_START` | `2026-12-08` | 이 날짜부터 보낸 아티클로 PDF의 No. 번호를 셉니다. 바꾸면 그날 첫 발송이 No. 1 |
 
 **Settings → Actions → General → Workflow permissions**는 **Read and write**로 설정해야 합니다.
 

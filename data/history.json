@@ -1032,27 +1032,5 @@
         "my_line": "I am trying to save up for a nice weekend trip this winter."
       }
     ]
-  },
-  {
-    "date": "2026-12-07",
-    "sent_at": "2026-12-07T09:40:22.866762+00:00",
-    "verbs": [
-      {
-        "verb": "wind down",
-        "meaning_ko": "긴장을 풀다, 휴식을 취하다",
-        "replaces": "relax",
-        "nuance_ko": "하루의 끝에 서서히 긴장을 풀고 편안한 상태로 들어가는 모습을 자연스럽게 나타냅니다.",
-        "example": "I usually listen to soft jazz music to wind down after a long day.",
-        "my_line": "I like to read a good book to wind down before going to sleep."
-      },
-      {
-        "verb": "run out",
-        "meaning_ko": "다 떨어지다, 고갈되다",
-        "replaces": "finish",
-        "nuance_ko": "시간, 돈, 물건 등이 부족해지거나 완전히 바닥났을 때 원어민들이 자주 사용하는 표현입니다.",
-        "example": "We need to go to the grocery store because we ran out of milk.",
-        "my_line": "I need to buy some coffee beans this week because I am running out."
-      }
-    ]
   }
 ]

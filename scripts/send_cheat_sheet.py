@@ -5,10 +5,10 @@ English Coach Bot — Discord 구동사 치트시트 & 아침 복습 카드
 사용법:
   --mode prep      수업 전 치트시트 (18:40 KST)
   --mode review    아침 복습 카드
-  --mode articles  오늘의 아티클 3선 (기사 링크 + 주제 + vocab 7 + 스몰톡 질문 5)
+  --mode articles  오늘의 아티클 (소스 기사를 바탕으로 LLM이 매거진 기사 작성 → 저널 스타일 PDF 발송)
   --mode morning   review + articles (각각 별도 메시지, 08:00 KST)
   --mode sources   기사 소스 점검만 (발송 없음)
-  --mode translate 반응(이모지)이 달린 아티클 카드의 영어 버전 발송
+  --mode translate 반응(이모지)이 달린 아티클 카드의 복사용 텍스트 발송
 
 환경 변수:
   필수  DISCORD_WEBHOOK_URL
@@ -16,8 +16,8 @@ English Coach Bot — Discord 구동사 치트시트 & 아침 복습 카드
   선택  DISCORD_BOT_TOKEN, DISCORD_CHANNEL_ID  → 복습 시 채널의 튜터 피드백을 읽음
   선택  GEMINI_MODEL (기본 gemini-3.5-flash-lite), GROQ_MODEL (기본 openai/gpt-oss-120b)
   선택  LLM_ORDER (기본 gemini,groq — 먼저 시도할 순서)
-  선택  ARTICLE_WEIGHTS (기본 engoo:0.5,sedaily:0.3,ted:0.2), ENGOO_LIST_URL
-  선택  CLASS_TIME (기본 19:20), DRY_RUN=1 (Discord 발송·히스토리 저장 없이 출력만)
+  선택  ARTICLE_WEIGHTS (기본: 소스 9개, README 참고), CHROME_PATH (PDF 렌더링용, 보통 자동)
+  선택  CLASS_TIME (기본 19:20), DRY_RUN=1 (Discord 발송·히스토리 저장 없이 출력만, PDF는 out/에 저장)
 """
 from __future__ import annotations
 
@@ -25,7 +25,9 @@ import argparse
 import json
 import os
 import random
+import re
 import sys
+import tempfile
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -33,6 +35,7 @@ from pathlib import Path
 import requests
 
 import articles as art
+import journal
 
 # ───────────────────────── 설정 ─────────────────────────
 KST = timezone(timedelta(hours=9))
@@ -59,7 +62,7 @@ DISCORD_BOT_TOKEN = env("DISCORD_BOT_TOKEN")
 DISCORD_CHANNEL_ID = env("DISCORD_CHANNEL_ID")
 CLASS_TIME = env("CLASS_TIME", "19:20")
 DRY_RUN = env("DRY_RUN") == "1"
-ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "engoo:0.5,sedaily:0.3,ted:0.2"))
+ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "sedaily:0.15,conversation:0.2,npr:0.15,restofworld:0.1,koreaherald:0.1,ted:0.1,bbc:0.08,bbckorea:0.07,sciencedaily:0.07,psyche:0.05"))
 
 RETRYABLE = {429, 500, 502, 503, 504}
 WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
@@ -273,7 +276,7 @@ def notify_failure(mode: str, err: Exception) -> None:
     if DRY_RUN or not DISCORD_WEBHOOK_URL:
         return
     label = {"prep": "수업 전 치트시트", "review": "아침 복습 카드", "articles": "오늘의 아티클",
-             "translate": "영어 버전 카드"}.get(mode, mode)
+             "translate": "복사용 텍스트"}.get(mode, mode)
     try:
         requests.post(
             DISCORD_WEBHOOK_URL,
@@ -424,71 +427,107 @@ def run_review() -> None:
     send_discord(build_review_embed(obj, source, now_kst))
 
 
-# ───────────────────────── 오늘의 아티클 ─────────────────────────
-ARTICLE_SYSTEM = """You are an English conversation coach for a Korean B1-B2 learner who enjoys current, youth-friendly topics.
-For EACH article below, create study material based on its content.
+# ───────────────────────── 오늘의 아티클 (소스로 직접 작성 → 저널 스타일 PDF) ─────────────────────────
+ARTICLE_MIN_WORDS, ARTICLE_MAX_WORDS = 200, 450   # 목표는 250-350 단어, 검증은 여유 있게
+VOCAB_N = 10
+ISSUE_START = env("ISSUE_START", "2026-12-08")   # 이 날짜부터 보낸 아티클로 No. 번호를 센다 (첫 호 = No. 1)
+OUT_DIR = ROOT / "out"                            # DRY_RUN일 때 PDF를 남겨 두는 곳 (git 제외)
+
+ARTICLE_SYSTEM = """You are a features writer for an English-language magazine and an English coach for a Korean B1-B2 learner who enjoys current, youth-friendly topics.
+Using the SOURCE material below only as background, write ONE original magazine-style feature for the learner to read before a 1:1 online English lesson. It will be printed like a page in an international magazine.
 
 Return ONLY a JSON object with exactly this shape:
-{"articles": [
-  {"id": 1, "topic_ko": "...", "summary_ko": "...", "topic_en": "...", "summary_en": "...",
-   "vocab": [{"word": "...", "meaning_ko": "...", "definition_en": "...", "example": "..."}],
-   "questions": ["...", "...", "...", "...", "..."]}
-]}
+{"kicker": "...", "title": "...", "deck": "...", "topic_ko": "...",
+ "paragraphs": ["...", "...", "...", "..."],
+ "pull_quote": "...",
+ "vocab": [{"type": "word", "word": "...", "in_text": "...", "meaning_ko": "...", "definition_en": "...", "example": "..."}],
+ "questions": ["...", "...", "...", "...", "..."]}
 
 Rules:
-- One object per article, with the same id and in the same order as given.
+- kicker: the magazine section, 1-3 English words (e.g. "Technology", "Health & Science", "Society", "Ideas", "Culture", "Business").
+- title: a sharp, magazine-style English headline in Title Case (at most 10 words). Do not copy the source title.
+- deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
-- summary_ko: 2 Korean sentences on what the article or talk is about. If only a title is available, describe the likely topic carefully and do NOT invent facts, names, or numbers.
-- topic_en: the same topic as a short English headline in Title Case (at most 8 words).
-- summary_en: a faithful, natural English version of summary_ko (2 sentences).
-- vocab: exactly 7 useful words or expressions (B1-C1) that appear in or clearly fit the article. Prefer collocations, phrasal verbs, and words usable in conversation. meaning_ko is short; definition_en is a concise learner's-dictionary-style English definition (at most 20 words, no Korean); example is one natural English sentence (at most 12 words) related to the topic.
+- paragraphs: 4-5 paragraphs, 250-350 words in total. Level B1-B2: clear sentences of 12-20 words, natural, lively English with a few useful phrasal verbs and collocations. Write it in your own words; never copy sentences from the source.
+- Structure: a vivid opening hook → what happened or what the idea is → why it matters / different views → a closing thought or question that invites discussion.
+- pull_quote: one striking sentence (at most 20 words) taken word for word from YOUR paragraphs, without quotation marks.
+- The source may be in English or Korean; always write in English.
+- Facts: only use names, numbers, dates and claims that appear in the source. If the source is thin, write a thoughtful piece about the topic and do NOT invent specific facts, quotes or statistics.
+- If the source is a TED talk, write a feature about the talk's big idea: mention the speaker by name and the event, describe only what the description says the talk covers, and add broader context the reader can relate to. Never invent what the speaker said or quote them.
+- vocab: exactly 10 items (B1-C1) taken from YOUR article, usable in everyday conversation:
+  * first 5 with type "word": useful single words, collocations or idioms (e.g. "substantial", "steadily", "pay the price", "a growing body of"), but NOT phrasal verbs. word = dictionary form.
+  * then 5 with type "phrasal_verb": true phrasal verbs (verb + particle such as up/off/out/down/on/into), e.g. "level off", "back up", "soak up". word = base form only, without objects (write "put on", not "put on weight"). Make sure the article naturally uses at least 5 different phrasal verbs.
+  * in_text: the exact form as it appears in the article (e.g. word "soak up" → in_text "soaks up"; "back up" → "back him up").
+  * meaning_ko is short; definition_en is a concise learner's-dictionary-style English definition (at most 20 words, no Korean); example is one new natural English sentence (at most 12 words).
 - questions: exactly 5 open-ended small-talk questions in English (8-20 words each) for discussing the article with a tutor, going from easy and personal to opinion-based."""
 
 
-def validate_articles(n: int):
-    def _v(obj: dict) -> None:
-        items = obj.get("articles")
-        if not isinstance(items, list) or len(items) < n:
-            raise ValueError(f"articles 항목이 {n}개 미만")
-        for i, a in enumerate(items[:n]):
-            _require_str(a, ["topic_ko", "summary_ko", "topic_en", "summary_en"], f"articles[{i}]")
-            voc = a.get("vocab")
-            if not isinstance(voc, list) or len(voc) < 7:
-                raise ValueError(f"articles[{i}].vocab 7개 미만")
-            for j, v in enumerate(voc[:7]):
-                _require_str(v, ["word", "meaning_ko", "definition_en", "example"], f"articles[{i}].vocab[{j}]")
-            qs = a.get("questions")
-            if not isinstance(qs, list) or len([q for q in qs if isinstance(q, str) and q.strip()]) < 5:
-                raise ValueError(f"articles[{i}].questions 5개 미만")
-    return _v
+def article_words(a: dict) -> int:
+    return sum(len(p.split()) for p in a.get("paragraphs", []) if isinstance(p, str))
 
 
-def build_article_embed(i: int, c: "art.Candidate", a: dict, today) -> dict:
-    vocab = "\n".join(f"`{v['word'].strip()}` {v['meaning_ko'].strip()}\n　↳ *{v['example'].strip()}*"
-                      for v in a["vocab"][:7])
-    qs = [q.strip() for q in a["questions"] if isinstance(q, str) and q.strip()][:5]
-    questions = "\n".join(f"**{n}.** {q}" for n, q in enumerate(qs, 1))
-    if c.published:
-        age = (today - c.published).days
-        when = f"{c.published:%Y-%m-%d}" + (" (3개월 이전 기사)" if age > art.RECENT_DAYS else "")
-    else:
-        when = "날짜 미상"
-    if c.level:
-        when += f" · Level {c.level}"
+def validate_article(obj: dict) -> None:
+    _require_str(obj, ["kicker", "title", "deck", "topic_ko"], "root")
+    paras = obj.get("paragraphs")
+    if not isinstance(paras, list) or len([p for p in paras if isinstance(p, str) and p.strip()]) < 3:
+        raise ValueError("paragraphs 3개 미만")
+    n = article_words(obj)
+    if not ARTICLE_MIN_WORDS <= n <= ARTICLE_MAX_WORDS:
+        raise ValueError(f"본문 {n}단어 (허용 {ARTICLE_MIN_WORDS}-{ARTICLE_MAX_WORDS})")
+    voc = obj.get("vocab")
+    if not isinstance(voc, list) or len(voc) < VOCAB_N:
+        raise ValueError(f"vocab {VOCAB_N}개 미만")
+    for j, v in enumerate(voc[:VOCAB_N]):
+        _require_str(v, ["word", "meaning_ko", "definition_en", "example"], f"vocab[{j}]")
+    kinds = [str(v.get("type", "")).lower() for v in voc[:VOCAB_N]]
+    singles = [v for v, k in zip(voc, kinds) if k == "word"]
+    pvs = [v for v, k in zip(voc, kinds) if k.startswith("phrasal")]
+    if len(singles) != VOCAB_N // 2 or len(pvs) != VOCAB_N // 2:
+        raise ValueError(f"vocab 단어 {len(singles)}개·구동사 {len(pvs)}개 (각 {VOCAB_N // 2}개 필요)")
+    if any(len(v["word"].split()) < 2 for v in pvs):
+        raise ValueError("type=phrasal_verb 항목이 구동사 형태가 아님")
+    qs = obj.get("questions")
+    if not isinstance(qs, list) or len([q for q in qs if isinstance(q, str) and q.strip()]) < 5:
+        raise ValueError("questions 5개 미만")
+
+
+def clean_article(obj: dict) -> dict:
     return {
-        "title": clip(f"{i}. {c.title or c.url}", 256),
-        "url": c.url,
-        "color": art.SOURCE_COLORS.get(c.source, 0x99AAB5),
-        "description": clip(f"**{art.SOURCE_LABELS.get(c.source, c.source)}** · {when}\n"
-                            f"🏷️ **{a['topic_ko'].strip()}**\n{a['summary_ko'].strip()}", 4096),
-        "fields": [
-            {"name": "📝 Vocab 7", "value": clip(vocab, 1024), "inline": False},
-            {"name": "💬 Small talk 5", "value": clip(questions, 1024), "inline": False},
-        ],
+        "kicker": obj["kicker"].strip(),
+        "title": obj["title"].strip(),
+        "deck": obj["deck"].strip(),
+        "topic_ko": obj["topic_ko"].strip(),
+        "paragraphs": [p.strip() for p in obj["paragraphs"] if isinstance(p, str) and p.strip()],
+        "pull_quote": (obj.get("pull_quote") or "").strip() if isinstance(obj.get("pull_quote"), str) else "",
+        "vocab": [{"type": "phrasal_verb" if str(v.get("type", "")).lower().startswith("phrasal") else "word",
+                   "in_text": (v.get("in_text") or "").strip() if isinstance(v.get("in_text"), str) else "",
+                   **{k: v[k].strip() for k in ("word", "meaning_ko", "definition_en", "example")}}
+                  for v in obj["vocab"][:VOCAB_N]],
+        "questions": [q.strip() for q in obj["questions"] if isinstance(q, str) and q.strip()][:5],
     }
 
 
-def send_discord_content(content: str, embeds: list[dict] | None = None, flags: int = 0) -> dict:
+def source_line(c: "art.Candidate") -> str:
+    if c.source == "ted":
+        who = f"the TED talk by {c.speaker}" if c.speaker else "a TED talk"
+        return f"Inspired by {who}" + (f" · {c.event}" if c.event else "")
+    return f"Adapted from reporting by {art.SOURCE_LABELS.get(c.source, c.source)}"
+
+
+def build_article_embed(c: "art.Candidate", a: dict, png_name: str) -> dict:
+    vocab = "\n".join(f"`{v['word']}` {v['meaning_ko']}" for v in a["vocab"])
+    return {
+        "title": clip(a["title"], 256),
+        "color": art.SOURCE_COLORS.get(c.source, 0x99AAB5),
+        "description": clip(f"🏷️ **{a['topic_ko']}** · {article_words(a)} words\n*{a['deck']}*", 4096),
+        "fields": [{"name": f"📝 Vocab {len(a['vocab'])} (한국어 뜻)", "value": clip(vocab, 1024), "inline": False}],
+        "image": {"url": f"attachment://{png_name}"},
+        "footer": {"text": f"{source_line(c)} · 전체 기사·단어장·토론 질문은 PDF에"},
+    }
+
+
+def send_discord_content(content: str, embeds: list[dict] | None = None, flags: int = 0,
+                         files: list[Path] | None = None) -> dict:
     """발송 후 Discord 메시지 객체(id, channel_id 포함)를 돌려준다. flags=4 → 링크 미리보기 숨김"""
     payload = {"username": "English Coach", "content": content, "embeds": embeds or [],
                "allowed_mentions": {"parse": []}}
@@ -496,10 +535,19 @@ def send_discord_content(content: str, embeds: list[dict] | None = None, flags: 
         payload["flags"] = flags
     if DRY_RUN:
         print(json.dumps(payload, ensure_ascii=False, indent=2))
+        for f in files or []:
+            print(f"[DRY_RUN] 첨부 파일: {f}")
         return {}
     if not DISCORD_WEBHOOK_URL:
         raise RuntimeError("DISCORD_WEBHOOK_URL이 설정되지 않았습니다.")
-    r = requests.post(DISCORD_WEBHOOK_URL, params={"wait": "true"}, json=payload, timeout=30)
+    if files:
+        mime = {".pdf": "application/pdf", ".png": "image/png"}
+        multipart = {f"files[{i}]": (f.name, f.read_bytes(), mime.get(f.suffix, "application/octet-stream"))
+                     for i, f in enumerate(files)}
+        r = requests.post(DISCORD_WEBHOOK_URL, params={"wait": "true"},
+                          data={"payload_json": json.dumps(payload)}, files=multipart, timeout=60)
+    else:
+        r = requests.post(DISCORD_WEBHOOK_URL, params={"wait": "true"}, json=payload, timeout=30)
     if r.status_code >= 300:
         raise RuntimeError(f"Discord 발송 실패 HTTP {r.status_code}: {r.text[:300]}")
     try:
@@ -515,49 +563,46 @@ def run_articles() -> None:
     today = now_kst.date()
     sent = load_json_list(ARTICLES_HISTORY_PATH)
     used = {art.norm_url(x["url"]) for x in sent if x.get("url")}
+    recent_topics = [x["card"]["title"] for x in sent[-20:] if (x.get("card") or {}).get("title")]
+    issue_no = 1 + sum(1 for x in sent if (x.get("card") or {}).get("type") == "generated"
+                       and x.get("sent_date", "") >= ISSUE_START)
 
     pools = art.collect_all(list(ARTICLE_WEIGHTS))
-    picks = art.choose(pools, ARTICLE_WEIGHTS, used, k=3, today=today)
+    picks = art.choose(pools, ARTICLE_WEIGHTS, used, k=1, today=today)
     if not picks:
         raise RuntimeError("모든 소스에서 새 기사를 찾지 못했습니다. --mode sources 로 점검해 주세요.")
-    for c in picks:
-        art.enrich(c)
-        if not c.title:
-            c.title = art.title_from_slug(c.url)
+    c = picks[0]
+    art.enrich(c)
+    if not c.title:
+        c.title = art.title_from_slug(c.url)
 
-    blocks = []
-    for i, c in enumerate(picks, 1):
-        excerpt = (c.text or c.description or "(no text available — title only)")[:2500]
-        blocks.append(f"[id {i}] source: {art.SOURCE_LABELS.get(c.source, c.source)}\n"
-                      f"title: {c.title}\nurl: {c.url}\n"
-                      f"date: {c.published or 'unknown'}\nexcerpt: {excerpt}")
-    obj = generate_json(ARTICLE_SYSTEM, "\n\n".join(blocks), validate_articles(len(picks)))
+    excerpt = (c.text or c.description or "(no text available — title only)")[:4000]
+    user = (f"SOURCE ({art.SOURCE_LABELS.get(c.source, c.source)})\n"
+            f"title: {c.title}\ndate: {c.published or 'unknown'}\ntext: {excerpt}")
+    if recent_topics:
+        user += "\n\nRecent article titles (choose a different angle and headline):\n" + \
+                "\n".join(f"- {t}" for t in recent_topics)
+    a = clean_article(generate_json(ARTICLE_SYSTEM, user, validate_article))
 
-    header = f"📰 **[오늘의 아티클 {len(picks)}선]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]})"
-    if len(picks) < 3:
-        header += f"\n-# 새 기사가 부족해 {len(picks)}개만 골랐어요."
-    posted = []
-    for i, (c, a) in enumerate(zip(picks, obj["articles"]), 1):
-        msg = send_discord_content(header if i == 1 else "", [build_article_embed(i, c, a, today)])
-        posted.append((c, a, msg))
-        time.sleep(1)
-    print(f"[Articles] {len(picks)}개 발송: " + ", ".join(c.source for c in picks))
+    with tempfile.TemporaryDirectory() as tmp:
+        out = OUT_DIR if DRY_RUN else Path(tmp)
+        stem = f"The-Morning-Reader-{today:%Y-%m-%d}"
+        pdf, png = journal.render_files(a, out, issue_no=issue_no, day=today,
+                                        source_line=source_line(c), stem=stem)
+        header = f"📰 **[오늘의 아티클]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]}) · No. {issue_no}"
+        msg = send_discord_content(header, [build_article_embed(c, a, png.name)], files=[png, pdf])
+    print(f"[Articles] 발송: {c.source} → {a['title']} ({article_words(a)} words)")
 
     if not DRY_RUN:
-        for c, a, msg in posted:
-            sent.append({"url": c.url, "title": c.title, "source": c.source,
-                         "published": c.published.isoformat() if c.published else None,
-                         "level": c.level, "sent_date": today.isoformat(),
-                         "message_id": msg.get("id"), "channel_id": msg.get("channel_id"),
-                         "card": {"topic_en": a["topic_en"].strip(), "summary_en": a["summary_en"].strip(),
-                                  "vocab": [{"word": v["word"].strip(), "definition_en": v["definition_en"].strip(),
-                                             "example": v["example"].strip()} for v in a["vocab"][:7]],
-                                  "questions": [q.strip() for q in a["questions"]
-                                                if isinstance(q, str) and q.strip()][:5]}})
+        sent.append({"url": c.url, "title": c.title, "source": c.source,
+                     "published": c.published.isoformat() if c.published else None,
+                     "level": c.level, "sent_date": today.isoformat(),
+                     "message_id": msg.get("id"), "channel_id": msg.get("channel_id"),
+                     "card": {"type": "generated", **a}})
         save_json_list(ARTICLES_HISTORY_PATH, sent, 3000)
 
 
-# ───────────────────────── 영어 버전 (카드에 반응을 달면 발송) ─────────────────────────
+# ───────────────────────── 복사용 텍스트 (카드에 반응을 달면 발송) ─────────────────────────
 TRANSLATE_LOOKBACK_DAYS = 7
 
 
@@ -566,6 +611,17 @@ BLANK = "\u200b"  # 보이지 않는 문자. 빈 줄을 그냥 두면 디스코�
 
 def format_english_card(e: dict) -> str:
     card = e["card"]
+    if card.get("type") == "generated":   # 직접 작성한 아티클 → 튜터에게 붙여넣기 좋은 평문
+        lines = [card["title"], BLANK]
+        for p in card["paragraphs"]:
+            lines += [p, BLANK]
+        lines.append(f"[Vocab {len(card['vocab'])}]")
+        for v in card["vocab"]:
+            lines += [f"• {v['word']} : {v['definition_en']}", f"↳ {v['example']}", BLANK]
+        lines.append("[Small talk 5]")
+        lines += [f"{n}. {q}" for n, q in enumerate(card["questions"], 1)]
+        return "\n".join(lines)
+    # 예전 형식(기사 링크 추천 카드)
     meta = [art.SOURCE_LABELS.get(e.get("source"), e.get("source") or "")]
     if e.get("published"):
         d = date.fromisoformat(e["published"])
@@ -584,12 +640,23 @@ def format_english_card(e: dict) -> str:
 
 
 def split_for_discord(text: str, limit: int = 1900) -> list[str]:
+    """[Vocab] / [Small talk 5] 경계 → 빈 줄 경계 순으로 잘라 limit 이하 조각으로 나눈다."""
     if len(text) <= limit:
         return [text]
-    cut = text.find("[Small talk 5]")
-    if 0 < cut <= limit and len(text) - cut <= limit:
-        return [text[:cut].rstrip().removesuffix(BLANK).rstrip(), text[cut:]]
-    return [text[i:i + limit] for i in range(0, len(text), limit)]
+    parts, rest = [], text
+    while len(rest) > limit:
+        window = rest[:limit]
+        cut = max(window.rfind("\n[Vocab 7]"), window.rfind("\n[Small talk 5]"))
+        if cut <= limit // 3:
+            cut = window.rfind(f"\n{BLANK}\n")
+        if cut <= 0:
+            cut = window.rfind("\n")
+        if cut <= 0:
+            cut = limit
+        parts.append(rest[:cut].rstrip().removesuffix(BLANK).rstrip())
+        rest = rest[cut:].lstrip("\n").removeprefix(BLANK).lstrip("\n")
+    parts.append(rest)
+    return [p for p in parts if p.strip()]
 
 
 def get_discord_message(channel_id: str, message_id: str) -> dict | None:
@@ -621,7 +688,7 @@ def run_translate() -> None:
             time.sleep(1)
         e["translated"] = datetime.now(KST).isoformat(timespec="minutes")
         done += 1
-    print(f"[Translate] 확인 {len(targets)}개 · 영어 버전 발송 {done}개")
+    print(f"[Translate] 확인 {len(targets)}개 · 복사용 텍스트 발송 {done}개")
     if done and not DRY_RUN:
         save_json_list(ARTICLES_HISTORY_PATH, sent, 3000)
 
