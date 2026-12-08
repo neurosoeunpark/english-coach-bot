@@ -7944,5 +7944,119 @@
         "How has social media influenced the way people view personal appearance and style?"
       ]
     }
+  },
+  {
+    "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/",
+    "title": "The Gulf is putting AI models to the test on local customs and language",
+    "source": "restofworld",
+    "published": "2026-12-07",
+    "level": null,
+    "sent_date": "2026-12-08",
+    "message_id": "1579712110286471238",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Technology",
+      "title": "Teaching Chatbots Local Customs and Dialects in the Gulf",
+      "deck": "Gulf states are challenging artificial intelligence models with unique regional exams to test local dialects, cultural manners, and heritage.",
+      "topic_ko": "AI와 지역 문화 및 방언",
+      "paragraphs": [
+        "Artificial intelligence chatbots are finally taking school-style exams about regional customs and local languages. The United Arab Emirates, Qatar, and Saudi Arabia have started setting difficult tests for AI models to check their cultural knowledge. When people ask international chatbots about traditional gatherings, the systems often struggle to understand local etiquette. Research labs across the Gulf region want to fix this problem by creating specialized evaluation systems.",
+        "Major global tech companies built powerful multilingual models, but these systems still fail to grasp everyday regional behaviors. For example, knowing what a traditional room is does not mean a chatbot understands visiting rules. Visitors must navigate complex social expectations regarding seating arrangements and coffee traditions. Abu Dhabi research teams realized that even advanced foreign systems stumble on these delicate cultural details.",
+        "To solve this issue, local institutes developed specific benchmarks that focus entirely on native dialects and heritage. The Technology Innovation Institute released a specialized chatbot designed to handle Emirati speech and social customs properly. Meanwhile, Qatar introduced its own advanced chatbot called Fanar to improve regional communication standards. These local innovations easily outperform massive global competitors when it comes to regional dialects.",
+        "AI benchmarks work very much like school examinations to measure a system's true understanding. Experts design hidden questions that change regularly so developers cannot simply memorize the answers beforehand. This clever testing method helps research teams decide which technologies to build next. Without these specialized exams, nobody can accurately tell whether a chatbot truly serves local communities well.",
+        "Global tech leaders are also testing cultural knowledge in other major markets like India to improve user experience. Since most people worldwide do not speak English natively, adapting technology to diverse cultures remains essential. As smaller regional chatbots score high marks on local exams, the future of artificial intelligence looks increasingly diverse. How will these culture-aware chatbots change the way we interact with technology daily?"
+      ],
+      "pull_quote": "Even strong multilingual models showed substantial difficulty on the hardest Emirati questions.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "benchmarks",
+          "word": "benchmark",
+          "meaning_ko": "기준, 벤치마크",
+          "definition_en": "A standard or point of reference against which things may be compared.",
+          "example": "This new test serves as a benchmark for AI performance."
+        },
+        {
+          "type": "word",
+          "in_text": "dialects",
+          "word": "dialect",
+          "meaning_ko": "방언, 사투리",
+          "definition_en": "A particular form of a language which is peculiar to a specific region.",
+          "example": "She speaks the local dialect fluently."
+        },
+        {
+          "type": "word",
+          "in_text": "customs",
+          "word": "custom",
+          "meaning_ko": "관습, 풍습",
+          "definition_en": "A traditional and widely accepted way of behaving in a specific society.",
+          "example": "It is an important custom to remove your shoes inside."
+        },
+        {
+          "type": "word",
+          "in_text": "heritage",
+          "word": "heritage",
+          "meaning_ko": "유산, 전통",
+          "definition_en": "The traditions, achievements, and beliefs that are part of the history of a group.",
+          "example": "The museum celebrates the rich heritage of the region."
+        },
+        {
+          "type": "word",
+          "in_text": "multilingual",
+          "word": "multilingual",
+          "meaning_ko": "다개국어의",
+          "definition_en": "Involving or using several different languages.",
+          "example": "She works as a multilingual customer support agent."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "set up",
+          "word": "set up",
+          "meaning_ko": "설립하다, 준비하다",
+          "definition_en": "To create or arrange something for a particular purpose.",
+          "example": "They decided to set up a new research lab."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "find out",
+          "word": "find out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To discover a fact or piece of information.",
+          "example": "I want to find out why the system crashed."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carry out",
+          "word": "carry out",
+          "meaning_ko": "수행하다",
+          "definition_en": "To perform or complete a task or activity.",
+          "example": "The team will carry out the tests tomorrow morning."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or solve something by thinking.",
+          "example": "We need to figure out how to solve this bug."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "rely on",
+          "word": "rely on",
+          "meaning_ko": "의존하다",
+          "definition_en": "To depend on someone or something with full trust.",
+          "example": "Many students rely on translation apps for homework."
+        }
+      ],
+      "questions": [
+        "What are some unique cultural customs or traditions in your own country that foreigners might find surprising?",
+        "Why do you think international AI chatbots struggle to understand local dialects and everyday manners?",
+        "Have you ever had a misunderstanding because of cultural differences or language barriers while traveling?",
+        "How important is it for modern technology to adapt to local regional cultures rather than using English only?",
+        "Do you think AI systems will eventually understand human emotions and cultural nuances as well as humans do?"
+      ]
+    }
   }
 ]
