@@ -8172,5 +8172,119 @@
         "If you were a political leader, what is the first issue you would try to fix?"
       ]
     }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10962583",
+    "title": "S. Korean economy continues to expand on AI-related investment: KDI",
+    "source": "koreaherald",
+    "published": "2026-12-08",
+    "level": null,
+    "sent_date": "2026-12-08",
+    "message_id": "1579759640659370004",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Business & Society",
+      "title": "Riding the AI Wave While Closing the Economic Gap",
+      "deck": "Artificial intelligence is driving massive growth in South Korea, but experts warn that everyday households and certain job markets are missing out on the boom.",
+      "topic_ko": "AI 경제 성장과 산업 격차",
+      "paragraphs": [
+        "South Korea is experiencing an economic expansion largely driven by massive investments in artificial intelligence and tech infrastructure. According to the Korea Development Institute, strong exports in semiconductors and electronic equipment continue to support solid manufacturing output across the country. As global demand for advanced technology keeps rising, tech-related industries are pulling ahead and bringing in record-breaking revenues.",
+        "Despite this impressive momentum in the tech sector, everyday consumer spending tells a surprisingly different and quieter story. Household income gains remain quite limited, meaning that ordinary people are not feeling the benefits of the national economic upturn. Financial pressures and high living costs weigh heavily on daily budgets, causing many families to hold back on discretionary shopping and leisure activities.",
+        "This uneven economic reality also creates noticeable disparities within the domestic labor market and local service industries. While high-tech manufacturing plants thrive, domestic-facing service sectors struggle with declining output and slow employment recovery. Young workers, especially those in their twenties who frequently rely on temporary service jobs, face tougher challenges finding stable work during this period.",
+        "Meanwhile, the housing market continues to show rising prices and rents across the greater capital region despite cooling trends elsewhere. These contrasting economic signals highlight a pressing need for policymakers to address imbalances between booming export giants and struggling domestic sectors. Balancing high-tech innovation with inclusive growth remains a crucial challenge for the country's future economic stability.",
+        "As technology reshapes modern industries so rapidly, how can society ensure that financial gains are shared more evenly among everyone? Thinking about these changing economic trends can help us better understand the complex challenges facing young job seekers today. What steps do you think governments should take to bridge the widening gap between thriving tech sectors and everyday workers?"
+      ],
+      "pull_quote": "As technology reshapes modern industries so rapidly, how can society ensure that financial gains are shared more evenly among everyone?",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "momentum",
+          "word": "momentum",
+          "meaning_ko": "추동력, 탄력",
+          "definition_en": "The ability to keep increasing, growing, or developing at a fast pace.",
+          "example": "The clean energy project is gaining strong momentum this year."
+        },
+        {
+          "type": "word",
+          "in_text": "disparities",
+          "word": "disparity",
+          "meaning_ko": "격차, 불균형",
+          "definition_en": "A great difference, often one that is unfair.",
+          "example": "The report highlights a growing income disparity in major cities."
+        },
+        {
+          "type": "word",
+          "in_text": "discretionary",
+          "word": "discretionary",
+          "meaning_ko": "자유 재량의, 부수적인",
+          "definition_en": "Available for use at one's own discretion, especially for non-essential spending.",
+          "example": "My monthly discretionary budget is spent mostly on hobbies."
+        },
+        {
+          "type": "word",
+          "in_text": "imbalances",
+          "word": "imbalance",
+          "meaning_ko": "불균형",
+          "definition_en": "A lack of balance or proportion between two or more things.",
+          "example": "Trade imbalances between the two countries caused serious concerns."
+        },
+        {
+          "type": "word",
+          "in_text": "stability",
+          "word": "stability",
+          "meaning_ko": "안정성",
+          "definition_en": "The state of being stable and not easily changed or upset.",
+          "example": "Financial stability is essential before buying a new home."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pulling ahead",
+          "word": "pull ahead",
+          "meaning_ko": "앞서 나가다",
+          "definition_en": "To move forward or become more successful than competitors.",
+          "example": "Our team started slowly but soon managed to pull ahead."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "hold back",
+          "word": "hold back",
+          "meaning_ko": "참다, 망설이다, 억제하다",
+          "definition_en": "To hesitate or refrain from doing or spending something.",
+          "example": "Many customers hold back from buying expensive items online."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "rely on",
+          "word": "rely on",
+          "meaning_ko": "의존하다",
+          "definition_en": "To depend on someone or something for support or survival.",
+          "example": "Freelancers often rely on flexible gig work for income."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cooling",
+          "word": "cool down",
+          "meaning_ko": "진정되다, 식다",
+          "definition_en": "To become calmer or less intense after a period of high activity.",
+          "example": "The housing market is finally beginning to cool down."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bringing in",
+          "word": "bring in",
+          "meaning_ko": "수입을 올리다, 가져오다",
+          "definition_en": "To earn a particular amount of money or introduce something new.",
+          "example": "My new online side project is bringing in extra cash."
+        }
+      ],
+      "questions": [
+        "How does the rapid growth of artificial intelligence affect your daily life and routine?",
+        "Why do you think high-tech economic booms often fail to improve everyday household incomes quickly?",
+        "In what ways are young job seekers in your country experiencing difficulties in the current economy?",
+        "What strategies can individuals use to protect their personal finances during economic downturns?",
+        "If you were a policymaker, how would you support both tech industries and local small businesses?"
+      ]
+    }
   }
 ]
