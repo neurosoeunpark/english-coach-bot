@@ -64,7 +64,7 @@ CLASS_TIME = env("CLASS_TIME", "19:20")
 DRY_RUN = env("DRY_RUN") == "1"
 LLM_TIME_BUDGET = int(env("LLM_TIME_BUDGET", "720"))   # 성공할 때까지 LLM을 다시 시도하는 최대 시간(초)
 LLM_ROUND_PAUSE = 30                                    # 한 바퀴 실패 후 쉬는 시간(초)
-ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "sedaily:0.15,conversation:0.2,npr:0.15,restofworld:0.1,koreaherald:0.1,ted:0.1,bbc:0.08,bbckorea:0.07,sciencedaily:0.07,psyche:0.05"))
+ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "conversation:0.15,npr:0.15,ted:0.12,restofworld:0.1,koreaherald:0.1,sciencedaily:0.1,sedaily:0.08,psyche:0.08,bbc:0.07,bbckorea:0.05"))
 
 RETRYABLE = {429, 500, 502, 503, 504}
 WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
@@ -475,6 +475,7 @@ Rules:
 - deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
 - paragraphs: exactly 5 paragraphs of 55-70 words each (250-350 words in total; count them — articles under 250 words are rejected). Level B1-B2: clear sentences of 12-20 words, natural, lively English with a few useful phrasal verbs and collocations. Write it in your own words; never copy sentences from the source.
+- Tone: light, curious and friendly — something a young adult would enjoy chatting about over coffee. Avoid politics, conflict and tragedy; if the source touches them, focus on the everyday, human or practical angle instead.
 - Structure: a vivid opening hook → what happened or what the idea is → why it matters / different views → a closing thought or question that invites discussion.
 - pull_quote: one striking sentence (at most 20 words) taken word for word from YOUR paragraphs, without quotation marks.
 - The source may be in English or Korean; always write in English.
@@ -621,7 +622,7 @@ def run_articles() -> None:
 
     with tempfile.TemporaryDirectory() as tmp:
         out = OUT_DIR if DRY_RUN else Path(tmp)
-        stem = f"The-Morning-Reader-{today:%Y-%m-%d}"
+        stem = f"The-Morning-Reader-No{issue_no}-{today:%Y-%m-%d}"
         pdf, png = journal.render_files(a, out, issue_no=issue_no, day=today,
                                         source_line=source_line(c), stem=stem)
         header = f"📰 **[오늘의 아티클]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]}) · No. {issue_no}"

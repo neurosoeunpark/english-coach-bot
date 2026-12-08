@@ -29,16 +29,18 @@ english-coach-bot/
 
   | 키 | 소스 | 기본 가중치 |
   |---|---|---|
-  | `conversation` | The Conversation (전문가 해설) | 0.2 |
-  | `sedaily` | 서울경제 영문판 | 0.15 |
-  | `npr` | NPR | 0.15 |
+  | `conversation` | The Conversation (전문가 해설) | 0.15 |
+  | `npr` | NPR (기술·과학·건강·문화·음식 분야) | 0.15 |
+  | `ted` | TED (강연 소개글) | 0.12 |
   | `restofworld` | Rest of World (세계 테크) | 0.1 |
   | `koreaherald` | The Korea Herald | 0.1 |
-  | `ted` | TED (강연 소개글) | 0.1 |
-  | `bbc` | BBC News | 0.08 |
-  | `bbckorea` | BBC 코리아 (한국어 기사 → 영어로 작성) | 0.07 |
-  | `sciencedaily` | ScienceDaily | 0.07 |
-  | `psyche` | Psyche (심리 에세이) | 0.05 |
+  | `sciencedaily` | ScienceDaily | 0.1 |
+  | `sedaily` | 서울경제 영문판 | 0.08 |
+  | `psyche` | Psyche (심리 에세이) | 0.08 |
+  | `bbc` | BBC News (기술·과학·문화·건강 분야) | 0.07 |
+  | `bbckorea` | BBC 코리아 (한국어 기사 → 영어로 작성) | 0.05 |
+
+  **무거운 주제 거르기:** 정치·전쟁·사건사고·재판 같은 주제는 제목·요약의 키워드로 걸러서 소재로 쓰지 않아요. 기준은 `scripts/articles.py`의 `HEAVY_EN`, `HEAVY_KO` 목록이에요. 글의 톤도 "커피 마시며 얘기할 만한 가벼운 주제"로 쓰도록 지시합니다.
 
   RSS 소스를 더 넣으려면 `scripts/articles.py`의 `RSS_SOURCES`에 한 줄 추가하고 `ARTICLE_WEIGHTS`에 키를 넣으면 됩니다.
 - LLM(Gemini → Groq 폴백)이 소재를 바탕으로 **B1-B2 수준, 250-350단어의 매거진 기사**를 새로 씁니다. 섹션명, 부제, 인용구도 함께 씁니다. 원문 문장은 베끼지 않고, 사실은 원문에 있는 것만 씁니다.

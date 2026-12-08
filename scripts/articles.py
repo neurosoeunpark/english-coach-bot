@@ -34,12 +34,16 @@ MAX_ENRICH_PER_SOURCE = 15
 # RSS 하나로 충분한 소스: 키 → (표시 이름, 피드 주소들, 링크 필터 정규식, Discord 색)
 RSS_SOURCES = {
     "conversation": ("The Conversation", ["https://theconversation.com/global/articles.atom"], r"", 0xD8352A),
-    "npr": ("NPR", ["https://feeds.npr.org/1001/rss.xml"], r"", 0x3366CC),
+    # NPR: 종합 뉴스 대신 기술·과학·건강·문화·음식 분야
+    "npr": ("NPR", [f"https://feeds.npr.org/{n}/rss.xml" for n in (1019, 1007, 1128, 1008, 1053)], r"", 0x3366CC),
     "restofworld": ("Rest of World", ["https://restofworld.org/feed/latest/"], r"", 0x111111),
     "koreaherald": ("The Korea Herald", ["https://www.koreaherald.com/rss/newsAll"], r"", 0x00529B),
     "sciencedaily": ("ScienceDaily", ["https://www.sciencedaily.com/rss/top.xml"], r"/releases/", 0x2E7D32),
     "psyche": ("Psyche", ["https://psyche.co/feed"], r"", 0x6A1B9A),
-    "bbc": ("BBC News", ["https://feeds.bbci.co.uk/news/rss.xml"], r"/news/articles/", 0xBB1919),
+    # BBC: 종합 뉴스 대신 기술·과학·문화·건강 분야
+    "bbc": ("BBC News", [f"https://feeds.bbci.co.uk/news/{sec}/rss.xml" for sec in
+                         ("technology", "science_and_environment", "entertainment_and_arts", "health")],
+            r"/news/articles/", 0xBB1919),
     "bbckorea": ("BBC News Korea", ["https://feeds.bbci.co.uk/korean/rss.xml"], r"/korean/", 0xBB1919),  # 한국어 기사
 }
 SOURCE_LABELS = {"sedaily": "Seoul Economic Daily", "ted": "TED",
@@ -363,11 +367,43 @@ def parse_weights(spec: str) -> dict[str, float]:
     return {k: v for k, v in weights.items() if k in COLLECTORS and v > 0}
 
 
+# 무거운 주제(정치·전쟁·사건사고·재판 등)는 제목·요약에 이런 말이 있으면 후보에서 뺀다.
+HEAVY_EN = re.compile(r"\b(?:" + "|".join([
+    r"politic\w*", r"election\w*", r"vot(?:e|er|ers|ing)", r"ballot\w*", r"president\w*", r"prime minister",
+    r"minister\w*", r"senat\w*", r"congress\w*", r"lawmaker\w*", r"parliament\w*", r"administration",
+    r"white house", r"republican\w*", r"democrat\w*", r"trump\w*", r"biden", r"netanyahu", r"putin",
+    r"xi jinping", r"kim jong", r"israel\w*", r"gaza", r"hamas", r"hezbollah", r"ukrain\w*", r"russia\w*",
+    r"iran\w*", r"north korea\w*", r"war", r"wars", r"warfare", r"military", r"troops?", r"missiles?",
+    r"nuclear weapons?", r"army", r"airstrikes?", r"attack\w*", r"terror\w*", r"bomb\w*", r"shooting\w*",
+    r"gunm[ae]n", r"kill\w*", r"murder\w*", r"dead", r"deaths?", r"die[sd]?", r"dying", r"fatal\w*",
+    r"suicide", r"abuse\w*", r"assault\w*", r"rape\w*", r"arrest\w*", r"prison\w*", r"jail\w*",
+    r"court", r"courts", r"judges?", r"lawsuits?", r"sued", r"prosecut\w*", r"indict\w*", r"impeach\w*",
+    r"tariffs?", r"sanctions?", r"protest\w*", r"riots?", r"coup", r"scandal\w*", r"corrupt\w*",
+    r"immigra\w*", r"deport\w*", r"refugees?", r"abortion", r"shutdown", r"coalition",
+    r"disput\w*", r"tensions?", r"conflicts?", r"crisis", r"hostages?",
+]) + r")\b", re.I)
+HEAVY_KO = re.compile("|".join([
+    "대통령", "대선", "총선", "선거", "국회", "의원", "정당", "여당", "야당", "장관", "총리", "정부", "탄핵",
+    "검찰", "기소", "재판", "법원", "구속", "체포", "북한", "미사일", "전쟁", "군사", "공습", "테러", "사망",
+    "숨져", "숨진", "살해", "살인", "피살", "참사", "폭행", "성폭력", "트럼프", "이스라엘", "가자", "우크라이나",
+    "러시아", "이란", "관세", "시위",
+]))
+HEAVY_URL = re.compile(r"/(?:politics|world|national|nation|crime|opinion|market|finance)/", re.I)
+
+
+def is_heavy(c: Candidate) -> bool:
+    text = f"{c.title} {c.description}"
+    return bool(HEAVY_EN.search(text) or HEAVY_KO.search(text) or HEAVY_URL.search(c.url))
+
+
 def collect_all(sources) -> dict[str, list[Candidate]]:
     out = {}
     for s in sources:
         try:
-            out[s] = COLLECTORS[s]()
+            got = COLLECTORS[s]()
+            out[s] = [c for c in got if not is_heavy(c)]
+            if len(got) != len(out[s]):
+                print(f"[{s}] 무거운 주제 {len(got) - len(out[s])}개 제외")
         except Exception as e:  # 한 소스가 망가져도 나머지는 진행
             print(f"[{s}] 수집 중 오류: {e}")
             out[s] = []
