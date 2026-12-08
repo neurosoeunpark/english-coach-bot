@@ -62,6 +62,8 @@ DISCORD_BOT_TOKEN = env("DISCORD_BOT_TOKEN")
 DISCORD_CHANNEL_ID = env("DISCORD_CHANNEL_ID")
 CLASS_TIME = env("CLASS_TIME", "19:20")
 DRY_RUN = env("DRY_RUN") == "1"
+LLM_TIME_BUDGET = int(env("LLM_TIME_BUDGET", "720"))   # 성공할 때까지 LLM을 다시 시도하는 최대 시간(초)
+LLM_ROUND_PAUSE = 30                                    # 한 바퀴 실패 후 쉬는 시간(초)
 ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "sedaily:0.15,conversation:0.2,npr:0.15,restofworld:0.1,koreaherald:0.1,ted:0.1,bbc:0.08,bbckorea:0.07,sciencedaily:0.07,psyche:0.05"))
 
 RETRYABLE = {429, 500, 502, 503, 504}
@@ -138,7 +140,7 @@ def save_history(history: list[dict]) -> None:
 
 
 # ───────────────────────── LLM ─────────────────────────
-def post_with_retry(url: str, *, headers: dict, payload: dict, attempts: int = 2) -> dict:
+def post_with_retry(url: str, *, headers: dict, payload: dict, attempts: int = 3) -> dict:
     last = ""
     for i in range(attempts):
         try:
@@ -149,7 +151,7 @@ def post_with_retry(url: str, *, headers: dict, payload: dict, attempts: int = 2
             continue
         if r.status_code in RETRYABLE:
             last = f"HTTP {r.status_code}: {r.text[:300]}"
-            time.sleep(8 * (i + 1))
+            time.sleep(15 * (i + 1))   # 서버 혼잡(503 등)은 조금 기다리면 풀리는 경우가 많다
             continue
         if not r.ok:
             raise RuntimeError(f"HTTP {r.status_code}: {r.text[:500]}")
@@ -211,18 +213,42 @@ def generate_json(system: str, user: str, validate) -> dict:
     if not providers:
         raise RuntimeError("GEMINI_API_KEY 또는 GROQ_API_KEY가 설정되지 않았습니다.")
 
-    errors = []
-    for name, fn in providers:
-        for attempt in range(1, 3):
-            try:
-                obj = json.loads(strip_fences(fn(system, user)))
-                validate(obj)
-                print(f"[LLM] {name} 응답 OK (시도 {attempt})")
-                return obj
-            except Exception as e:  # 파싱·검증 실패 포함
-                errors.append(f"{name}#{attempt}: {e}")
-                print(f"[LLM] {name} 시도 {attempt} 실패: {e}", file=sys.stderr)
-    raise RuntimeError("모든 LLM 호출 실패 — " + " | ".join(errors))
+    # 성공할 때까지 LLM_TIME_BUDGET초 동안 서비스를 번갈아 계속 시도한다.
+    #   - 검증 실패: 이유를 알려 주고 같은 서비스에 고쳐 달라고 한다 (한 번에 최대 3회)
+    #   - HTTP 오류(혼잡 등): 다음 서비스로 넘어가고, 한 바퀴 돌면 잠시 쉬었다 다시 시작
+    deadline = time.monotonic() + LLM_TIME_BUDGET
+    errors: list[str] = []
+    rnd = 0
+    while True:
+        rnd += 1
+        for name, fn in providers:
+            feedback = ""
+            for attempt in range(1, 4):
+                tag = f"{name} {rnd}-{attempt}"
+                try:
+                    obj = json.loads(strip_fences(fn(system, user + feedback)))
+                    validate(obj)
+                    print(f"[LLM] {tag} 응답 OK")
+                    return obj
+                except ValueError as e:  # JSON 파싱·검증 실패
+                    errors.append(f"{tag}: {e}")
+                    print(f"[LLM] {tag} 실패: {e}", file=sys.stderr)
+                    feedback = (f"\n\nYOUR PREVIOUS ANSWER WAS REJECTED: {getattr(e, 'hint', '') or e}\n"
+                                "Fix this and return the complete corrected JSON object.")
+                except Exception as e:  # HTTP 오류 등
+                    errors.append(f"{tag}: {str(e)[:200]}")
+                    print(f"[LLM] {tag} 실패: {e}", file=sys.stderr)
+                    break
+                if time.monotonic() > deadline:
+                    break
+            if time.monotonic() > deadline:
+                break
+        if time.monotonic() + LLM_ROUND_PAUSE > deadline:
+            break
+        print(f"[LLM] {rnd}번째 바퀴 실패 → {LLM_ROUND_PAUSE}초 쉬고 다시 시도", file=sys.stderr)
+        time.sleep(LLM_ROUND_PAUSE)
+    raise RuntimeError(f"모든 LLM 호출 실패 ({rnd}바퀴, {LLM_TIME_BUDGET // 60}분) — 최근 오류: "
+                       + " | ".join(errors[-6:]))
 
 
 def _require_str(d: dict, keys: list[str], where: str) -> None:
@@ -448,7 +474,7 @@ Rules:
 - title: a sharp, magazine-style English headline in Title Case (at most 10 words). Do not copy the source title.
 - deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
-- paragraphs: 4-5 paragraphs, 250-350 words in total. Level B1-B2: clear sentences of 12-20 words, natural, lively English with a few useful phrasal verbs and collocations. Write it in your own words; never copy sentences from the source.
+- paragraphs: exactly 5 paragraphs of 55-70 words each (250-350 words in total; count them — articles under 250 words are rejected). Level B1-B2: clear sentences of 12-20 words, natural, lively English with a few useful phrasal verbs and collocations. Write it in your own words; never copy sentences from the source.
 - Structure: a vivid opening hook → what happened or what the idea is → why it matters / different views → a closing thought or question that invites discussion.
 - pull_quote: one striking sentence (at most 20 words) taken word for word from YOUR paragraphs, without quotation marks.
 - The source may be in English or Korean; always write in English.
@@ -473,19 +499,28 @@ def validate_article(obj: dict) -> None:
         raise ValueError("paragraphs 3개 미만")
     n = article_words(obj)
     if not ARTICLE_MIN_WORDS <= n <= ARTICLE_MAX_WORDS:
-        raise ValueError(f"본문 {n}단어 (허용 {ARTICLE_MIN_WORDS}-{ARTICLE_MAX_WORDS})")
+        e = ValueError(f"본문 {n}단어 (허용 {ARTICLE_MIN_WORDS}-{ARTICLE_MAX_WORDS})")
+        e.hint = (f"the article has only {n} words; it must be 250-350 words. Add about {300 - n} words: "
+                  "more detail, an example, or another point of view." if n < ARTICLE_MIN_WORDS else
+                  f"the article has {n} words; shorten it to 250-350 words.")
+        raise e
     voc = obj.get("vocab")
     if not isinstance(voc, list) or len(voc) < VOCAB_N:
         raise ValueError(f"vocab {VOCAB_N}개 미만")
     for j, v in enumerate(voc[:VOCAB_N]):
         _require_str(v, ["word", "meaning_ko", "definition_en", "example"], f"vocab[{j}]")
+    for v in voc:   # 한 단어짜리를 구동사로 표시했으면 단어·표현으로 옮긴다
+        if str(v.get("type", "")).lower().startswith("phrasal") and len(str(v.get("word", "")).split()) < 2:
+            v["type"] = "word"
     kinds = [str(v.get("type", "")).lower() for v in voc[:VOCAB_N]]
     singles = [v for v, k in zip(voc, kinds) if k == "word"]
     pvs = [v for v, k in zip(voc, kinds) if k.startswith("phrasal")]
     if len(singles) != VOCAB_N // 2 or len(pvs) != VOCAB_N // 2:
-        raise ValueError(f"vocab 단어 {len(singles)}개·구동사 {len(pvs)}개 (각 {VOCAB_N // 2}개 필요)")
-    if any(len(v["word"].split()) < 2 for v in pvs):
-        raise ValueError("type=phrasal_verb 항목이 구동사 형태가 아님")
+        e = ValueError(f"vocab 단어 {len(singles)}개·구동사 {len(pvs)}개 (각 {VOCAB_N // 2}개 필요)")
+        e.hint = (f"vocab must have exactly 5 type \"word\" items and 5 type \"phrasal_verb\" items "
+                  f"(you gave {len(singles)} and {len(pvs)}). A phrasal verb is verb + particle like \"level off\"; "
+                  "if needed, rewrite a sentence of the article so it uses another phrasal verb.")
+        raise e
     qs = obj.get("questions")
     if not isinstance(qs, list) or len([q for q in qs if isinstance(q, str) and q.strip()]) < 5:
         raise ValueError("questions 5개 미만")
