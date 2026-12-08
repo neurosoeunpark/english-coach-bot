@@ -8058,5 +8058,119 @@
         "Do you think AI systems will eventually understand human emotions and cultural nuances as well as humans do?"
       ]
     }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+    "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+    "source": "npr",
+    "published": "2026-12-07",
+    "level": null,
+    "sent_date": "2026-12-08",
+    "message_id": "1579718346654355459",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "World News",
+      "title": "A Major Political Shift Shakes Up Israel And Washington",
+      "deck": "Israeli opposition leader Gadi Eisenkot prepares to form a new government while veteran American leaders announce surprising career changes.",
+      "topic_ko": "국제 정치 변화와 주요 인사",
+      "paragraphs": [
+        "The political landscape in the Middle East is facing a massive transformation as veteran leaders step aside. Israeli opposition leader Gadi Eisenkot recently announced that he has secured enough support to form a new government. This major development aims to finally end the long reign of current Prime Minister Benjamin Netanyahu and his hard-right coalition partners.",
+        "With a strict midnight deadline approaching, Eisenkot quickly reached out to President Isaac Herzog to confirm his new coalition. He proudly posted a short message on social media to declare his success. Opposition parties across the country united together to replace the current administration and bring a completely fresh direction to national politics.",
+        "Meanwhile, political changes are also happening across the ocean in the United States government. Senator Chuck Schumer of New York recently shocked supporters by announcing he will not seek reelection. His upcoming retirement will officially end more than fifty years of dedicated public service and open up a competitive leadership race.",
+        "Before he steps down, Schumer must work hard to avoid a government shutdown by the approaching Friday deadline. He needs to collaborate closely with his congressional colleagues to secure essential government funding. Lawmakers are currently dealing with multiple pressing legislative priorities before power shifts in Washington next January.",
+        "These dramatic events remind us how quickly political power can change at the highest levels. Whether dealing with sudden leadership swaps or upcoming retirements, nations constantly adapt to new figures. How will these fresh political faces manage their massive responsibilities in the coming years?"
+      ],
+      "pull_quote": "This major development aims to finally end the long reign of current Prime Minister Benjamin Netanyahu and his hard-right coalition partners.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "landscape",
+          "word": "landscape",
+          "meaning_ko": "풍경, 정세",
+          "definition_en": "The general characteristics of a situation",
+          "example": "The political landscape is changing rapidly today."
+        },
+        {
+          "type": "word",
+          "in_text": "coalition",
+          "word": "coalition",
+          "meaning_ko": "연합, 연립 정부",
+          "definition_en": "An alliance for combined action",
+          "example": "The parties formed a strong coalition government."
+        },
+        {
+          "type": "word",
+          "in_text": "deadline",
+          "word": "deadline",
+          "meaning_ko": "마감 기한",
+          "definition_en": "The latest time or date by which something should be completed",
+          "example": "We must finish this report before the deadline."
+        },
+        {
+          "type": "word",
+          "in_text": "retirement",
+          "word": "retirement",
+          "meaning_ko": "은퇴",
+          "definition_en": "The action of leaving one's job and stopping work",
+          "example": "He is planning a relaxing trip after his retirement."
+        },
+        {
+          "type": "word",
+          "in_text": "priorities",
+          "word": "priority",
+          "meaning_ko": "우선순위",
+          "definition_en": "A thing that is regarded as more important than others",
+          "example": "Studying English is my top priority this month."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "step aside",
+          "word": "step aside",
+          "meaning_ko": "자리에서 물러나다",
+          "definition_en": "To leave a job or position so someone else can take over",
+          "example": "The old manager decided to step aside for younger staff."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "reached out",
+          "word": "reach out",
+          "meaning_ko": "연락하다, 도움을 내밀다",
+          "definition_en": "To show that you are interested in someone and want to help",
+          "example": "Please reach out if you need any assistance."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring",
+          "word": "bring about",
+          "meaning_ko": "야기하다, 초래하다",
+          "definition_en": "To cause something to happen",
+          "example": "New leaders want to bring about positive reforms."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "steps down",
+          "word": "step down",
+          "meaning_ko": "사임하다, 물러나다",
+          "definition_en": "To resign or leave an important position",
+          "example": "The CEO will step down at the end of the year."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "dealing with",
+          "word": "deal with",
+          "meaning_ko": "처리하다, 다루다",
+          "definition_en": "To take action in order to achieve something or solve a problem",
+          "example": "She knows how to deal with difficult clients."
+        }
+      ],
+      "questions": [
+        "What do you usually think when you hear news about sudden political changes?",
+        "Why do you think political leaders sometimes stay in power for so many years?",
+        "How would you feel if a politician who served for fifty years suddenly retired?",
+        "Do you prefer following international news or local news in your daily life?",
+        "If you were a political leader, what is the first issue you would try to fix?"
+      ]
+    }
   }
 ]
