@@ -64,7 +64,7 @@ CLASS_TIME = env("CLASS_TIME", "19:20")
 DRY_RUN = env("DRY_RUN") == "1"
 LLM_TIME_BUDGET = int(env("LLM_TIME_BUDGET", "720"))   # 성공할 때까지 LLM을 다시 시도하는 최대 시간(초)
 LLM_ROUND_PAUSE = 30                                    # 한 바퀴 실패 후 쉬는 시간(초)
-ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "conversation:0.15,npr:0.15,ted:0.12,restofworld:0.1,koreaherald:0.1,sciencedaily:0.1,sedaily:0.08,psyche:0.08,bbc:0.07,bbckorea:0.05"))
+ARTICLE_WEIGHTS = art.parse_weights(env("ARTICLE_WEIGHTS", "engoo:0.15,conversation:0.15,npr:0.15,ted:0.12,restofworld:0.1,koreaherald:0.1,sciencedaily:0.1,sedaily:0.08,psyche:0.08,bbc:0.07,bbckorea:0.05"))
 
 RETRYABLE = {429, 500, 502, 503, 504}
 WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
@@ -460,8 +460,33 @@ ARTICLE_COUNT = int(env("ARTICLE_COUNT", "3"))   # 아침마다 보낼 아티클
 ISSUE_START = env("ISSUE_START", "2026-12-08")   # 이 날짜부터 보낸 아티클로 No. 번호를 센다 (첫 호 = No. 1)
 OUT_DIR = ROOT / "out"
 # 토픽은 이 목록 중 하나만 쓴다 (하루 안에서 겹치지 않게). LIGHT_TOPICS 중 하나는 매일 꼭 들어간다.
-TOPICS = ["Tech", "Economics", "Science", "Health", "Environment", "Society", "Crime"]
-LIGHT_TOPICS = ["Lifestyle", "Food", "Travel", "Animals", "Hobbies", "Pop Culture"]
+# 토픽 → 범위 설명 (AI가 이 설명을 보고 분류한다)
+TOPIC_GUIDE = {
+    "Tech": "AI, apps, gadgets, the internet, and how people or companies use technology",
+    "Business": "companies, startups, brands, products, marketing, exports and entrepreneurs",
+    "Economics": "the economy as a whole: prices, interest rates, markets, investment, jobs data, trade policy",
+    "Science": "research and discoveries in physics, chemistry, biology and similar fields",
+    "Space": "astronomy, planets, rockets and space exploration",
+    "Health": "the body, medicine, illness, fitness and wellbeing",
+    "Psychology": "the mind, emotions, habits, personality and how people think and behave",
+    "Environment": "climate, nature, pollution, energy and sustainability",
+    "Education": "schools, universities, learning and studying, including languages",
+    "Work": "careers, workplaces, office life, remote work and job hunting",
+    "Society": "social trends, generations, communities, cities and everyday social issues",
+    "Crime": "crime, scams, police and safety",
+    # 가벼운 토픽
+    "Lifestyle": "daily routines, home, self-care, small habits and modern living",
+    "Food": "food, drinks, cafes, cooking and eating out",
+    "Travel": "trips, places, holidays and getting around",
+    "Animals": "pets and wildlife",
+    "Hobbies": "games, crafts, collecting, outdoor activities and other pastimes",
+    "Pop Culture": "movies, TV, music, celebrities, internet trends and memes",
+    "Sports": "sports, athletes, matches and fitness events",
+    "Arts": "art, design, books, museums and performances",
+    "Fashion": "clothes, style, beauty and trends",
+}
+LIGHT_TOPICS = ["Lifestyle", "Food", "Travel", "Animals", "Hobbies", "Pop Culture", "Sports", "Arts", "Fashion"]
+TOPICS = [t for t in TOPIC_GUIDE if t not in LIGHT_TOPICS]
 ALL_TOPICS = TOPICS + LIGHT_TOPICS                            # DRY_RUN일 때 PDF를 남겨 두는 곳 (git 제외)
 
 ARTICLE_SYSTEM = """You are a features writer for an English-language magazine and an English coach for a Korean B1-B2 learner who enjoys current, youth-friendly topics.
@@ -475,7 +500,8 @@ Return ONLY a JSON object with exactly this shape:
  "questions": ["...", "...", "...", "...", "..."]}
 
 Rules:
-- topic: the broad section, EXACTLY one of: {topics}. Pick the best fit; never invent a new one.
+- topic: the broad section, EXACTLY one of the names below. Pick the one that matches the MAIN subject of YOUR article (e.g. a story about using AI tools is Tech even if the users are businesses; a story about one company or startup is Business; Economics is only for the economy as a whole). Never invent a new one.
+{topics}
 - title: a sharp, magazine-style English headline in Title Case (at most 10 words). Do not copy the source title.
 - deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
@@ -492,7 +518,7 @@ Rules:
   * then 5 with type "phrasal_verb": true phrasal verbs (verb + particle such as up/off/out/down/on/into), e.g. "level off", "back up", "soak up". word = base form only, without objects (write "put on", not "put on weight"). Make sure the article naturally uses at least 5 different phrasal verbs.
   * in_text: the exact form as it appears in the article (e.g. word "soak up" → in_text "soaks up"; "back up" → "back him up").
   * meaning_ko is short; definition_en is a short learner's-dictionary-style English definition (at most 14 words, no Korean); example is one new natural English sentence (at most 10 words).
-- questions: exactly 5 open-ended small-talk questions in English (8-16 words each) for discussing the article with a tutor, going from easy and personal to opinion-based.""".replace("{topics}", ", ".join(ALL_TOPICS))
+- questions: exactly 5 open-ended small-talk questions in English (8-16 words each) for discussing the article with a tutor, going from easy and personal to opinion-based.""".replace("{topics}", "\n".join(f"  * {t}: {d}" for t, d in TOPIC_GUIDE.items()))
 
 
 def article_words(a: dict) -> int:
