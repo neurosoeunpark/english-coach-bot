@@ -22,7 +22,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40   # LLM 재시도(최대 12분)가 복습·아티클에서 각각 돌 수 있어 여유 있게
+    timeout-minutes: 60   # 보통 2~3분이면 끝나지만, LLM 재시도(호출당 최대 12분)가 겹치는 날을 대비
     steps:
       - uses: actions/checkout@v4
 
@@ -50,6 +50,7 @@ jobs:
           ARTICLE_WEIGHTS: ${{ vars.ARTICLE_WEIGHTS }}
           ISSUE_START: ${{ vars.ISSUE_START }}
           LLM_TIME_BUDGET: ${{ vars.LLM_TIME_BUDGET }}
+          ARTICLE_COUNT: ${{ vars.ARTICLE_COUNT }}
         run: python scripts/send_cheat_sheet.py --mode ${{ inputs.mode }}
 
       - name: Commit history
