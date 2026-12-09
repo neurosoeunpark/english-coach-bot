@@ -1098,5 +1098,27 @@
         "my_line": "I decided to stick with my morning study routine even though it is getting colder."
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "sent_at": "2026-12-09T09:40:27.379285+00:00",
+    "verbs": [
+      {
+        "verb": "run by",
+        "meaning_ko": "간단히 상의하다, 의견을 물어보다",
+        "replaces": "ask",
+        "nuance_ko": "정식 결재 전 상대방의 생각이나 반응을 가볍게 체크해보고 싶을 때 자주 씁니다.",
+        "example": "Let me run this quick marketing idea by my manager before our meeting.",
+        "my_line": "I need to run a new project schedule by my team leader today."
+      },
+      {
+        "verb": "back up",
+        "meaning_ko": "뒷받침하다, 증명하다",
+        "replaces": "support",
+        "nuance_ko": "주장이나 데이터의 신뢰성을 높이기 위해 근거를 더해줄 때 주로 활용합니다.",
+        "example": "You need to back up your weekly report with some real sales data.",
+        "my_line": "I always try to back up my arguments with clear numbers during presentations."
+      }
+    ]
   }
 ]
