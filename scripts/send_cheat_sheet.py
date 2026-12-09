@@ -463,7 +463,7 @@ ARTICLE_SYSTEM = """You are a features writer for an English-language magazine a
 Using the SOURCE material below only as background, write ONE original magazine-style feature for the learner to read before a 1:1 online English lesson. It will be printed like a page in an international magazine.
 
 Return ONLY a JSON object with exactly this shape:
-{"kicker": "...", "title": "...", "deck": "...", "topic_ko": "...",
+{"kicker": "...", "topic": "...", "title": "...", "deck": "...", "topic_ko": "...",
  "paragraphs": ["...", "...", "...", "..."],
  "pull_quote": "...",
  "vocab": [{"type": "word", "word": "...", "in_text": "...", "meaning_ko": "...", "definition_en": "...", "example": "..."}],
@@ -471,6 +471,7 @@ Return ONLY a JSON object with exactly this shape:
 
 Rules:
 - kicker: the magazine section, 1-3 English words (e.g. "Technology", "Health & Science", "Society", "Ideas", "Culture", "Business").
+- topic: the specific topic in 2-5 English words, Title Case (e.g. "Holiday Gut Health", "AI Language Tests", "Walking and Foot Health").
 - title: a sharp, magazine-style English headline in Title Case (at most 10 words). Do not copy the source title.
 - deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
@@ -530,6 +531,7 @@ def validate_article(obj: dict) -> None:
 def clean_article(obj: dict) -> dict:
     return {
         "kicker": obj["kicker"].strip(),
+        "topic": (obj.get("topic") or "").strip() if isinstance(obj.get("topic"), str) else "",
         "title": obj["title"].strip(),
         "deck": obj["deck"].strip(),
         "topic_ko": obj["topic_ko"].strip(),
@@ -544,21 +546,23 @@ def clean_article(obj: dict) -> dict:
 
 
 def source_line(c: "art.Candidate") -> str:
-    if c.source == "ted":
-        who = f"the TED talk by {c.speaker}" if c.speaker else "a TED talk"
-        return f"Inspired by {who}" + (f" · {c.event}" if c.event else "")
-    return f"Adapted from reporting by {art.SOURCE_LABELS.get(c.source, c.source)}"
+    """출처 이름 (PDF에서는 이 이름에 원문 링크가 걸린다)"""
+    label = art.SOURCE_LABELS.get(c.source, c.source)
+    if c.source == "ted" and c.speaker:
+        return f"{label} · {c.speaker}"
+    return label
 
 
 def build_article_embed(c: "art.Candidate", a: dict, png_name: str) -> dict:
     vocab = "\n".join(f"`{v['word']}` {v['meaning_ko']}" for v in a["vocab"])
     return {
         "title": clip(a["title"], 256),
+        "url": c.url,
         "color": art.SOURCE_COLORS.get(c.source, 0x99AAB5),
         "description": clip(f"🏷️ **{a['topic_ko']}** · {article_words(a)} words\n*{a['deck']}*", 4096),
         "fields": [{"name": f"📝 Vocab {len(a['vocab'])} (한국어 뜻)", "value": clip(vocab, 1024), "inline": False}],
         "image": {"url": f"attachment://{png_name}"},
-        "footer": {"text": f"{source_line(c)} · 전체 기사·단어장·토론 질문은 PDF에"},
+        "footer": {"text": f"Source: {source_line(c)} · 제목을 누르면 원문 · 전체 기사·단어장·토론 질문은 PDF에"},
     }
 
 
@@ -624,7 +628,7 @@ def run_articles() -> None:
         out = OUT_DIR if DRY_RUN else Path(tmp)
         stem = f"The-Morning-Reader-No{issue_no}-{today:%Y-%m-%d}"
         pdf, png = journal.render_files(a, out, issue_no=issue_no, day=today,
-                                        source_line=source_line(c), stem=stem)
+                                        source_line=source_line(c), source_url=c.url, stem=stem)
         header = f"📰 **[오늘의 아티클]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]}) · No. {issue_no}"
         msg = send_discord_content(header, [build_article_embed(c, a, png.name)], files=[png, pdf])
     print(f"[Articles] 발송: {c.source} → {a['title']} ({article_words(a)} words)")

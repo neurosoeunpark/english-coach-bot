@@ -88,6 +88,8 @@ h1 { font-family: 'Playfair'; font-weight: 700; font-size: 31pt; line-height: 1.
   border-bottom: .6pt solid #BDB6A6; padding: 1.6mm 0; margin-bottom: 5mm;
   font-size: 7.6pt; letter-spacing: .12em; text-transform: uppercase; color: #444; }
 .byline b { color: #1B1B1B; }
+.byline a { color: #9E1B1F; text-decoration: none; border-bottom: .5pt solid #9E1B1F; }
+.byline .sep { color: #BDB6A6; margin: 0 .5em; }
 
 .body { margin-bottom: 4mm; column-count: 2; column-gap: 8mm; column-rule: .4pt solid #D3CCBC;
   text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
@@ -161,7 +163,7 @@ FIT_JS = """
 """
 
 
-def render_html(a: dict, *, issue_no: int, day: date, source_line: str) -> str:
+def render_html(a: dict, *, issue_no: int, day: date, source_line: str, source_url: str = "") -> str:
     words = [v.get("in_text") or v["word"] for v in a["vocab"]]
     paras = [_highlight(_esc(p), words) for p in a["paragraphs"]]
     # 첫 문단 앞 몇 단어는 스몰캡(매거진 관례)
@@ -192,6 +194,12 @@ def render_html(a: dict, *, issue_no: int, day: date, source_line: str) -> str:
     n_words = sum(len(p.split()) for p in a["paragraphs"])
     minutes = max(1, round(n_words / 130))
 
+    src = _esc(source_line)
+    if source_url:
+        src = f'<a href="{html.escape(source_url)}">{src}&nbsp;↗</a>'
+    byline_left = f"Source: {src}"
+    if a.get("topic"):
+        byline_left += f' <span class="sep">|</span> Topic: <b>{_esc(a["topic"])}</b>'
     colophon = (f'<div class="colophon"><span>{MASTHEAD} · No. {issue_no}</span>'
                 f'<span>Written for one reader, every morning</span></div>')
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
@@ -204,7 +212,7 @@ def render_html(a: dict, *, issue_no: int, day: date, source_line: str) -> str:
 <div class="kicker">{_esc(a.get("kicker") or "Feature")}</div>
 <h1>{_esc(a["title"])}</h1>
 <p class="deck">{_esc(a.get("deck") or "")}</p>
-<div class="byline"><span>{_esc(source_line)}</span><span><b>{minutes} min read</b> · {n_words} words · Level B1–B2</span></div>
+<div class="byline"><span>{byline_left}</span><span><b>{minutes} min read</b> · {n_words} words · Level B1–B2</span></div>
 <div class="body">{''.join(blocks)}</div>
 {colophon}
 </section>
@@ -234,13 +242,14 @@ def _run_chrome(args: list[str]) -> None:
             raise RuntimeError(f"Chrome 실행 실패 ({r.returncode}): {r.stderr[-500:]}")
 
 
-def render_files(a: dict, out_dir: Path, *, issue_no: int, day: date, source_line: str,
+def render_files(a: dict, out_dir: Path, *, issue_no: int, day: date, source_line: str, source_url: str = "",
                  stem: str = "article") -> tuple[Path, Path]:
     """→ (pdf 경로, 첫 페이지 png 경로)"""
     out_dir = out_dir.resolve()      # Chrome에는 절대 경로를 넘겨야 한다
     out_dir.mkdir(parents=True, exist_ok=True)
     page = out_dir / f"{stem}.html"
-    page.write_text(render_html(a, issue_no=issue_no, day=day, source_line=source_line), encoding="utf-8")
+    page.write_text(render_html(a, issue_no=issue_no, day=day, source_line=source_line,
+                                       source_url=source_url), encoding="utf-8")
     pdf, png = out_dir / f"{stem}.pdf", out_dir / f"{stem}.png"
     for f in (pdf, png):              # 예전 결과물이 남아 있으면 실패를 못 알아채므로 먼저 지운다
         f.unlink(missing_ok=True)
