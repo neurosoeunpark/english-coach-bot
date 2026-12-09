@@ -8748,5 +8748,353 @@
         "What balance should be struck between AI openness and security?"
       ]
     }
+  },
+  {
+    "url": "https://www.ted.com/talks/brian_janous_who_should_profit_when_ai_comes_to_town",
+    "title": "Who should profit when AI comes to town?",
+    "source": "ted",
+    "published": "2026-11-21",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580352966672646144",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "Sharing The AI Wealth With Local Neighborhoods",
+      "deck": "As massive new data centers pop up across America, communities are pushing back and demanding a fairer share of the tech industry boom.",
+      "topic_ko": "AI 데이터 센터와 지역사회 상생",
+      "summary_ko": "인공지능 데이터 센터가 급증하면서 지역 주민들의 반발이 커지고 있는 가운데, 기술 발전의 혜택을 지역사회와 더 공평하게 나누는 새로운 방안이 주목받고 있습니다. 브라이언 야누스의 테드 강연을 바탕으로 AI 기술 발전과 지역 주민의 상생 방안을 살펴봅니다.",
+      "paragraphs": [
+        "Artificial intelligence is changing our world fast, but it also needs massive physical spaces to run smoothly. Huge data centers are popping up across the United States to power these smart digital systems. However, the people living right next to these massive buildings are growing increasingly upset. They deal with loud noises and heavy industrial construction right outside their quiet suburban windows.",
+        "Brian Janous works in a unique industry where his company finds land for the biggest technology data centers in the nation. Because of this job, he hears local objections firsthand from angry residents every single day. Neighbors often feel like giant tech corporations bring heavy burdens without offering any real community benefits in return. This growing frustration highlights a major fairness gap in our modern digital economy.",
+        "To solve this problem, Janous proposes a creative solution that could completely change who benefits from the current technology boom. He believes we must put a much bigger share of the generated wealth directly into the hands of local residents. Instead of leaving towns behind, tech companies should team up with neighborhoods to build shared economic prosperity. Such cooperative models might turn hostile communities into proud partners of innovation.",
+        "Making this vision a reality requires tech leaders to step up and listen carefully to everyday concerns. Companies can set up local investment funds or back up community projects with a portion of their profits. When local towns start to see clear financial rewards, they will likely warm up to having massive tech hubs nearby. Building trust takes real effort, but open communication helps smooth out rough transitions.",
+        "Looking ahead, the relationship between tech giants and local towns will shape how fast our digital future arrives. We all need to think about how innovation can lift up entire regions instead of just a few wealthy corporations. Would you welcome a massive tech facility in your neighborhood if it promised to fund local public schools? Let us consider how our own communities might adapt to this unstoppable wave of artificial intelligence."
+      ],
+      "pull_quote": "Huge data centers are popping up across the United States to power these smart digital systems.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "economic prosperity",
+          "word": "prosperity",
+          "meaning_ko": "번영",
+          "definition_en": "The state of being successful and having a lot of money.",
+          "example": "Hard work brings long-term economic prosperity."
+        },
+        {
+          "type": "word",
+          "in_text": "growing frustration",
+          "word": "frustration",
+          "meaning_ko": "좌절감",
+          "definition_en": "The feeling of being annoyed because you cannot achieve something.",
+          "example": "His slow computer caused great frustration."
+        },
+        {
+          "type": "word",
+          "in_text": "heavy burdens",
+          "word": "burden",
+          "meaning_ko": "부담",
+          "definition_en": "A heavy load that is difficult to carry.",
+          "example": "High rent places a heavy burden on students."
+        },
+        {
+          "type": "word",
+          "in_text": "cooperative models",
+          "word": "cooperative",
+          "meaning_ko": "협력의",
+          "definition_en": "Involving mutual assistance working toward a common goal.",
+          "example": "They created a cooperative plan for the team."
+        },
+        {
+          "type": "word",
+          "in_text": "proud partners of innovation",
+          "word": "innovation",
+          "meaning_ko": "혁신",
+          "definition_en": "The introduction of new ideas, methods, or products.",
+          "example": "Technology requires constant innovation to stay competitive."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "are popping up",
+          "word": "pop up",
+          "meaning_ko": "불쑥 나타나다",
+          "definition_en": "To appear suddenly or unexpectedly.",
+          "example": "New coffee shops pop up everywhere."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "They deal with",
+          "word": "deal with",
+          "meaning_ko": "처리하다, 상대하다",
+          "definition_en": "To take action in order to solve a problem.",
+          "example": "Managers must deal with employee complaints daily."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "to step up",
+          "word": "step up",
+          "meaning_ko": "나서다, 강화하다",
+          "definition_en": "To increase amount or activity, or take responsibility.",
+          "example": "Volunteers need to step up now."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "or back up",
+          "word": "back up",
+          "meaning_ko": "지원하다, 뒷받침하다",
+          "definition_en": "To give support or help to someone.",
+          "example": "My friends always back me up."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "warm up to",
+          "word": "warm up",
+          "meaning_ko": "마음을 열다",
+          "definition_en": "To become more friendly or enthusiastic about something.",
+          "example": "She started to warm up to the idea."
+        }
+      ],
+      "questions": [
+        "How do you usually feel when a huge new building construction starts near your home?",
+        "What are some common complaints people might have about living near a massive factory or tech hub?",
+        "Why is it important for large technology companies to share their wealth with local neighborhoods?",
+        "In what ways can tech corporations help improve the towns where they build their facilities?",
+        "Would you support having a major artificial intelligence data center built in your hometown if it offered financial benefits?"
+      ]
+    }
+  },
+  {
+    "url": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719",
+    "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
+    "source": "conversation",
+    "published": "2026-12-03",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580352982174662777",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Animals",
+      "topic": "Animals",
+      "title": "What Giraffe Skulls Reveal About Their Hidden Lives",
+      "deck": "Researchers examining hundreds of giraffe skulls discover surprising health issues and dental problems that shed light on how these iconic animals survive in the wild.",
+      "topic_ko": "기린의 두개골 연구",
+      "summary_ko": "최근 기린 두개골에 대한 대규모 연구를 통해 이들의 치아 건강과 다양한 신체적 특징이 밝혀졌습니다. 야생 기린들이 나이가 들면서 겪는 신비로운 건강 이야기와 적응 과정을 살펴봅니다.",
+      "paragraphs": [
+        "Giraffes are truly fascinating animals with their iconic long necks and wonderful height. Despite their popularity, scientists actually know very little about the various diseases and injuries affecting their skulls. These bones protect essential structures like the brain and sensory organs, meaning any damage could spell trouble. Researchers recently decided to look closely at this hidden side of giraffe biology by examining hundreds of specimens.",
+        "A dedicated international team gathered information from five hundred sixteen giraffe skulls across Africa. This massive collection allowed experts to study all four distinct giraffe species in great detail. The findings revealed a surprisingly wide variety of unusual features, from unexpected injuries to hidden infections. More than half of the examined skulls showed at least one irregularity, proving that health issues are quite common.",
+        "One of the most striking discoveries involved gum and tooth problems among older animals. Signs of periodontitis appeared in forty percent of the studied skulls, with the frequency increasing dramatically with age. Researchers point out that thorny plants and tough leaves might cause tiny mouth injuries that invite bacteria. Over time, this makes chewing difficult and shows how aging affects wild mammals just like humans.",
+        "In addition to gum disease, many skulls displayed unusual dental irregularities and abnormal wear patterns. Every fifth skull featured missing teeth, rotated shapes, or strange breakages caused by daily feeding habits. Surprisingly, these amazing animals manage to push through such challenges and survive in the wild. Their remarkable resilience highlights how well they adapt to their harsh natural environments.",
+        "Learning about the hidden health struggles of wild animals helps us appreciate nature much more deeply. It gives conservationists valuable clues about how large African mammals age and develop over time. Do you think modern conservation efforts should focus more on protecting the everyday health of wild animals? Understanding these creatures ensures we can better protect their future in a changing world."
+      ],
+      "pull_quote": "More than half of the examined skulls showed at least one irregularity, proving that health issues are quite common.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "specimens",
+          "word": "specimen",
+          "meaning_ko": "표본",
+          "definition_en": "An individual animal or plant used for scientific study.",
+          "example": "The scientist carefully studied the rare plant specimen."
+        },
+        {
+          "type": "word",
+          "in_text": "periodontitis",
+          "word": "periodontitis",
+          "meaning_ko": "치주염",
+          "definition_en": "A serious gum infection that damages soft tissue around teeth.",
+          "example": "Good daily brushing helps prevent painful periodontitis."
+        },
+        {
+          "type": "word",
+          "in_text": "irregularity",
+          "word": "irregularity",
+          "meaning_ko": "변칙, 예외",
+          "definition_en": "Something that is contrary to the usual rule or pattern.",
+          "example": "The doctor noticed a slight irregularity in his heart rate."
+        },
+        {
+          "type": "word",
+          "in_text": "resilience",
+          "word": "resilience",
+          "meaning_ko": "회복력",
+          "definition_en": "The capacity to recover quickly from tough difficulties.",
+          "example": "Her incredible resilience helped her overcome the hard challenge."
+        },
+        {
+          "type": "word",
+          "in_text": "conservationists",
+          "word": "conservationist",
+          "meaning_ko": "환경 보호론자",
+          "definition_en": "A person who works to protect animals, plants, and natural areas.",
+          "example": "Conservationists worked hard to save the endangered forest."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look closely at",
+          "word": "look at",
+          "meaning_ko": "자세히 보다",
+          "definition_en": "To examine or inspect something carefully.",
+          "example": "Let us look at the new data together."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다, 언급하다",
+          "definition_en": "To direct attention to something important.",
+          "example": "She wanted to point out a mistake in the report."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "push through",
+          "word": "push through",
+          "meaning_ko": "헤쳐 나가다",
+          "definition_en": "To continue dealing with a difficult situation until it ends.",
+          "example": "We must push through the tiredness to finish this project."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "focus more on",
+          "word": "focus on",
+          "meaning_ko": "에 집중하다",
+          "definition_en": "To give special attention to a particular thing.",
+          "example": "I need to focus on my English vocabulary today."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "dealing with",
+          "word": "deal with",
+          "meaning_ko": "처리하다, 대처하다",
+          "definition_en": "To take action in order to solve a problem.",
+          "example": "She knows how to deal with difficult customers."
+        }
+      ],
+      "questions": [
+        "What is your favorite wild animal, and why do you find it so fascinating?",
+        "Were you surprised to learn about the dental and health issues that giraffes face?",
+        "How do you think animals in the wild manage to survive despite having injuries?",
+        "In what ways do you think getting older affects humans similarly to wild animals?",
+        "Why do you think it is important for scientists to study animal skulls and bones?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200740.htm",
+    "title": "Scientists discover a surprising source of protein we’ve been throwing away",
+    "source": "sciencedaily",
+    "published": "2026-12-07",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580353003473469532",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Food",
+      "topic": "Food",
+      "title": "Turning Garden Flowers Into Your Next High-Protein Meal",
+      "deck": "Discover how scientists are transforming discarded garden flowers into a surprising new source of sustainable plant-based protein for our everyday foods.",
+      "topic_ko": "꽃에서 찾는 식물성 단백질",
+      "summary_ko": "정원에서 버려지던 금잔화가 새로운 식물성 단백질 공급원으로 주목받고 있습니다. 과학자들은 이 꽃을 활용해 환경을 보호하고 맛있는 음식도 만들 수 있다고 말합니다.",
+      "paragraphs": [
+        "Have you ever wondered what happens to all those lovely garden flowers after they finish blooming? Many people simply throw them away or toss them into the compost bin without a second thought. However, recent studies show that we might be tossing out a remarkably valuable treasure. Researchers are now looking at everyday garden flowers as a clever solution to our growing need for sustainable protein.",
+        "The secret lies within the vibrant petals of pot marigolds, which are widely grown for decoration all around the world. Instead of planting brand new crops just to get protein, scientists decided to check what happens when we use existing agricultural waste. They ground dried marigold flowers into a fine powder and carefully separated the proteins inside. This clever method helps us make the most of plants we already grow.",
+        "Laboratory tests revealed that these floral proteins possess some truly fascinating and useful characteristics for cooking. They can easily retain moisture, keep oil and water mixed together smoothly, and even provide helpful antioxidant effects. Because of these unique traits, food makers might soon add them to various baked goods and salad dressings. They pick up new ways to improve food texture while cutting down on unnecessary waste at the same time.",
+        "Of course, researchers still need to test potential health benefits and run consumer taste tests before anything hits supermarket shelves. People everywhere are becoming much more aware of food waste and want creative solutions for a greener planet. Finding unexpected ingredients right in our backyards makes everyday science feel both exciting and practical. It turns out that beauty and nutrition can easily go hand in hand.",
+        "Think about how often we waste edible parts of plants simply because we do not know any better. As researchers carry out more experiments, we might soon see floral ingredients popping up in our favorite snacks. Would you be willing to try a cookie made with protein from garden flowers? It is amazing to think about how our eating habits might change as science finds new uses for old things."
+      ],
+      "pull_quote": "Researchers are now looking at everyday garden flowers as a clever solution to our growing need for sustainable protein.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "agricultural waste",
+          "word": "agricultural waste",
+          "meaning_ko": "농업 폐기물",
+          "definition_en": "Unwanted or leftover materials produced from farming activities.",
+          "example": "Farmers found new ways to reuse agricultural waste."
+        },
+        {
+          "type": "word",
+          "in_text": "fine powder",
+          "word": "fine powder",
+          "meaning_ko": "고운 가루",
+          "definition_en": "A substance crushed into very small, soft particles.",
+          "example": "She ground the dried herbs into a fine powder."
+        },
+        {
+          "type": "word",
+          "in_text": "antioxidant",
+          "word": "antioxidant",
+          "meaning_ko": "항산화제",
+          "definition_en": "A substance that protects cells from damage in the body.",
+          "example": "Berries are rich in healthy antioxidant compounds."
+        },
+        {
+          "type": "word",
+          "in_text": "supermarket shelves",
+          "word": "supermarket shelves",
+          "meaning_ko": "슈퍼마켓 진열대",
+          "definition_en": "The display areas in a grocery store holding products.",
+          "example": "New organic snacks arrived on supermarket shelves today."
+        },
+        {
+          "type": "word",
+          "in_text": "eating habits",
+          "word": "eating habits",
+          "meaning_ko": "식습관",
+          "definition_en": "The usual ways someone chooses and consumes food.",
+          "example": "Small changes to your eating habits improve health."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "throw away",
+          "word": "throw away",
+          "meaning_ko": "버리다",
+          "definition_en": "To get rid of something you no longer want or need.",
+          "example": "Do not throw away those leftover vegetables."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "tossing out",
+          "word": "toss out",
+          "meaning_ko": "내다 버리다",
+          "definition_en": "To discard or throw something into the trash.",
+          "example": "He decided to toss out the old magazines."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pick up",
+          "word": "pick up",
+          "meaning_ko": "늘리다, 습득하다",
+          "definition_en": "To learn a new skill or acquire something useful.",
+          "example": "She hopes to pick up some baking tips."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cutting down",
+          "word": "cut down",
+          "meaning_ko": "줄이다",
+          "definition_en": "To reduce the amount or size of something.",
+          "example": "We are cutting down on plastic packaging."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carry out",
+          "word": "carry out",
+          "meaning_ko": "수행하다",
+          "definition_en": "To perform or complete a task or experiment.",
+          "example": "Scientists will carry out more tests tomorrow."
+        }
+      ],
+      "questions": [
+        "What are some unusual flowers or plants that people eat in your home country?",
+        "How do you usually try to reduce food waste in your own kitchen?",
+        "Would you be comfortable eating foods made from garden flowers, and why?",
+        "What do you think is the most exciting new trend in healthy food today?",
+        "If you could invent a brand new plant-based snack, what would it taste like?"
+      ]
+    }
   }
 ]
