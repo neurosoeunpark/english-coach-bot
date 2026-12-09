@@ -9096,5 +9096,354 @@
         "If you could invent a brand new plant-based snack, what would it taste like?"
       ]
     }
+  },
+  {
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/",
+    "title": "If Character.AI is sold, who protects the private chats of its global users?",
+    "source": "restofworld",
+    "published": "2026-12-04",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580355198679912541",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "When AI Companions Go On The Auction Block",
+      "deck": "As popular chatbot maker Character.AI faces a major business sale, millions of global users wonder who really owns their private digital conversations.",
+      "topic_ko": "AI 챗봇과 사용자 데이터",
+      "summary_ko": "AI 챗봇 플랫폼 Character.AI가 파산 경매 과정에서 사업과 사용자 데이터를 매각하기로 결정하면서 프라이버시 우려가 커지고 있습니다. 전 세계 수많은 사용자들이 챗봇과 나눈 깊은 대화들이 새로운 회사로 이전되는 상황을 두고 전문가들과 각국에서는 다양한 의견이 나오고 있습니다.",
+      "paragraphs": [
+        "Companion chatbot apps have quickly become a popular digital space where users around the world can share their innermost thoughts and personal experiences. Many people treat these friendly AI characters like a therapist, a close friend, or even a romantic partner during times of loneliness. Users often pour out their deepest secrets to these virtual companions without ever thinking about where that sensitive information might eventually end up.",
+        "Recently, the maker of Character.AI decided to sell its app and business through a bankruptcy auction for thirty-two million dollars in cash. This upcoming sale will transfer accounts and user data attached to profile names and IP addresses over to a newly backed investment firm. However, the accounts belonging to users who are under eighteen years old will not be included in this large transfer of digital information to protect minors.",
+        "This massive data transfer has sparked serious concerns among privacy advocates and legal experts across the international community. A coalition of state attorneys general in the United States officially challenged the transaction because they believe it violates the platform's original terms of service. Meanwhile, the company insists that this business move is not simply selling user data to an outside buyer, but rather a continuation of the platform's daily operations.",
+        "Experts point out that a large percentage of the platform's total downloads actually come from developing economies across different regions of the world. Critics argue that transferring intimate personal details from users in these areas feels unfair because local people never consented to such a trade. People give away their private conversations while external companies manage and monetize the resulting digital resource without sharing any profits with the actual users.",
+        "This evolving situation leaves many everyday digital consumers wondering how to protect their personal privacy in an era of rapid technological change. As virtual companions become a normal part of modern daily life, society must figure out how to handle sensitive personal records responsibly. Should users completely stop sharing their private thoughts with artificial intelligence, or can companies find better ways to safeguard our digital secrets from unexpected corporate sales?",
+        "As virtual companions become a normal part of modern daily life, society must figure out how to handle sensitive personal records responsibly."
+      ],
+      "pull_quote": "As virtual companions become a normal part of modern daily life, society must figure out how to handle sensitive personal records responsibly.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "privacy",
+          "word": "privacy",
+          "meaning_ko": "사생활 보호",
+          "definition_en": "The state of being free from public attention.",
+          "example": "Protecting user privacy online is very important today."
+        },
+        {
+          "type": "word",
+          "in_text": "transaction",
+          "word": "transaction",
+          "meaning_ko": "거래",
+          "definition_en": "A business deal or action.",
+          "example": "The online transaction was completed in seconds."
+        },
+        {
+          "type": "word",
+          "in_text": "advocate",
+          "word": "advocate",
+          "meaning_ko": "옹호자",
+          "definition_en": "A person who publicly supports a cause.",
+          "example": "She is an advocate for digital rights."
+        },
+        {
+          "type": "word",
+          "in_text": "coalition",
+          "word": "coalition",
+          "meaning_ko": "연합",
+          "definition_en": "An alliance for combined action.",
+          "example": "A coalition of local stores formed a group."
+        },
+        {
+          "type": "word",
+          "in_text": "consent",
+          "word": "consent",
+          "meaning_ko": "동의",
+          "definition_en": "Permission for something to happen.",
+          "example": "They published the data without my consent."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "end up",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "To finally be in a particular place or situation.",
+          "example": "Where will these old photos end up?"
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pour out",
+          "word": "pour out",
+          "meaning_ko": "털어놓다",
+          "definition_en": "To express feelings freely.",
+          "example": "He decided to pour out his feelings."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다",
+          "definition_en": "To direct attention to something.",
+          "example": "She pointed out a mistake in the report."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To understand or find the answer to something.",
+          "example": "We need to figure out this puzzle."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "deal with",
+          "word": "deal with",
+          "meaning_ko": "대처하다",
+          "definition_en": "To take action to handle a problem.",
+          "example": "How do you deal with stress?"
+        }
+      ],
+      "questions": [
+        "Have you ever used an AI chatbot or a virtual companion app before?",
+        "What kind of personal details do you think people usually share with chat AIs?",
+        "Why do you think privacy matters so much when companies buy and sell user data?",
+        "How would you feel if a company sold the chat history you made with an app?",
+        "What steps can technology companies take to build more trust with their everyday users?"
+      ]
+    }
+  },
+  {
+    "url": "https://en.sedaily.com/business/2026/12/10/kotra-taps-ai-to-help-young-firms-market-exports-abroad",
+    "title": "KOTRA Taps AI to Help Young Firms Market Exports Abroad",
+    "source": "sedaily",
+    "published": "2026-12-10",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580355213007790130",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Economics",
+      "topic": "Economics",
+      "title": "AI Boosts Young Korean Startups Into Global Markets",
+      "deck": "KOTRA’s AI Trade Support Centers teach budding entrepreneurs how to turn data into export‑ready content, lowering barriers and sparking new overseas opportunities for regional firms.",
+      "topic_ko": "AI와 청년 기업 수출 지원",
+      "summary_ko": "KOTRA가 AI를 활용해 청년 창업가들에게 해외 시장 진출 방법을 가르칩니다. 제주를 시작으로 전국에 확대돼 지역 기업들의 수출이 쉬워질 전망입니다.",
+      "paragraphs": [
+        "Imagine a small startup in Jeju suddenly having a digital assistant that writes market reports and designs brochures in minutes. That's the promise of KOTRA’s new AI Trade Support Centers, which aim to lift regional and youth‑run firms onto the global stage. By blending AI tools with hands‑on training, the agency hopes to step up support so exporting feels less like a gamble.",
+        "Last Thursday, forty eager entrepreneurs gathered at the Jeju Thinkbig Center for a crash‑course called “Practical Export Marketing Using AI.” Over two days they learned to tap the “AI Export Secretary,” a KOTRA service that pulls data from overseas databases and drafts research reports automatically. They carried out hands‑on sessions that also showed how to tweak AI‑generated drafts, ensuring the final product feels authentic.",
+        "Participants then practiced creating eye‑catching promotional videos and English‑language brochures using their product photos. By uploading the images into the AI platform, the system suggested taglines, layout options, and even the best hashtags for social‑media posts. They also bring up budgeting concerns, noting that this quick turnaround lets startups experiment with several market angles without hiring costly designers, freeing up budget for real‑world travel or trade‑show fees.",
+        "KOTRA isn’t stopping at Jeju. By year‑end it plans to roll out identical courses in Hwaseong and Ulsan, aiming for a total of 230 graduates. Officials look into how AI can lower the barrier to entry, but human experts must still verify and refine the output. That blend of technology and personal advice is what KOTRA hopes will keep Korea’s export growth on track.",
+        "What does this mean for a young founder dreaming of overseas customers? With AI handling the heavy lifting of research and content creation, the first step—just reaching out—becomes far less intimidating. As more regional hubs join the network, the chance to “break into” foreign markets could become as routine as posting a tweet. Could AI soon be the go‑to mentor for every startup?"
+      ],
+      "pull_quote": "AI can lower the barrier to entry, but human experts must still verify and refine the output.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "entrepreneur",
+          "word": "entrepreneur",
+          "meaning_ko": "창업가",
+          "definition_en": "a person who starts and runs a business",
+          "example": "She became a successful entrepreneur at twenty."
+        },
+        {
+          "type": "word",
+          "in_text": "authentic",
+          "word": "authentic",
+          "meaning_ko": "진정한",
+          "definition_en": "genuine; not false or copied",
+          "example": "Their branding feels authentic."
+        },
+        {
+          "type": "word",
+          "in_text": "turnaround",
+          "word": "turnaround",
+          "meaning_ko": "전환, 회전",
+          "definition_en": "a quick change in direction or result",
+          "example": "The project saw a fast turnaround."
+        },
+        {
+          "type": "word",
+          "in_text": "routine",
+          "word": "routine",
+          "meaning_ko": "일상적인",
+          "definition_en": "regular, ordinary, or habitual practice",
+          "example": "Posting updates became a routine."
+        },
+        {
+          "type": "word",
+          "in_text": "boost",
+          "word": "boost",
+          "meaning_ko": "증가시키다",
+          "definition_en": "to increase or improve something",
+          "example": "AI can boost export efficiency."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "step up",
+          "word": "step up",
+          "meaning_ko": "강화하다",
+          "definition_en": "to increase effort or intensity",
+          "example": "They will step up support soon."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carried out",
+          "word": "carry out",
+          "meaning_ko": "수행하다",
+          "definition_en": "to perform or execute a task",
+          "example": "Students carried out experiments."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring up",
+          "word": "bring up",
+          "meaning_ko": "언급하다",
+          "definition_en": "to mention or raise a topic",
+          "example": "She will bring up costs later."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look into",
+          "word": "look into",
+          "meaning_ko": "조사하다",
+          "definition_en": "to examine or investigate",
+          "example": "Officials will look into the data."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "break into",
+          "word": "break into",
+          "meaning_ko": "진입하다",
+          "definition_en": "to enter a new market or field",
+          "example": "Startups aim to break into Europe."
+        }
+      ],
+      "questions": [
+        "How would you feel using AI to create a marketing brochure for your product?",
+        "What challenges do young entrepreneurs face when entering foreign markets?",
+        "Do you think AI can replace human advice in export planning?",
+        "Which AI feature mentioned seems most useful for a startup, and why?",
+        "If you could launch a product overseas, which country would you target first and why?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10964032",
+    "title": "Baby Shark finds a new playground on Netflix",
+    "source": "koreaherald",
+    "published": "2026-12-09",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580355228258009370",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Pop Culture",
+      "topic": "Pop Culture",
+      "title": "Baby Shark Dives Into Netflix With Fun New Games",
+      "deck": "The famous global phenomenon expands its digital universe as the streaming giant introduces interactive experiences for young children everywhere.",
+      "topic_ko": "유튜브 스타 아기상어의 넷플릭스 진출",
+      "summary_ko": "인기 애니메이션 아기상어가 넷플릭스와 손잡고 어린이 전용 앱에 새로운 게임들을 선보입니다. 아이들은 이제 좋아하는 영상과 교육용 게임을 한곳에서 편리하게 즐길 수 있습니다.",
+      "paragraphs": [
+        "Digital entertainment for young children is changing fast as favorite characters find new ways to connect with fans. Streaming platforms now offer interactive experiences that go far beyond simple video viewing. Families everywhere look for fun and safe digital spaces where kids can play and learn at the same time. This trend brings fresh excitement to everyday screen time.",
+        "The streaming giant recently teamed up with a famous South Korean children entertainment company to expand its offerings. They brought nine popular games from a well known kids world app directly to a stand alone platform designed for young users. These selected activities include blowing up colorful balloons, coloring pictures, and practicing daily habits like brushing teeth.",
+        "This new partnership builds on a strong relationship that already features several animated titles and space adventures. The companies work together to combine playful fun with early learning moments for kids aged eight and under. Since the platform launched in South Korea, it has steadily added games based on other globally recognized children shows too.",
+        "A clever new feature lets children switch easily between watching their favorite animated episodes and playing related games without leaving the screen. Young fans no longer need to close apps to jump into the next adventure. Everything stays connected to keep children happily engaged while parents enjoy a much smoother viewing experience during the day.",
+        "Interactive media continues to shape how young minds discover stories and build daily habits around the world. As digital playgrounds grow larger, children get more opportunities to explore their creativity through play. How do you think combining video viewing with interactive games changes the way kids experience their favorite stories today?"
+      ],
+      "pull_quote": "This new partnership builds on a strong relationship that already features several animated titles and space adventures.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "phenomenon",
+          "word": "phenomenon",
+          "meaning_ko": "현상",
+          "definition_en": "A remarkable person, thing, or event that happens in society.",
+          "example": "The catchy song became a global phenomenon very quickly."
+        },
+        {
+          "type": "word",
+          "in_text": "platform",
+          "word": "platform",
+          "meaning_ko": "플랫폼",
+          "definition_en": "A software environment that allows programs to run.",
+          "example": "This digital platform helps students learn new languages easily."
+        },
+        {
+          "type": "word",
+          "in_text": "adventure",
+          "word": "adventure",
+          "meaning_ko": "모험",
+          "definition_en": "An unusual and exciting experience or activity.",
+          "example": "The brave kids went on a fun space adventure."
+        },
+        {
+          "type": "word",
+          "in_text": "habit",
+          "word": "habit",
+          "meaning_ko": "습관",
+          "definition_en": "A settled or regular tendency or practice.",
+          "example": "Brushing your teeth is an important daily habit."
+        },
+        {
+          "type": "word",
+          "in_text": "creativity",
+          "word": "creativity",
+          "meaning_ko": "창의력",
+          "definition_en": "The use of imagination or original ideas to create something.",
+          "example": "Painting pictures helps children express their creativity."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "go beyond",
+          "word": "go beyond",
+          "meaning_ko": "~를 넘어서다",
+          "definition_en": "To exceed or be greater than a specific limit.",
+          "example": "Good teachers always go beyond standard textbooks."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "teamed up",
+          "word": "team up",
+          "meaning_ko": "협력하다",
+          "definition_en": "To join with another person or group to work together.",
+          "example": "Two companies teamed up to create a better app."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "builds on",
+          "word": "build on",
+          "meaning_ko": "~를 바탕으로 발전시키다",
+          "definition_en": "To use a previous success as a base for further progress.",
+          "example": "We can build on yesterday's success to finish this project."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "jump into",
+          "word": "jump into",
+          "meaning_ko": "뛰어들다",
+          "definition_en": "To start doing something suddenly and with enthusiasm.",
+          "example": "Let us jump into the discussion right now."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "keep up",
+          "word": "keep up",
+          "meaning_ko": "유지하다",
+          "definition_en": "To continue at the same speed or level.",
+          "example": "Try to keep up with the fast changing technology."
+        }
+      ],
+      "questions": [
+        "What were your favorite cartoons or kids shows when you were a young child?",
+        "Do you think combining educational games with cartoons makes learning more fun for kids?",
+        "How has children entertainment changed since you were young?",
+        "Would you prefer watching videos or playing interactive games if you were a child today?",
+        "What do you think makes certain cartoon characters become worldwide hits?"
+      ]
+    }
   }
 ]
