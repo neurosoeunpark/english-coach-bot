@@ -9794,5 +9794,353 @@
         "How can we become better at observing other people's unspoken preferences?"
       ]
     }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+    "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+    "source": "sciencedaily",
+    "published": "2026-12-06",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580359582939619388",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Science",
+      "topic": "Science",
+      "title": "Unlocking Star Power Right Here on Earth",
+      "deck": "Scientists make a major breakthrough in nuclear fusion research, bringing us one step closer to clean and limitless energy.",
+      "topic_ko": "핵융합 에너지와 과학",
+      "summary_ko": "과학자들이 태양의 에너지 생성 방식을 모방하는 핵융합 기술의 오랜 난제를 해결할 새로운 이론을 개발했습니다. 이 연구는 미래의 청정 에너지원 상용화를 앞당기는 중요한 발판이 될 것입니다.",
+      "paragraphs": [
+        "Harnessing the same amazing process that powers the Sun could soon provide a nearly endless source of clean energy right here on Earth. Nuclear fusion works by combining light atomic nuclei, which releases a massive amount of energy safely. However, recreating these extreme conditions requires heating gas until it becomes plasma, an electrically charged state of matter that is very tricky to control.",
+        "One of the biggest obstacles to fusion energy is keeping this hot plasma stable inside doughnut-shaped machines called tokamaks. Powerful magnetic fields contain the plasma, but internal turbulence usually lets vital heat escape quickly. Back in 1982, researchers discovered that heating the plasma past a certain point weakens this turbulence and dramatically improves heat retention, a crucial phase known as high confinement.",
+        "For decades, accurately predicting how much heating power was needed to reach this high-confinement phase remained a frustrating puzzle for physicists worldwide. The required power depends heavily on plasma density and magnetic field directions, but previous theories failed to link these factors together. Now, a dedicated team of researchers at the Swiss Plasma Center has finally cracked this long-standing scientific mystery.",
+        "The brilliant team ran advanced computer simulations and found out that plasma turbulence actually helps set up the exact conditions that calm it down. These discoveries allowed them to build a reliable mathematical model that matches real experimental data. When they tested it on the massive international ITER project, the calculations showed promising results that fit comfortably within planned reactor capacities.",
+        "This exciting theoretical breakthrough gives scientists a solid physical foundation to design and run future fusion reactors much more efficiently. As researchers iron out the remaining technical details, our dream of tapping into star power for everyday electricity draws closer than ever. What do you think clean fusion energy will change about our daily lives once it finally arrives?"
+      ],
+      "pull_quote": "Turbulence near the outer edge of the plasma suddenly weakens, dramatically improving the plasma ability to retain heat.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "One of the biggest obstacles to fusion energy",
+          "word": "obstacle",
+          "meaning_ko": "장애물",
+          "definition_en": "A thing that blocks one's way or prevents progress.",
+          "example": "We overcame every obstacle on our way to success."
+        },
+        {
+          "type": "word",
+          "in_text": "internal turbulence usually lets vital heat escape",
+          "word": "turbulence",
+          "meaning_ko": "난류, 소용돌이",
+          "definition_en": "Violent or unsteady movement of air or liquid.",
+          "example": "The airplane shook as it flew through severe turbulence."
+        },
+        {
+          "type": "word",
+          "in_text": "improves heat retention, a crucial phase",
+          "word": "retention",
+          "meaning_ko": "보존, 유지",
+          "definition_en": "The continued use, existence, or possession of something.",
+          "example": "Good employee retention helps the company grow steadily."
+        },
+        {
+          "type": "word",
+          "in_text": "remained a frustrating puzzle for physicists",
+          "word": "puzzle",
+          "meaning_ko": "수수께끼",
+          "definition_en": "A game, toy, or problem designed to test ingenuity.",
+          "example": "Scientists finally solved the difficult genetic puzzle."
+        },
+        {
+          "type": "word",
+          "in_text": "gives scientists a solid physical foundation",
+          "word": "foundation",
+          "meaning_ko": "기초, 기반",
+          "definition_en": "The lowest load-bearing part of a building, or an underlying basis.",
+          "example": "Hard work is a solid foundation for future success."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "Harnessing the same amazing process that powers the Sun",
+          "word": "power up",
+          "meaning_ko": "전원을 켜다, 에너지를 공급하다",
+          "definition_en": "To supply a device or system with electricity or energy.",
+          "example": "Please power up your laptop for the meeting."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "internal turbulence usually lets vital heat escape",
+          "word": "let out",
+          "meaning_ko": "내뿜다, 발산하다",
+          "definition_en": "To allow something to escape or release a sound.",
+          "example": "The heavy coat lets out too much body heat."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "found out that plasma turbulence actually helps",
+          "word": "find out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To discover a fact or piece of information.",
+          "example": "I need to find out when the train leaves."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "conditions that calm it down",
+          "word": "calm down",
+          "meaning_ko": "진정시키다",
+          "definition_en": "To become or make someone become tranquil and quiet.",
+          "example": "Take a deep breath and try to calm down."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "As researchers iron out the remaining technical details",
+          "word": "iron out",
+          "meaning_ko": "해결하다, 조율하다",
+          "definition_en": "To eliminate problems or find a mutual agreement.",
+          "example": "We need to iron out a few small details."
+        }
+      ],
+      "questions": [
+        "Have you ever heard about nuclear fusion before reading this article?",
+        "Why do you think scientists are so eager to recreate star power on Earth?",
+        "What do you imagine clean energy will look like in your country fifty years from now?",
+        "How does learning about complex science topics like this make you feel?",
+        "If you could visit a high-tech science research center, what would you want to see?"
+      ]
+    }
+  },
+  {
+    "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+    "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+    "source": "psyche",
+    "published": "2026-12-07",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580359599192547492",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Psychology",
+      "topic": "Psychology",
+      "title": "The Hidden Ways We Lose Faith in Our Memories",
+      "deck": "Recent psychological research explores why manipulative behavior in relationships makes people slowly start to question their own perception of reality.",
+      "topic_ko": "가스라이팅과 기억의 심리학",
+      "summary_ko": "이 글은 심리학적 조작인 가스라이팅이 어떻게 사람들의 현실 감각을 무너뜨리는지 최근 연구를 바탕으로 살펴봅니다. 친밀한 관계 속에서 일어나는 미묘한 심리 변화를 이해하고 스스로를 돌아보는 계기를 제공합니다.",
+      "paragraphs": [
+        "Imagine being a few months into a wonderful new relationship where everything feels completely right. You share your thoughts easily, and your partner always seems to match your positive energy. However, small misunderstandings can slowly creep into your daily routine and change the atmosphere. One day, a sudden disagreement about upcoming plans leaves you feeling completely confused and caught off guard.",
+        "Your partner insists you made dinner arrangements weeks ago, even though you distinctly remember having other plans. When you try to explain your side, they blame your memory and suggest you always forget important things. You begin to wonder if perhaps you simply misplaced the details in your busy calendar. This frustrating conversation plants a tiny seed of doubt deep inside your mind.",
+        "Such experiences are frequently discussed today, moving far beyond classic movies to become a major cultural topic. While people sometimes use the term casually in everyday conversation, it actually describes a serious psychological phenomenon. It involves a manipulative attempt to make someone question their own judgment, memory, and general grip on reality.",
+        "Scientists and mental health experts are now working hard to build testable theories about this troubling behavior. Although the phrase has existed in clinical literature for decades, researchers are only recently uncovering how it truly affects the brain. They want to understand why targets so easily lose faith in their ability to perceive what is actually true.",
+        "Learning more about these psychological patterns helps us build healthier, more supportive relationships with the people around us. Recognizing subtle manipulation early on allows individuals to trust their instincts and protect their emotional wellbeing. What signs do you think people usually miss when their self-trust begins to fade slowly over time?"
+      ],
+      "pull_quote": "It involves a manipulative attempt to make someone question their own judgment, memory, and general grip on reality.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "change the atmosphere",
+          "word": "atmosphere",
+          "meaning_ko": "분위기",
+          "definition_en": "The mood or feeling of a place or situation.",
+          "example": "The cozy cafe had a warm, welcoming atmosphere."
+        },
+        {
+          "type": "word",
+          "in_text": "sudden disagreement",
+          "word": "disagreement",
+          "meaning_ko": "의견 차이, 다툼",
+          "definition_en": "A situation when people have different opinions or fight.",
+          "example": "They had a minor disagreement about dinner menus."
+        },
+        {
+          "type": "word",
+          "in_text": "psychological phenomenon",
+          "word": "phenomenon",
+          "meaning_ko": "현상",
+          "definition_en": "A fact or situation that is observed to happen.",
+          "example": "Aurora is an amazing natural phenomenon to watch."
+        },
+        {
+          "type": "word",
+          "in_text": "their own judgment",
+          "word": "judgment",
+          "meaning_ko": "판단력",
+          "definition_en": "The ability to make considered decisions or come to sensible conclusions.",
+          "example": "Always trust your own judgment in tough situations."
+        },
+        {
+          "type": "word",
+          "in_text": "emotional wellbeing",
+          "word": "wellbeing",
+          "meaning_ko": "행복, 안녕",
+          "definition_en": "The state of being comfortable, healthy, or happy.",
+          "example": "Daily exercise is essential for your mental wellbeing."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "creep into",
+          "word": "creep into",
+          "meaning_ko": "은근히 스며들다",
+          "definition_en": "To begin to affect something in a quiet way.",
+          "example": "Doubts can easily creep into your mind at night."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "caught off guard",
+          "word": "caught off guard",
+          "meaning_ko": "허를 찌르다, 당황하게 하다",
+          "definition_en": "Surprised by someone doing something you did not expect.",
+          "example": "The difficult question caught her completely off guard."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "try to explain",
+          "word": "explain away",
+          "meaning_ko": "변명하다, 설명하여 넘어가다",
+          "definition_en": "To try to make something seem less important or true.",
+          "example": "He tried to explain away his late arrival."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "clear up",
+          "word": "clear up",
+          "meaning_ko": "명확히 하다, 해결하다",
+          "definition_en": "To make something clear or easy to understand.",
+          "example": "Let us talk to clear up any misunderstandings."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "protect against",
+          "word": "protect against",
+          "meaning_ko": "보호하다",
+          "definition_en": "To keep someone or something safe from harm.",
+          "example": "Wear a hat to protect against the strong sun."
+        }
+      ],
+      "questions": [
+        "How do you usually react when someone questions a memory you are sure about?",
+        "Why do you think people sometimes doubt their own judgment in close relationships?",
+        "Have you ever noticed popular psychology terms being used too casually by friends?",
+        "What is the best way to rebuild self-trust after dealing with a confusing situation?",
+        "How can friends help someone who seems to be losing confidence in their own reality?"
+      ]
+    }
+  },
+  {
+    "url": "https://en.sedaily.com/business/2026/12/10/com2us-platform-expands-hive-axil-game-backend-to-web-games",
+    "title": "Com2uS Platform Expands Hive AXIL Game Backend to Web Games",
+    "source": "sedaily",
+    "published": "2026-12-10",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580359612580888657",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Hobbies",
+      "topic": "Hobbies",
+      "title": "Building Indie Games Just Got Easier With AI Tools",
+      "deck": "Discover how creative solo developers can now use plain language to build and launch amazing web games without dealing with technical headaches.",
+      "topic_ko": "인디 게임 제작의 혁신",
+      "summary_ko": "인공지능과 대화하듯 쉽게 웹 게임을 만들 수 있는 새로운 백엔드 서비스가 등장했습니다. 이제 소규모 개발자들도 복잡한 기술 걱정 없이 게임 자체의 재미에 집중할 수 있게 되었습니다.",
+      "paragraphs": [
+        "Making your own video game used to require years of complex coding knowledge and expensive software setup. Today, new artificial intelligence tools are changing the creative landscape for game makers everywhere. Solo developers and indie studios can now build exciting digital worlds right from their laptops. However, managing game backends and online servers still presents a massive hurdle for small teams.",
+        "Com2uS Platform recently expanded its specialized game backend service, Hive AXIL, to support HTML5 web games built in JavaScript. This clever system allows creators to link essential functions like player login and payment systems simply by chatting. Developers just install a plug-in and request what they need in plain language. You can set up Google, Apple, or guest logins without writing long scripts.",
+        "The service also lets creators add features step by step as their game grows over time. When item sales finally begin, attaching an external payment gateway takes only a few simple requests. Developers can also reward active users through a mailbox system and special coupons. Furthermore, built-in analytics help creators figure out exactly where players drop off.",
+        "According to CEO Choi Seok-won, this technology removes major barriers to operating a digital service successfully. Creators can finally focus entirely on the quality of their content instead of technical maintenance. Whether you work alone in a cozy room or manage a tiny studio, launching games feels much more approachable. The modern era of game creation welcomes everyone with a creative vision and an internet connection.",
+        "Thinking about building your very own game brings plenty of exciting creative possibilities to explore. With AI handling the heavy lifting of backend setup, hobbyists can bring their biggest ideas to life. Would you try making a simple web game if the process became completely effortless? Sometimes all it takes is a clever tool to turn a fun dream into reality."
+      ],
+      "pull_quote": "Today, new artificial intelligence tools are changing the creative landscape for game makers everywhere.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "hurdle",
+          "word": "hurdle",
+          "meaning_ko": "장애물",
+          "definition_en": "A problem or difficulty that must be overcome.",
+          "example": "Learning new coding skills can be a big hurdle."
+        },
+        {
+          "type": "word",
+          "in_text": "gateway",
+          "word": "gateway",
+          "meaning_ko": "관문, 통로",
+          "definition_en": "A connection that allows access to another system.",
+          "example": "The new payment gateway makes online shopping very secure."
+        },
+        {
+          "type": "word",
+          "in_text": "maintenance",
+          "word": "maintenance",
+          "meaning_ko": "유지보수",
+          "definition_en": "The work of keeping something in good working condition.",
+          "example": "Website maintenance is important for smooth daily operation."
+        },
+        {
+          "type": "word",
+          "in_text": "vision",
+          "word": "vision",
+          "meaning_ko": "비전, 구상",
+          "definition_en": "An idea or mental image of what something could be.",
+          "example": "She shared her creative vision with the design team."
+        },
+        {
+          "type": "word",
+          "in_text": "hobbyist",
+          "word": "hobbyist",
+          "meaning_ko": "취미로 하는 사람",
+          "definition_en": "A person who pursues a particular activity for pleasure.",
+          "example": "Many hobbyists build websites in their free time."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "setup",
+          "word": "set up",
+          "meaning_ko": "설정하다, 준비하다",
+          "definition_en": "To arrange or organize something for use.",
+          "example": "Let us set up a meeting for tomorrow afternoon."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring to life",
+          "word": "bring to life",
+          "meaning_ko": "생동감 있게 만들다, 실현하다",
+          "definition_en": "To make something active, interesting, or real.",
+          "example": "Special effects really bring the movie story to life."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "알아내다, 이해하다",
+          "definition_en": "To understand or find the answer by thinking.",
+          "example": "I need to figure out how this camera works."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "drop off",
+          "word": "drop off",
+          "meaning_ko": "줄어들다, 감소하다",
+          "definition_en": "To decrease in number, amount, or quality.",
+          "example": "Customer visits usually drop off late at night."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "take on",
+          "word": "take on",
+          "meaning_ko": "맡다, 받아들이다",
+          "definition_en": "To accept a new responsibility or challenge.",
+          "example": "He decided to take on a new creative project."
+        }
+      ],
+      "questions": [
+        "Have you ever thought about creating your own video game?",
+        "What kind of game would you build if you had the right tools?",
+        "Why do you think simple AI coding tools are becoming so popular today?",
+        "Would you prefer working alone as an indie creator or joining a team?",
+        "What hobbies do you enjoy that require a lot of patience and practice?"
+      ]
+    }
   }
 ]
