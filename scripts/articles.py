@@ -419,7 +419,8 @@ def tier(c: Candidate, today: date) -> int:
 
 
 def choose(pools: dict[str, list[Candidate]], weights: dict[str, float], used: set[str],
-           k: int = 3, rng: random.Random | None = None, today: date | None = None) -> list[Candidate]:
+           k: int = 3, rng: random.Random | None = None, today: date | None = None,
+           distinct: bool = True) -> list[Candidate]:
     """소스를 가중치로 뽑고, 그 소스에서 '최근 → 날짜 미상 → 오래됨' 순으로 미사용 기사를 고른다."""
     rng = rng or random.Random()
     today = today or datetime.now(KST).date()
@@ -435,6 +436,6 @@ def choose(pools: dict[str, list[Candidate]], weights: dict[str, float], used: s
         names = list(avail)
         s = rng.choices(names, weights=[weights[n] for n in names])[0]
         picks.append(avail[s].pop(0))
-        if not avail[s]:
+        if distinct or not avail[s]:   # distinct=True면 한 소스에서 하나씩만 (주제가 겹치지 않게)
             del avail[s]
     return picks

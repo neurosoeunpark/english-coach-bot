@@ -456,6 +456,7 @@ def run_review() -> None:
 # ───────────────────────── 오늘의 아티클 (소스로 직접 작성 → 저널 스타일 PDF) ─────────────────────────
 ARTICLE_MIN_WORDS, ARTICLE_MAX_WORDS = 200, 450   # 목표는 250-350 단어, 검증은 여유 있게
 VOCAB_N = 10
+ARTICLE_COUNT = int(env("ARTICLE_COUNT", "3"))   # 아침마다 보낼 아티클 수 (서로 다른 소스·섹션)
 ISSUE_START = env("ISSUE_START", "2026-12-08")   # 이 날짜부터 보낸 아티클로 No. 번호를 센다 (첫 호 = No. 1)
 OUT_DIR = ROOT / "out"                            # DRY_RUN일 때 PDF를 남겨 두는 곳 (git 제외)
 
@@ -463,7 +464,7 @@ ARTICLE_SYSTEM = """You are a features writer for an English-language magazine a
 Using the SOURCE material below only as background, write ONE original magazine-style feature for the learner to read before a 1:1 online English lesson. It will be printed like a page in an international magazine.
 
 Return ONLY a JSON object with exactly this shape:
-{"kicker": "...", "topic": "...", "title": "...", "deck": "...", "topic_ko": "...",
+{"kicker": "...", "topic": "...", "title": "...", "deck": "...", "topic_ko": "...", "summary_ko": "...",
  "paragraphs": ["...", "...", "...", "..."],
  "pull_quote": "...",
  "vocab": [{"type": "word", "word": "...", "in_text": "...", "meaning_ko": "...", "definition_en": "...", "example": "..."}],
@@ -475,6 +476,7 @@ Rules:
 - title: a sharp, magazine-style English headline in Title Case (at most 10 words). Do not copy the source title.
 - deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
+- summary_ko: 2 natural Korean sentences summarizing what YOUR article is about.
 - paragraphs: exactly 5 paragraphs of 55-70 words each (250-350 words in total; count them — articles under 250 words are rejected). Level B1-B2: clear sentences of 12-20 words, natural, lively English with a few useful phrasal verbs and collocations. Write it in your own words; never copy sentences from the source.
 - Tone: light, curious and friendly — something a young adult would enjoy chatting about over coffee. Avoid politics, conflict and tragedy; if the source touches them, focus on the everyday, human or practical angle instead.
 - Structure: a vivid opening hook → what happened or what the idea is → why it matters / different views → a closing thought or question that invites discussion.
@@ -495,7 +497,7 @@ def article_words(a: dict) -> int:
 
 
 def validate_article(obj: dict) -> None:
-    _require_str(obj, ["kicker", "title", "deck", "topic_ko"], "root")
+    _require_str(obj, ["kicker", "title", "deck", "topic_ko", "summary_ko"], "root")
     paras = obj.get("paragraphs")
     if not isinstance(paras, list) or len([p for p in paras if isinstance(p, str) and p.strip()]) < 3:
         raise ValueError("paragraphs 3개 미만")
@@ -535,6 +537,7 @@ def clean_article(obj: dict) -> dict:
         "title": obj["title"].strip(),
         "deck": obj["deck"].strip(),
         "topic_ko": obj["topic_ko"].strip(),
+        "summary_ko": obj["summary_ko"].strip(),
         "paragraphs": [p.strip() for p in obj["paragraphs"] if isinstance(p, str) and p.strip()],
         "pull_quote": (obj.get("pull_quote") or "").strip() if isinstance(obj.get("pull_quote"), str) else "",
         "vocab": [{"type": "phrasal_verb" if str(v.get("type", "")).lower().startswith("phrasal") else "word",
@@ -554,15 +557,33 @@ def source_line(c: "art.Candidate") -> str:
 
 
 def build_article_embed(c: "art.Candidate", a: dict, png_name: str) -> dict:
-    vocab = "\n".join(f"`{v['word']}` {v['meaning_ko']}" for v in a["vocab"])
+    """예전 아티클 카드 형식: 출처·날짜 / 주제 / 한국어 요약 / 단어(뜻+예문) / 스몰톡 질문"""
+    def vocab_lines(items):
+        return "\n".join(f"`{v['word']}` {v['meaning_ko']}\n　↳ *{v['example']}*" for v in items)
+
+    when = f"{c.published:%Y-%m-%d}" if c.published else "날짜 미상"
+    desc = f"**{source_line(c)}** · {when} · {article_words(a)} words\n🏷️ **{a['topic_ko']}**"
+    if a.get("summary_ko"):
+        desc += f"\n{a['summary_ko']}"
+    words = [v for v in a["vocab"] if v.get("type") != "phrasal_verb"]
+    pvs = [v for v in a["vocab"] if v.get("type") == "phrasal_verb"]
+    fields = []
+    if words:
+        fields.append({"name": f"📝 Words & Expressions {len(words)}", "value": clip(vocab_lines(words), 1024),
+                       "inline": False})
+    if pvs:
+        fields.append({"name": f"🔗 Phrasal Verbs {len(pvs)}", "value": clip(vocab_lines(pvs), 1024),
+                       "inline": False})
+    questions = "\n".join(f"**{n}.** {q}" for n, q in enumerate(a["questions"], 1))
+    fields.append({"name": f"💬 Small talk {len(a['questions'])}", "value": clip(questions, 1024), "inline": False})
     return {
         "title": clip(a["title"], 256),
         "url": c.url,
         "color": art.SOURCE_COLORS.get(c.source, 0x99AAB5),
-        "description": clip(f"🏷️ **{a['topic_ko']}** · {article_words(a)} words\n*{a['deck']}*", 4096),
-        "fields": [{"name": f"📝 Vocab {len(a['vocab'])} (한국어 뜻)", "value": clip(vocab, 1024), "inline": False}],
-        "image": {"url": f"attachment://{png_name}"},
-        "footer": {"text": f"Source: {source_line(c)} · 제목을 누르면 원문 · 전체 기사·단어장·토론 질문은 PDF에"},
+        "description": clip(desc, 4096),
+        "fields": fields,
+        "thumbnail": {"url": f"attachment://{png_name}"},
+        "footer": {"text": "제목을 누르면 원문 기사 · 전체 기사와 영영 단어장은 PDF에"},
     }
 
 
@@ -596,6 +617,19 @@ def send_discord_content(content: str, embeds: list[dict] | None = None, flags: 
         return {}
 
 
+def validate_article_unlike(taken: list[dict]):
+    """같은 날 먼저 쓴 기사들과 섹션(kicker)이 겹치지 않는지도 확인한다."""
+    def _v(obj: dict) -> None:
+        validate_article(obj)
+        k = str(obj.get("kicker", "")).strip().lower()
+        if any(k == t["kicker"].strip().lower() for t in taken):
+            e = ValueError(f"섹션 중복: {obj.get('kicker')}")
+            e.hint = (f"the kicker \"{obj.get('kicker')}\" is already used today. Choose a different section "
+                      f"(not any of: {', '.join(t['kicker'] for t in taken)}) and a clearly different angle.")
+            raise e
+    return _v
+
+
 def run_articles() -> None:
     if not ARTICLE_WEIGHTS:
         raise RuntimeError("ARTICLE_WEIGHTS 설정이 비어 있습니다.")
@@ -603,42 +637,73 @@ def run_articles() -> None:
     today = now_kst.date()
     sent = load_json_list(ARTICLES_HISTORY_PATH)
     used = {art.norm_url(x["url"]) for x in sent if x.get("url")}
-    recent_topics = [x["card"]["title"] for x in sent[-20:] if (x.get("card") or {}).get("title")]
-    issue_no = 1 + sum(1 for x in sent if (x.get("card") or {}).get("type") == "generated"
-                       and x.get("sent_date", "") >= ISSUE_START)
+    recent_topics = [x["card"]["title"] for x in sent[-30:] if (x.get("card") or {}).get("title")]
+    # 하루 = 1호. 같은 날 다시 보내면 같은 호수를 쓴다. 기사는 A·B·C로 구분.
+    days = {x.get("sent_date") for x in sent if (x.get("card") or {}).get("type") == "generated"
+            and x.get("sent_date", "") >= ISSUE_START and x.get("sent_date") != today.isoformat()}
+    issue_no = len(days) + 1
 
     pools = art.collect_all(list(ARTICLE_WEIGHTS))
-    picks = art.choose(pools, ARTICLE_WEIGHTS, used, k=1, today=today)
+    picks = art.choose(pools, ARTICLE_WEIGHTS, used, k=ARTICLE_COUNT + 2, today=today)  # 실패 대비 여유분
     if not picks:
         raise RuntimeError("모든 소스에서 새 기사를 찾지 못했습니다. --mode sources 로 점검해 주세요.")
-    c = picks[0]
-    art.enrich(c)
-    if not c.title:
-        c.title = art.title_from_slug(c.url)
 
-    excerpt = (c.text or c.description or "(no text available — title only)")[:4000]
-    user = (f"SOURCE ({art.SOURCE_LABELS.get(c.source, c.source)})\n"
-            f"title: {c.title}\ndate: {c.published or 'unknown'}\ntext: {excerpt}")
-    if recent_topics:
-        user += "\n\nRecent article titles (choose a different angle and headline):\n" + \
-                "\n".join(f"- {t}" for t in recent_topics)
-    a = clean_article(generate_json(ARTICLE_SYSTEM, user, validate_article))
+    done: list[tuple["art.Candidate", dict]] = []
+    errors: list[str] = []
+    for c in picks:
+        if len(done) >= ARTICLE_COUNT:
+            break
+        art.enrich(c)
+        if not c.title:
+            c.title = art.title_from_slug(c.url)
+        excerpt = (c.text or c.description or "(no text available — title only)")[:4000]
+        user = (f"SOURCE ({art.SOURCE_LABELS.get(c.source, c.source)})\n"
+                f"title: {c.title}\ndate: {c.published or 'unknown'}\ntext: {excerpt}")
+        if recent_topics:
+            user += ("\n\nRecent article titles (choose a different angle and headline):\n"
+                     + "\n".join(f"- {t}" for t in recent_topics))
+        taken = [a for _, a in done]
+        if taken:
+            user += ("\n\nOther articles in today's issue (use a DIFFERENT kicker and a clearly different topic):\n"
+                     + "\n".join(f"- kicker: {a['kicker']} / topic: {a.get('topic') or a['title']}" for a in taken))
+        try:
+            a = clean_article(generate_json(ARTICLE_SYSTEM, user, validate_article_unlike(taken)))
+        except Exception as e:  # 하나가 실패해도 나머지는 보낸다
+            errors.append(f"{c.source}: {e}")
+            print(f"[Articles] {c.source} 생성 실패 → 다음 후보로: {e}", file=sys.stderr)
+            continue
+        done.append((c, a))
+        recent_topics.append(a["title"])
+    if not done:
+        raise RuntimeError("아티클을 하나도 만들지 못했습니다 — " + " | ".join(errors)[-1200:])
 
+    letters = "ABCDEFGHIJ"
+    posted = []
     with tempfile.TemporaryDirectory() as tmp:
         out = OUT_DIR if DRY_RUN else Path(tmp)
-        stem = f"The-Morning-Reader-No{issue_no}-{today:%Y-%m-%d}"
-        pdf, png = journal.render_files(a, out, issue_no=issue_no, day=today,
-                                        source_line=source_line(c), source_url=c.url, stem=stem)
-        header = f"📰 **[오늘의 아티클]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]}) · No. {issue_no}"
-        msg = send_discord_content(header, [build_article_embed(c, a, png.name)], files=[png, pdf])
-    print(f"[Articles] 발송: {c.source} → {a['title']} ({article_words(a)} words)")
+        for i, (c, a) in enumerate(done):
+            no = f"{issue_no}-{letters[i]}" if len(done) > 1 else str(issue_no)
+            pdf, png = journal.render_files(a, out, issue_no=no, day=today, source_line=source_line(c),
+                                            source_url=c.url, stem=f"The-Morning-Reader-No{no}-{today:%Y-%m-%d}")
+            header = ""
+            if i == 0:
+                header = (f"📰 **[오늘의 아티클 {len(done)}선]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]})"
+                          f" · No. {issue_no}\n-# 마음에 드는 기사에 이모지를 달아 두세요."
+                          + (f"\n-# ⚠️ {ARTICLE_COUNT - len(done)}개는 생성에 실패했어요." if len(done) < ARTICLE_COUNT else ""))
+            embed = build_article_embed(c, a, png.name)
+            embed["title"] = clip(f"{letters[i]}. {a['title']}", 256) if len(done) > 1 else embed["title"]
+            msg = send_discord_content(header, [embed], files=[png, pdf])
+            posted.append((c, a, msg))
+            print(f"[Articles] 발송 {no}: {c.source} → {a['title']} ({article_words(a)} words)")
+            time.sleep(1)
 
     if not DRY_RUN:
-        sent.append({"url": c.url, "title": c.title, "source": c.source,
-                     "published": c.published.isoformat() if c.published else None,
-                     "level": c.level, "sent_date": today.isoformat(),
-                     "message_id": msg.get("id"), "channel_id": msg.get("channel_id"),
-                     "card": {"type": "generated", **a}})
+        for c, a, msg in posted:
+            sent.append({"url": c.url, "title": c.title, "source": c.source,
+                         "published": c.published.isoformat() if c.published else None,
+                         "level": c.level, "sent_date": today.isoformat(),
+                         "message_id": msg.get("id"), "channel_id": msg.get("channel_id"),
+                         "card": {"type": "generated", **a}})
         save_json_list(ARTICLES_HISTORY_PATH, sent, 3000)
 
 
