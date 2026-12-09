@@ -663,22 +663,20 @@ def run_articles() -> None:
     issue_no = len(days) + 1
 
     pools = art.collect_all(list(ARTICLE_WEIGHTS))
-    # 최근 기사만 쓴다: 일반 소스는 7일, TED는 30일 (한국 시간 기준). 날짜를 모르는 기사는 뺀다.
+    # 최근 기사만 쓴다: 일반 소스는 7일 (한국 시간 기준, 날짜를 모르는 기사는 뺀다). TED는 기간 제한 없음.
     # 그래도 후보가 아티클 수보다 적은 날만 최근 3개월까지 넓힌다.
-    def within(days: int, ted_days: int) -> dict:
-        out = {}
-        for s, lst in pools.items():
-            lo = today - timedelta(days=ted_days if s == "ted" else days)
-            out[s] = [c for c in lst if c.published and lo <= c.published <= today
-                      and art.norm_url(c.url) not in used]
-        return out
+    def within(days: int) -> dict:
+        lo = today - timedelta(days=days)
+        return {s: [c for c in lst if art.norm_url(c.url) not in used
+                    and (s == "ted" or (c.published and lo <= c.published <= today))]
+                for s, lst in pools.items()}
 
     widened = False
-    pools_y = within(7, 30)
+    pools_y = within(7)
     n_y = sum(len(v) for s, v in pools_y.items() if ARTICLE_WEIGHTS.get(s, 0) > 0)
-    print("[Articles] 최근 기사(7일, TED 30일): " + ", ".join(f"{s} {len(v)}" for s, v in pools_y.items()))
+    print("[Articles] 최근 기사(7일, TED는 전체): " + ", ".join(f"{s} {len(v)}" for s, v in pools_y.items()))
     if n_y < ARTICLE_COUNT:
-        pools_y, widened = within(art.RECENT_DAYS, art.RECENT_DAYS), True
+        pools_y, widened = within(art.RECENT_DAYS), True
         print("[Articles] 최근 기사가 부족해 3개월로 넓힘")
     pools = pools_y
     # 1) 가벼운 기사 후보 (제목·요약으로 판별) — 최근 기사 우선, 실패 대비 3개까지

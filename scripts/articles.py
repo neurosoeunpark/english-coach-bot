@@ -3,17 +3,21 @@
 
 소스별로 여러 방법을 차례로 시도한다 (사이트 구조가 바뀌어도 하나는 살아남도록).
   sedaily : RSS 후보 → 홈/섹션 페이지 링크 (URL에 날짜 포함: /finance/2026/08/07/slug)
+  engoo   : Engoo Daily News 공개 API (ENGOO_LIST_URL로 직접 지정 가능)
   ted     : RSS 후보 → 홈/최신 강연 페이지 링크 → 강연 페이지에서 날짜·연사·설명 추출
 `python scripts/send_cheat_sheet.py --mode sources` 로 각 소스에서 뭐가 잡히는지 점검할 수 있다.
 """
 from __future__ import annotations
 
+import base64
 import email.utils
 import html
 import json
+import os
 import random
 import re
 import time
+import uuid
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
@@ -46,9 +50,9 @@ RSS_SOURCES = {
             r"/news/articles/", 0xBB1919),
     "bbckorea": ("BBC News Korea", ["https://feeds.bbci.co.uk/korean/rss.xml"], r"/korean/", 0xBB1919),  # 한국어 기사
 }
-SOURCE_LABELS = {"sedaily": "Seoul Economic Daily", "ted": "TED",
+SOURCE_LABELS = {"engoo": "Engoo Daily News", "sedaily": "Seoul Economic Daily", "ted": "TED",
                  **{k: v[0] for k, v in RSS_SOURCES.items()}}
-SOURCE_COLORS = {"sedaily": 0x1F3A93, "ted": 0xE62B1E, **{k: v[3] for k, v in RSS_SOURCES.items()}}
+SOURCE_COLORS = {"engoo": 0x00A4E4, "sedaily": 0x1F3A93, "ted": 0xE62B1E, **{k: v[3] for k, v in RSS_SOURCES.items()}}
 
 
 @dataclass
@@ -341,6 +345,79 @@ def collect_ted() -> list[Candidate]:
     return list(found.values())
 
 
+# Engoo Daily News 공개 API (브라우저 개발자 도구에서 확인한 주소)
+#   - 5개 카테고리 × count 개의 최신 기사 헤더를 돌려준다
+#   - 기사 링크 = /app/daily-news/article/{제목 slug}/{master_id를 base64url로 줄인 값}
+ENGOO_API = ("https://api.engoo.com/api/lesson_headers/by_course"
+             "?category=0225ae09-5d63-41c2-bd75-693985d07d78&count={count}"
+             "&for_brand=5a4657f2-e151-4c48-9cce-000000000002"
+             "&max_level=9&min_level=4&published_latest=true&type=Published")
+ENGOO_HEADERS = {**UA, "Accept": "application/json", "Origin": "https://engoo.com",
+                 "Referer": "https://engoo.com/app/daily-news"}
+
+
+def engoo_clean_title(title: str) -> str:
+    return re.sub(r"_([^_]+)_", r"\1", title).strip()          # _Tsukimi:_ → Tsukimi:
+
+
+def engoo_slug(title: str) -> str:
+    t = engoo_clean_title(title).lower()
+    t = re.sub(r"['’`]", "", t)                                 # don't → dont
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def engoo_short_id(master_id: str) -> str:
+    return base64.urlsafe_b64encode(uuid.UUID(master_id).bytes).decode().rstrip("=")
+
+
+def parse_engoo_api(payload: dict) -> list[Candidate]:
+    out = []
+    for v in (payload.get("references") or {}).values():
+        if v.get("_type") != "LessonHeader" or v.get("hidden") or v.get("requires_plan"):
+            continue
+        title = engoo_clean_title(((v.get("title_text") or {}).get("text") or ""))
+        mid = v.get("master_id") or v.get("id")
+        if not title or not mid:
+            continue
+        try:
+            url = f"https://engoo.com/app/daily-news/article/{engoo_slug(title)}/{engoo_short_id(mid)}"
+        except ValueError:
+            continue
+        intro = ((v.get("introduction_text") or {}).get("text") or "").strip()
+        c = Candidate("engoo", url, title, parse_date(v.get("first_published_at")), intro)
+        c.text = intro
+        c.level = v.get("content_level")
+        c.enriched = True          # 기사 페이지는 JS 앱이라 따로 열어도 얻을 게 없음
+        out.append(c)
+    return out
+
+
+def collect_engoo() -> list[Candidate]:
+    urls = []
+    custom = (os.getenv("ENGOO_LIST_URL") or "").strip()
+    if custom:
+        urls.append(custom)
+    urls += [ENGOO_API.format(count=25), ENGOO_API.format(count=9)]
+    for u in urls:
+        try:
+            r = requests.get(u, headers=ENGOO_HEADERS, timeout=TIMEOUT)
+        except requests.RequestException as e:
+            print(f"[fetch] engoo api → {e.__class__.__name__}")
+            continue
+        if not r.ok:
+            print(f"[fetch] engoo api → HTTP {r.status_code}")
+            continue
+        try:
+            cands = parse_engoo_api(r.json())
+        except ValueError:
+            print("[fetch] engoo api → JSON 아님")
+            continue
+        if cands:
+            uniq = {norm_url(c.url): c for c in cands}
+            return list(uniq.values())
+    return []
+
+
 def make_rss_collector(key: str):
     label, feeds, link_filter, _ = RSS_SOURCES[key]
 
@@ -359,7 +436,7 @@ def make_rss_collector(key: str):
     return collect
 
 
-COLLECTORS = {"sedaily": collect_sedaily, "ted": collect_ted,
+COLLECTORS = {"engoo": collect_engoo, "sedaily": collect_sedaily, "ted": collect_ted,
               **{k: make_rss_collector(k) for k in RSS_SOURCES}}
 
 
