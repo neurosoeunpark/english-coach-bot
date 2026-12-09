@@ -84,10 +84,12 @@ h1 { font-family: 'Playfair'; font-weight: 700; font-size: 31pt; line-height: 1.
   letter-spacing: -.012em; margin: 2mm 0 3.2mm; }
 .deck { font-style: italic; font-size: 13.2pt; line-height: 1.38; color: #3C3C3C;
   font-variation-settings: 'opsz' 20; margin: 0 0 4mm; max-width: 150mm; }
-.byline { display: flex; justify-content: space-between; border-top: .6pt solid #1B1B1B;
+.byline { display: flex; justify-content: space-between; gap: 4mm; white-space: nowrap; border-top: .6pt solid #1B1B1B;
   border-bottom: .6pt solid #BDB6A6; padding: 1.6mm 0; margin-bottom: 5mm;
   font-size: 7.6pt; letter-spacing: .12em; text-transform: uppercase; color: #444; }
 .byline b { color: #1B1B1B; }
+.byline > span { flex: 0 0 auto; }
+.byline > span:first-child { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .byline a { color: #9E1B1F; text-decoration: none; border-bottom: .5pt solid #9E1B1F; }
 .byline .sep { color: #BDB6A6; margin: 0 .5em; }
 
@@ -135,6 +137,16 @@ h1 { font-family: 'Playfair'; font-weight: 700; font-size: 31pt; line-height: 1.
 FIT_JS = """
 (async () => {
   await document.fonts.ready;
+  // 출처·토픽·분량 줄은 항상 한 줄: 넘치면 글자 크기와 자간을 조금씩 줄인다 (최후엔 출처 이름 말줄임)
+  for (const b of document.querySelectorAll('.byline')) {
+    const left = b.firstElementChild;
+    const over = () => b.scrollWidth > b.clientWidth + 1 || left.scrollWidth > left.clientWidth + 1;
+    let fs = 7.6, ls = 0.12;
+    while (over() && fs > 5.6) {
+      fs -= 0.2; ls = Math.max(0.04, ls - 0.01);
+      b.style.fontSize = fs + 'pt'; b.style.letterSpacing = ls + 'em';
+    }
+  }
   for (const page of document.querySelectorAll('.page[data-fit]')) {
     const el = page.querySelector(page.dataset.fit);
     const fits = () => page.scrollHeight <= page.clientHeight + 1;

@@ -88,6 +88,13 @@ def parse_date(s: str | None) -> date | None:
     if not s:
         return None
     s = s.strip()
+    # 시각·시간대까지 있으면 한국 시간 기준 날짜로 바꾼다 (UTC 밤 기사가 한국에선 다음 날)
+    iso = re.search(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2})?(?:\.\d+)?(?:Z|[+-]\d{2}:?\d{2})", s)
+    if iso:
+        try:
+            return datetime.fromisoformat(iso.group(0).replace("Z", "+00:00")).astimezone(KST).date()
+        except ValueError:
+            pass
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
     if m:
         try:
@@ -95,7 +102,8 @@ def parse_date(s: str | None) -> date | None:
         except ValueError:
             return None
     try:
-        return email.utils.parsedate_to_datetime(s).date()
+        dt = email.utils.parsedate_to_datetime(s)
+        return (dt.astimezone(KST) if dt.tzinfo else dt).date()
     except (TypeError, ValueError, IndexError):
         return None
 
@@ -394,6 +402,29 @@ HEAVY_URL = re.compile(r"/(?:politics|world|national|nation|crime|opinion|market
 def is_heavy(c: Candidate) -> bool:
     text = f"{c.title} {c.description}"
     return bool(HEAVY_EN.search(text) or HEAVY_KO.search(text) or HEAVY_URL.search(c.url))
+
+
+# 가벼운 주제(음식·여행·반려동물·취미·문화 등) — 하루 3개 중 1개는 이런 기사로 채운다.
+LIGHT_EN = re.compile(r"\b(?:" + "|".join([
+    r"food\w*", r"recipes?", r"cook\w*", r"coffee", r"tea", r"chocolate", r"cakes?", r"bak(?:e|ed|ing|ery)",
+    r"desserts?", r"snacks?", r"restaurants?", r"cafes?", r"pizza", r"noodles?", r"kimchi", r"cheese", r"wine",
+    r"travel\w*", r"vacations?", r"holidays?", r"trips?", r"hotels?", r"beach\w*", r"camping", r"hik(?:e|es|ing)",
+    r"pets?", r"dogs?", r"puppies", r"cats?", r"kittens?", r"birds?", r"animals?", r"zoo",
+    r"music\w*", r"songs?", r"singers?", r"albums?", r"concerts?", r"k-?pop", r"movies?", r"films?",
+    r"tv", r"shows?", r"series", r"books?", r"novels?", r"reading", r"fashion", r"style", r"hobb(?:y|ies)",
+    r"garden\w*", r"plants?", r"sleep\w*", r"naps?", r"games?", r"gaming", r"art", r"artists?", r"museums?",
+    r"festivals?", r"christmas", r"weekend", r"walk\w*", r"friend\w*", r"dating", r"yoga", r"fun", r"happiness",
+]) + r")\b", re.I)
+LIGHT_KO = re.compile("|".join([
+    "음식", "요리", "레시피", "커피", "카페", "디저트", "맛집", "빵", "여행", "휴가", "반려", "강아지", "고양이",
+    "영화", "드라마", "음악", "노래", "공연", "전시", "책", "패션", "취미", "캠핑", "축제", "크리스마스", "주말",
+]))
+LIGHT_URL = re.compile(r"/(?:food|travel|culture|entertainment|lifestyle|arts?|life|style)/", re.I)
+
+
+def is_light(c: Candidate) -> bool:
+    text = f"{c.title} {c.description}"
+    return bool(LIGHT_EN.search(text) or LIGHT_KO.search(text) or LIGHT_URL.search(c.url))
 
 
 def collect_all(sources) -> dict[str, list[Candidate]]:

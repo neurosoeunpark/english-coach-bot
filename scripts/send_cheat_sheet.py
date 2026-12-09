@@ -458,21 +458,24 @@ ARTICLE_MIN_WORDS, ARTICLE_MAX_WORDS = 200, 450   # 목표는 250-350 단어, �
 VOCAB_N = 10
 ARTICLE_COUNT = int(env("ARTICLE_COUNT", "3"))   # 아침마다 보낼 아티클 수 (서로 다른 소스·섹션)
 ISSUE_START = env("ISSUE_START", "2026-12-08")   # 이 날짜부터 보낸 아티클로 No. 번호를 센다 (첫 호 = No. 1)
-OUT_DIR = ROOT / "out"                            # DRY_RUN일 때 PDF를 남겨 두는 곳 (git 제외)
+OUT_DIR = ROOT / "out"
+# 토픽은 이 목록 중 하나만 쓴다 (하루 안에서 겹치지 않게). LIGHT_TOPICS 중 하나는 매일 꼭 들어간다.
+TOPICS = ["Tech", "Economics", "Science", "Health", "Environment", "Society", "Crime"]
+LIGHT_TOPICS = ["Lifestyle", "Food", "Travel", "Animals", "Hobbies", "Pop Culture"]
+ALL_TOPICS = TOPICS + LIGHT_TOPICS                            # DRY_RUN일 때 PDF를 남겨 두는 곳 (git 제외)
 
 ARTICLE_SYSTEM = """You are a features writer for an English-language magazine and an English coach for a Korean B1-B2 learner who enjoys current, youth-friendly topics.
 Using the SOURCE material below only as background, write ONE original magazine-style feature for the learner to read before a 1:1 online English lesson. It will be printed like a page in an international magazine.
 
 Return ONLY a JSON object with exactly this shape:
-{"kicker": "...", "topic": "...", "title": "...", "deck": "...", "topic_ko": "...", "summary_ko": "...",
+{"topic": "...", "title": "...", "deck": "...", "topic_ko": "...", "summary_ko": "...",
  "paragraphs": ["...", "...", "...", "..."],
  "pull_quote": "...",
  "vocab": [{"type": "word", "word": "...", "in_text": "...", "meaning_ko": "...", "definition_en": "...", "example": "..."}],
  "questions": ["...", "...", "...", "...", "..."]}
 
 Rules:
-- kicker: the magazine section, 1-3 English words (e.g. "Technology", "Health & Science", "Society", "Ideas", "Culture", "Business").
-- topic: the specific topic in 2-5 English words, Title Case (e.g. "Holiday Gut Health", "AI Language Tests", "Walking and Foot Health").
+- topic: the broad section, EXACTLY one of: {topics}. Pick the best fit; never invent a new one.
 - title: a sharp, magazine-style English headline in Title Case (at most 10 words). Do not copy the source title.
 - deck: a one-sentence subtitle (15-28 words) that makes the reader want to keep reading.
 - topic_ko: the topic as a short Korean keyword phrase (about 15 characters, e.g. "AI와 일자리의 미래").
@@ -489,7 +492,7 @@ Rules:
   * then 5 with type "phrasal_verb": true phrasal verbs (verb + particle such as up/off/out/down/on/into), e.g. "level off", "back up", "soak up". word = base form only, without objects (write "put on", not "put on weight"). Make sure the article naturally uses at least 5 different phrasal verbs.
   * in_text: the exact form as it appears in the article (e.g. word "soak up" → in_text "soaks up"; "back up" → "back him up").
   * meaning_ko is short; definition_en is a short learner's-dictionary-style English definition (at most 14 words, no Korean); example is one new natural English sentence (at most 10 words).
-- questions: exactly 5 open-ended small-talk questions in English (8-16 words each) for discussing the article with a tutor, going from easy and personal to opinion-based."""
+- questions: exactly 5 open-ended small-talk questions in English (8-16 words each) for discussing the article with a tutor, going from easy and personal to opinion-based.""".replace("{topics}", ", ".join(ALL_TOPICS))
 
 
 def article_words(a: dict) -> int:
@@ -497,7 +500,14 @@ def article_words(a: dict) -> int:
 
 
 def validate_article(obj: dict) -> None:
-    _require_str(obj, ["kicker", "title", "deck", "topic_ko", "summary_ko"], "root")
+    _require_str(obj, ["topic", "title", "deck", "topic_ko", "summary_ko"], "root")
+    canon = {t.lower(): t for t in ALL_TOPICS}
+    t = canon.get(obj["topic"].strip().lower())
+    if not t:
+        e = ValueError(f"토픽 목록 밖: {obj['topic']}")
+        e.hint = f"topic must be exactly one of: {', '.join(ALL_TOPICS)} (you gave \"{obj['topic']}\")."
+        raise e
+    obj["topic"] = t
     paras = obj.get("paragraphs")
     if not isinstance(paras, list) or len([p for p in paras if isinstance(p, str) and p.strip()]) < 3:
         raise ValueError("paragraphs 3개 미만")
@@ -532,8 +542,8 @@ def validate_article(obj: dict) -> None:
 
 def clean_article(obj: dict) -> dict:
     return {
-        "kicker": obj["kicker"].strip(),
-        "topic": (obj.get("topic") or "").strip() if isinstance(obj.get("topic"), str) else "",
+        "kicker": obj["topic"],   # 지면 상단 섹션 표시도 같은 큰 토픽을 쓴다
+        "topic": obj["topic"],
         "title": obj["title"].strip(),
         "deck": obj["deck"].strip(),
         "topic_ko": obj["topic_ko"].strip(),
@@ -617,17 +627,26 @@ def send_discord_content(content: str, embeds: list[dict] | None = None, flags: 
         return {}
 
 
-def validate_article_unlike(taken: list[dict]):
-    """같은 날 먼저 쓴 기사들과 섹션(kicker)이 겹치지 않는지도 확인한다."""
+def validate_article_unlike(taken: list[dict], light: bool = False):
+    """같은 날 먼저 쓴 기사들과 토픽이 겹치지 않는지, 가벼운 기사면 가벼운 토픽인지도 확인한다."""
     def _v(obj: dict) -> None:
         validate_article(obj)
-        k = str(obj.get("kicker", "")).strip().lower()
-        if any(k == t["kicker"].strip().lower() for t in taken):
-            e = ValueError(f"섹션 중복: {obj.get('kicker')}")
-            e.hint = (f"the kicker \"{obj.get('kicker')}\" is already used today. Choose a different section "
-                      f"(not any of: {', '.join(t['kicker'] for t in taken)}) and a clearly different angle.")
+        if light and obj["topic"] not in LIGHT_TOPICS:
+            e = ValueError(f"가벼운 기사인데 토픽이 {obj['topic']}")
+            e.hint = (f"this is the LIGHT article, so topic must be one of: {', '.join(LIGHT_TOPICS)}. "
+                      "Rewrite it with a cozy, everyday angle.")
+            raise e
+        if any(obj["topic"] == t["topic"] for t in taken):
+            e = ValueError(f"토픽 중복: {obj['topic']}")
+            e.hint = (f"the topic \"{obj['topic']}\" is already used today. Choose a different topic "
+                      f"(not any of: {', '.join(t['topic'] for t in taken)}) and a clearly different angle.")
             raise e
     return _v
+
+
+LIGHT_NOTE = ("\n\nTHIS IS TODAY'S LIGHT ARTICLE: something easy and fun to chat about over a cup of coffee "
+              f"(topic must be one of: {', '.join(LIGHT_TOPICS)}). No economics, markets, politics or hard news; "
+              "keep it cozy, everyday and personal.")
 
 
 def run_articles() -> None:
@@ -644,15 +663,41 @@ def run_articles() -> None:
     issue_no = len(days) + 1
 
     pools = art.collect_all(list(ARTICLE_WEIGHTS))
-    picks = art.choose(pools, ARTICLE_WEIGHTS, used, k=ARTICLE_COUNT + 2, today=today)  # 실패 대비 여유분
-    if not picks:
+    # 최근 기사만 쓴다: 일반 소스는 7일, TED는 30일 (한국 시간 기준). 날짜를 모르는 기사는 뺀다.
+    # 그래도 후보가 아티클 수보다 적은 날만 최근 3개월까지 넓힌다.
+    def within(days: int, ted_days: int) -> dict:
+        out = {}
+        for s, lst in pools.items():
+            lo = today - timedelta(days=ted_days if s == "ted" else days)
+            out[s] = [c for c in lst if c.published and lo <= c.published <= today
+                      and art.norm_url(c.url) not in used]
+        return out
+
+    widened = False
+    pools_y = within(7, 30)
+    n_y = sum(len(v) for s, v in pools_y.items() if ARTICLE_WEIGHTS.get(s, 0) > 0)
+    print("[Articles] 최근 기사(7일, TED 30일): " + ", ".join(f"{s} {len(v)}" for s, v in pools_y.items()))
+    if n_y < ARTICLE_COUNT:
+        pools_y, widened = within(art.RECENT_DAYS, art.RECENT_DAYS), True
+        print("[Articles] 최근 기사가 부족해 3개월로 넓힘")
+    pools = pools_y
+    # 1) 가벼운 기사 후보 (제목·요약으로 판별) — 최근 기사 우선, 실패 대비 3개까지
+    rng = random.Random()
+    #    기사가 많은 소스가 유리하지 않도록, 일반 기사처럼 소스를 가중치로 먼저 뽑고 그 안에서 고른다.
+    light_pools = {s: [c for c in lst if art.is_light(c)] for s, lst in pools.items()}
+    light = art.choose(light_pools, ARTICLE_WEIGHTS, used, k=3, today=today, rng=rng)
+    # 2) 나머지는 기존처럼 소스 가중치로 (가벼운 후보는 빼고). 실패 대비 여유분 포함
+    used_rest = used | {art.norm_url(c.url) for c in light}
+    picks = art.choose(pools, ARTICLE_WEIGHTS, used_rest, k=ARTICLE_COUNT + 2, today=today, rng=rng)
+    print(f"[Articles] 가벼운 후보 {len(light)}개, 일반 후보 {len(picks)}개")
+    if not picks and not light:
         raise RuntimeError("모든 소스에서 새 기사를 찾지 못했습니다. --mode sources 로 점검해 주세요.")
 
     done: list[tuple["art.Candidate", dict]] = []
     errors: list[str] = []
-    for c in picks:
-        if len(done) >= ARTICLE_COUNT:
-            break
+    light_done: list[tuple["art.Candidate", dict]] = []
+
+    def attempt(c: "art.Candidate", is_light: bool) -> bool:
         art.enrich(c)
         if not c.title:
             c.title = art.title_from_slug(c.url)
@@ -662,18 +707,39 @@ def run_articles() -> None:
         if recent_topics:
             user += ("\n\nRecent article titles (choose a different angle and headline):\n"
                      + "\n".join(f"- {t}" for t in recent_topics))
-        taken = [a for _, a in done]
+        taken = [a for _, a in light_done + done]
         if taken:
-            user += ("\n\nOther articles in today's issue (use a DIFFERENT kicker and a clearly different topic):\n"
-                     + "\n".join(f"- kicker: {a['kicker']} / topic: {a.get('topic') or a['title']}" for a in taken))
+            user += ("\n\nOther articles in today's issue (use a DIFFERENT topic and a clearly different angle):\n"
+                     + "\n".join(f"- topic: {a['topic']} / title: {a['title']}" for a in taken))
+        if is_light:
+            user += LIGHT_NOTE
         try:
-            a = clean_article(generate_json(ARTICLE_SYSTEM, user, validate_article_unlike(taken)))
+            a = clean_article(generate_json(ARTICLE_SYSTEM, user, validate_article_unlike(taken, is_light)))
         except Exception as e:  # 하나가 실패해도 나머지는 보낸다
             errors.append(f"{c.source}: {e}")
             print(f"[Articles] {c.source} 생성 실패 → 다음 후보로: {e}", file=sys.stderr)
-            continue
-        done.append((c, a))
+            return False
+        (light_done if is_light else done).append((c, a))
         recent_topics.append(a["title"])
+        return True
+
+    # 가벼운 기사 1개를 먼저 확보한다. 가벼운 후보가 없거나 다 실패하면 일반 후보를 가벼운 각도로 쓰게 한다.
+    for c in light:
+        if attempt(c, True):
+            break
+    if not light_done:
+        for _ in range(2):
+            if picks and attempt(picks.pop(0), True):
+                break
+    # 나머지 자리는 일반 기사로 (되도록 가벼운 기사와 다른 소스에서)
+    need = ARTICLE_COUNT - len(light_done)
+    taken_src = {c.source for c, _ in light_done}
+    picks.sort(key=lambda c: c.source in taken_src)
+    for c in picks:
+        if len(done) >= need:
+            break
+        attempt(c, False)
+    done = done + light_done   # 가벼운 기사는 맨 마지막 (커피 타임)
     if not done:
         raise RuntimeError("아티클을 하나도 만들지 못했습니다 — " + " | ".join(errors)[-1200:])
 
@@ -689,7 +755,8 @@ def run_articles() -> None:
             if i == 0:
                 header = (f"📰 **[오늘의 아티클 {len(done)}선]** {today:%Y-%m-%d} ({WEEKDAYS_KO[today.weekday()]})"
                           f" · No. {issue_no}\n-# 마음에 드는 기사에 이모지를 달아 두세요."
-                          + (f"\n-# ⚠️ {ARTICLE_COUNT - len(done)}개는 생성에 실패했어요." if len(done) < ARTICLE_COUNT else ""))
+                          + (f"\n-# ⚠️ {ARTICLE_COUNT - len(done)}개는 생성에 실패했어요." if len(done) < ARTICLE_COUNT else "")
+                          + ("\n-# ℹ️ 최근 1주일 기사가 부족해서 3개월 안의 기사도 골랐어요." if widened else ""))
             embed = build_article_embed(c, a, png.name)
             embed["title"] = clip(f"{letters[i]}. {a['title']}", 256) if len(done) > 1 else embed["title"]
             msg = send_discord_content(header, [embed], files=[png, pdf])
