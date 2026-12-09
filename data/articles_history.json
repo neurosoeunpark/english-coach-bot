@@ -9445,5 +9445,354 @@
         "What do you think makes certain cartoon characters become worldwide hits?"
       ]
     }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6063509/best-books-of-2026",
+    "title": "Maureen Corrigan picks the 10 best books of 2026",
+    "source": "npr",
+    "published": "2026-12-10",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580358817034670220",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Pop Culture",
+      "topic": "Pop Culture",
+      "title": "The Best Books of the Year Offer Bold Escapes",
+      "deck": "From sprawling immigrant epics to intimate animal tales, book critic Maureen Corrigan shares the standout reads that defined our literary landscape.",
+      "topic_ko": "올해의 최고 도서 추천",
+      "summary_ko": "평론가 모린 코리건이 엄선한 올해의 최고 도서 10권은 독자들에게 거대한 서사와 강렬한 감동을 선사합니다. 이 책들은 이민자의 삶부터 독특한 동물 서사까지 다양한 주제로 깊은 인상을 남깁니다.",
+      "paragraphs": [
+        "Book lovers everywhere always look forward to the end of the year when critics share their ultimate reading lists. This year brought a fascinating mix of extreme sizes, with novels falling neatly into either sprawling epics or slim volumes. Despite the diverse lengths, the standout selections all share an outsized quality that captures the imagination.",
+        "One major highlight is a sweeping narrative centering on the Koh family and their journey across multiple continents. From South Korea to Australia and the United States, these characters navigate shifting fortunes before landing jobs at a Southern California prep academy. The story brilliantly shows how education should be truly transformative rather than merely transactional.",
+        "Over in Scotland, another compelling family tale takes us to a remote island where a father and son face hidden truths. Against a backdrop of harsh weather and stifling settings, the characters work through complex personal histories. The vivid descriptions of nature really pull readers right into the windswept landscape.",
+        "Meanwhile, urban crime capers and unique animal perspectives also made a massive splash on the yearly roundup. One standout novel features a military dog named Etna trying to find his way home after a mysterious conflict. This devastatingly honest canine narrator offers a fresh, unforgettable lens on survival.",
+        "Whether you prefer massive page-turners or short books that leave lasting impressions, this year delivered incredible choices. Diving into these acclaimed stories helps readers connect with fresh perspectives and unforgettable characters from around the globe. Which of these fascinating literary journeys would you want to open first?",
+        "Book lovers everywhere always look forward to the end of the year when critics share their ultimate reading lists."
+      ],
+      "pull_quote": "This year brought a fascinating mix of extreme sizes, with novels falling neatly into either sprawling epics or slim volumes.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "literary landscape",
+          "word": "landscape",
+          "meaning_ko": "풍경, 분야",
+          "definition_en": "The general situation or area of activity in a subject.",
+          "example": "The tech landscape changes very fast nowadays."
+        },
+        {
+          "type": "word",
+          "in_text": "standout selections",
+          "word": "selection",
+          "meaning_ko": "선택, 선정작",
+          "definition_en": "A thing or group of things carefully chosen.",
+          "example": "That store has a great selection of shoes."
+        },
+        {
+          "type": "word",
+          "in_text": "shifting fortunes",
+          "word": "fortune",
+          "meaning_ko": "재산, 운",
+          "definition_en": "Chance or luck as an external force affecting human affairs.",
+          "example": "Their business fortunes improved after the new launch."
+        },
+        {
+          "type": "word",
+          "in_text": "backdrop of harsh weather",
+          "word": "backdrop",
+          "meaning_ko": "배경",
+          "definition_en": "The background or setting of an event or situation.",
+          "example": "They talked against a backdrop of soft music."
+        },
+        {
+          "type": "word",
+          "in_text": "fresh perspectives",
+          "word": "perspective",
+          "meaning_ko": "관점, 시각",
+          "definition_en": "A particular attitude towards or way of regarding something.",
+          "example": "Traveling gives you a fresh perspective on life."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "always look forward to",
+          "word": "look forward to",
+          "meaning_ko": "~을 학수고대하다",
+          "definition_en": "To await eagerly with pleasure or anticipation.",
+          "example": "I look forward to meeting you tomorrow."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "falling neatly into",
+          "word": "fall into",
+          "meaning_ko": "~로 나누어지다, 빠지다",
+          "definition_en": "To be able to be divided into categories.",
+          "example": "The project falls into three main parts."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "landing jobs at",
+          "word": "land on",
+          "meaning_ko": "도착하다, 차지하다",
+          "definition_en": "To reach or come to rest in a specific place.",
+          "example": "He managed to land on a great team."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pull readers right into",
+          "word": "pull in",
+          "meaning_ko": "끌어들이다",
+          "definition_en": "To attract someone or draw them closer.",
+          "example": "The thrilling movie pulls audiences in quickly."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "made a massive splash",
+          "word": "make a splash",
+          "meaning_ko": "큰 주목을 받다",
+          "definition_en": "To become suddenly very successful or notorious.",
+          "example": "Her new song made a big splash online."
+        }
+      ],
+      "questions": [
+        "What kind of books do you usually enjoy reading during your free time?",
+        "Have you ever read a novel that spans multiple countries or generations?",
+        "Do you prefer reading long, detailed epic stories or short, fast-paced books?",
+        "How do you usually decide which book to read next?",
+        "Why do you think stories told from an animal's perspective are so powerful?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
+    "title": "Ethereum's cofounder on the future of crypto and AI",
+    "source": "ted",
+    "published": "2026-12-08",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580358834302750822",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "Can Artificial Intelligence Help Us Build Better Communities?",
+      "deck": "Ethereum cofounder Vitalik Buterin shares fresh ideas on combining blockchain and artificial intelligence to improve how society makes big decisions together.",
+      "topic_ko": "AI와 블록체인의 미래",
+      "summary_ko": "이더리움 창립자 비탈릭 부테린은 테드 무대에서 AI와 블록체인 기술이 우리 사회를 더 나은 방식으로 운영하는 데 도움을 줄 수 있다고 말합니다. 그는 기술이 단순히 돈을 넘어 사람들을 연결하고 공정한 사회를 만드는 도구가 되어야 한다고 강조합니다.",
+      "paragraphs": [
+        "Imagine a world where digital tools do much more than simply help us work faster. Back in two thousand fifteen, a young programmer named Vitalik Buterin cofounded Ethereum, which quickly grew into one of the largest cryptocurrency networks globally. However, he always insisted that the digital platform was never just about making money or trading digital coins. Instead, his main goal focused on creating new ways for people across the world to connect securely without middlemen.",
+        "During a fascinating conversation at a recent international event, the tech pioneer sat down with social technologist Divya Siddarth to explore these grand ideas. They looked closely at the bigger picture behind modern technology and asked a very bold question about our collective future. Could artificial intelligence, built on the exact same principles as blockchain, actually help human communities govern themselves much better than ever before in history?",
+        "Today, many people worry that powerful computer systems might take over important jobs or weaken personal privacy everywhere. Yet, this visionary discussion points out that we can turn things around if we plan carefully. By combining decentralized networks with smart algorithms, society might soon set up fresh systems that keep data safe while letting everyone participate equally. This approach tries to figure out how regular citizens can truly benefit from new digital breakthroughs.",
+        "Of course, building a fairer digital society is never easy, and experts often argue about the best paths forward. Some worry about technical flaws, while others question whether large technology companies will ever give up control easily. Even so, exploring these creative possibilities gives us a hopeful glimpse into what tomorrow might bring for our digital lives. We are just beginning to scratch the surface of what thoughtful technology can achieve for humanity.",
+        "As we watch these exciting digital trends unfold around us, it is worth thinking about how we want to use them daily. Would you trust an advanced computer system to help your local neighborhood make important budgeting choices together? Let us grab a cup of coffee and chat about how these modern tools might change the way we live, work, and make decisions as a community."
+      ],
+      "pull_quote": "Could artificial intelligence, built on the exact same principles as blockchain, actually help human communities govern themselves much better than ever before in history?",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "programmer",
+          "word": "programmer",
+          "meaning_ko": "프로그래머",
+          "definition_en": "A person who writes computer software and code for a living.",
+          "example": "The talented programmer built a useful new mobile application."
+        },
+        {
+          "type": "word",
+          "in_text": "pioneer",
+          "word": "pioneer",
+          "meaning_ko": "개척자",
+          "definition_en": "A person who is the first to explore or develop a new area.",
+          "example": "She is a true pioneer in renewable energy technology."
+        },
+        {
+          "type": "word",
+          "in_text": "algorithms",
+          "word": "algorithm",
+          "meaning_ko": "알고리즘",
+          "definition_en": "A set of rules for a computer to solve problems.",
+          "example": "The video platform uses a smart algorithm to suggest clips."
+        },
+        {
+          "type": "word",
+          "in_text": "citizens",
+          "word": "citizen",
+          "meaning_ko": "시민",
+          "definition_en": "A legally recognized member of a particular country or community.",
+          "example": "Every active citizen should vote in local elections."
+        },
+        {
+          "type": "word",
+          "in_text": "breakthroughs",
+          "word": "breakthrough",
+          "meaning_ko": "획기적인 발전",
+          "definition_en": "An important discovery or development that helps solve a problem.",
+          "example": "Medical researchers announced a major breakthrough in cancer treatment."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "sat down",
+          "word": "sit down",
+          "meaning_ko": "자리에 앉다, 진지하게 대화하다",
+          "definition_en": "To take a seat or have a serious meeting together.",
+          "example": "Let us sit down and discuss our holiday plans."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "looked at",
+          "word": "look at",
+          "meaning_ko": "자세히 살펴보다",
+          "definition_en": "To examine or consider something carefully.",
+          "example": "We need to look at the budget before buying anything."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "turn things around",
+          "word": "turn around",
+          "meaning_ko": "상황을 호전시키다",
+          "definition_en": "To change a bad situation into a successful one.",
+          "example": "The struggling team managed to turn the game around."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "set up",
+          "word": "set up",
+          "meaning_ko": "설립하다, 마련하다",
+          "definition_en": "To establish or organize something new.",
+          "example": "They want to set up a study group this weekend."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "give up",
+          "word": "give up",
+          "meaning_ko": "포기하다",
+          "definition_en": "To stop trying or surrender control of something.",
+          "example": "Never give up when learning a difficult new language."
+        }
+      ],
+      "questions": [
+        "What are some everyday ways you use digital technology to connect with your friends?",
+        "How do you feel about the idea of using computers to help make community decisions?",
+        "Do you think artificial intelligence will mostly help society or create new problems?",
+        "What is one technology trend from recent years that surprised you the most?",
+        "If you could design a new app to improve your neighborhood, what would it do?"
+      ]
+    }
+  },
+  {
+    "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+    "title": "What an ancient Chinese parable tells us about caring well",
+    "source": "psyche",
+    "published": "2026-12-09",
+    "level": null,
+    "sent_date": "2026-12-10",
+    "message_id": "1580358849594925168",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Lifestyle",
+      "topic": "Lifestyle",
+      "title": "The Art of Truly Understanding What Others Need",
+      "deck": "An ancient Chinese parable about a confused seabird reveals why good intentions can sometimes go completely wrong in our daily relationships.",
+      "topic_ko": "타인을 돌보는 올바른 방법",
+      "summary_ko": "고대 중국 우화 속 바닷새 이야기를 통해 타인을 진정으로 이해하고 돌보는 방법에 대해 알아봅니다. 우리의 선의가 때로는 상대방에게 부담이 될 수 있음을 살펴봅니다.",
+      "paragraphs": [
+        "Every parent knows the quiet panic of trying to figure out what a crying baby really wants. Even with older children, we often struggle to interpret mixed signals and changing desires. This daily guesswork reminds us how hard it is to truly understand another person. Sometimes, our best efforts to show love completely miss the mark because we project our own wishes onto them.",
+        "An ancient Daoist text called Zhuangzi tells a famous story that captures this exact dilemma. A rare seabird lands in the land of Lu, and the local marquis wants to give it a royal welcome. He takes the bird for a carriage ride, serves a grand banquet, and plays wonderful music for its entertainment. He truly believes he is offering the creature the absolute best experience possible.",
+        "Sadly, the poor bird looks downcast and worried throughout the entire royal celebration. It refuses to eat a single bite or drink any water from the lavish feast. Within just three days, the exhausted animal sadly dies from the overwhelming attention. The story cleverly notes that the marquis nourished the bird with what nourished himself, completely ignoring what the bird actually needed to survive.",
+        "This famous tale challenges the popular golden rule of treating others exactly as we wish to be treated ourselves. When dealing with vulnerable people or animals who cannot speak up, our assumptions can become dangerous. Instead of paying attention to real signals, we stubbornly stick to our own ideas of comfort. Generosity without true understanding often ends up doing more harm than actual good.",
+        "Learning to care for others requires stepping back from our own habits and paying close attention to their unique preferences. We need to stop guessing based on our personal tastes and start observing what brings them genuine peace. How often do we accidentally overwhelm our friends with unwanted help, and how can we learn to listen better instead?"
+      ],
+      "pull_quote": "Within just three days, the exhausted animal sadly dies from the overwhelming attention.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "captures this exact dilemma",
+          "word": "dilemma",
+          "meaning_ko": "딜레마, 진퇴양난",
+          "definition_en": "A difficult situation requiring a choice between two undesirable options",
+          "example": "She faced a tough dilemma about her career."
+        },
+        {
+          "type": "word",
+          "in_text": "serves a grand banquet",
+          "word": "banquet",
+          "meaning_ko": "연회, 만찬",
+          "definition_en": "A large formal meal for many people, often celebrating something",
+          "example": "The village held a big banquet for the guests."
+        },
+        {
+          "type": "word",
+          "in_text": "from the lavish feast",
+          "word": "lavish",
+          "meaning_ko": "사치스러운, 호화로운",
+          "definition_en": "Sumptuously rich, elaborate, or luxurious",
+          "example": "They threw a lavish party for their anniversary."
+        },
+        {
+          "type": "word",
+          "in_text": "our assumptions can become dangerous",
+          "word": "assumption",
+          "meaning_ko": "추정, 가정",
+          "definition_en": "A thing that is accepted as true without proof",
+          "example": "Never make an assumption without checking the facts."
+        },
+        {
+          "type": "word",
+          "in_text": "their unique preferences",
+          "word": "preference",
+          "meaning_ko": "선호도",
+          "definition_en": "A greater liking for one alternative over another",
+          "example": "Everyone has their own food preference."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "trying to figure out",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or solve something by thinking",
+          "example": "I need to figure out this puzzle."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "completely miss the mark",
+          "word": "miss the mark",
+          "meaning_ko": "과녁을 빗나가다, 빗나가지다",
+          "definition_en": "To fail to achieve the intended result",
+          "example": "His joke totally missed the mark today."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "often ends up doing",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "To finally be in a particular state or place",
+          "example": "We ended up ordering a pizza instead."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepping back from our own habits",
+          "word": "step back",
+          "meaning_ko": "한 발 물러서다",
+          "definition_en": "To stop being involved in a situation to gain perspective",
+          "example": "Step back and look at the big picture."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "how can we learn to listen better",
+          "word": "listen better",
+          "meaning_ko": "더 잘 경청하다",
+          "definition_en": "To pay closer attention when someone is speaking",
+          "example": "Couples should learn to listen better to each other."
+        }
+      ],
+      "questions": [
+        "How do you usually figure out what your friends need when they are upset?",
+        "Have you ever tried to help someone, but your good intentions went wrong?",
+        "Why is it sometimes hard to treat others the way they actually want to be treated?",
+        "What is the difference between giving a gift you like and one the other person likes?",
+        "How can we become better at observing other people's unspoken preferences?"
+      ]
+    }
   }
 ]
