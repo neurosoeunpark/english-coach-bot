@@ -1120,5 +1120,27 @@
         "my_line": "I always try to back up my arguments with clear numbers during presentations."
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "sent_at": "2026-12-10T09:40:41.957030+00:00",
+    "verbs": [
+      {
+        "verb": "put off",
+        "meaning_ko": "미루다, 연기하다",
+        "replaces": "postpone",
+        "nuance_ko": "격식 없는 일상 대화에서 어떤 일을 나중으로 미룰 때 가장 자연스럽게 쓰입니다.",
+        "example": "We had to put off our weekly team meeting until next Monday morning.",
+        "my_line": "I had to put off my dentist appointment because of an urgent task."
+      },
+      {
+        "verb": "wrap up",
+        "meaning_ko": "마무리하다",
+        "replaces": "finish",
+        "nuance_ko": "진행 중이던 회의, 프로젝트, 하루 일과 등을 깔끔하게 끝맺을 때 원어민들이 즐겨 씁니다.",
+        "example": "Let's try to wrap up this project before everyone leaves for the weekend.",
+        "my_line": "I usually try to wrap up all my work by six o'clock every evening."
+      }
+    ]
   }
 ]
