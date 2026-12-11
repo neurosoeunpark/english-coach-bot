@@ -1142,5 +1142,27 @@
         "my_line": "I usually try to wrap up all my work by six o'clock every evening."
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "sent_at": "2026-12-11T09:40:28.600377+00:00",
+    "verbs": [
+      {
+        "verb": "run down",
+        "meaning_ko": "기력이 다 떨어진, 지친",
+        "replaces": "tired",
+        "nuance_ko": "단순히 피곤한 것을 넘어 에너지가 고갈되어 면역력이 떨어졌거나 컨디션이 안 좋을 때 자주 씁니다.",
+        "example": "I always feel completely run down at the end of a busy work week.",
+        "my_line": "I've been feeling a bit run down lately because of my heavy workload."
+      },
+      {
+        "verb": "gear up",
+        "meaning_ko": "준비하다, 대비하다",
+        "replaces": "prepare",
+        "nuance_ko": "다가오는 큰 일이나 바쁜 일정에 맞춰 마음과 신체적 에너지를 끌어올릴 때 주로 사용합니다.",
+        "example": "We need to gear up mentally and physically for the upcoming busy project season.",
+        "my_line": "I am trying to gear up for a very busy weekend with my family."
+      }
+    ]
   }
 ]
