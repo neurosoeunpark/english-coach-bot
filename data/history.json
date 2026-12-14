@@ -1164,5 +1164,27 @@
         "my_line": "I am trying to gear up for a very busy weekend with my family."
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "sent_at": "2026-12-14T09:40:28.228022+00:00",
+    "verbs": [
+      {
+        "verb": "catch up",
+        "meaning_ko": "근황을 나누다",
+        "replaces": "talk",
+        "nuance_ko": "오랜만에 만난 사람과 그동안의 소식을 자세히 주고받을 때 원어민들이 가장 즐겨 쓰는 친근한 표현입니다.",
+        "example": "We grabbed a cup of coffee to catch up on our busy lives.",
+        "my_line": "I managed to catch up with an old friend over the weekend."
+      },
+      {
+        "verb": "drop by",
+        "meaning_ko": "잠깐 들르다",
+        "replaces": "visit",
+        "nuance_ko": "약속을 거창하게 잡지 않고 지나가는 길에 가볍게 방문하거나 들를 때 쓰는 자연스러운 표현입니다.",
+        "example": "Feel free to drop by my office whenever you have free time.",
+        "my_line": "I plan to drop by a local bakery on my way home today."
+      }
+    ]
   }
 ]
