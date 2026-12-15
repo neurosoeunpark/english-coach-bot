@@ -1186,5 +1186,27 @@
         "my_line": "I plan to drop by a local bakery on my way home today."
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "sent_at": "2026-12-15T09:40:26.162612+00:00",
+    "verbs": [
+      {
+        "verb": "meet up",
+        "meaning_ko": "만나다",
+        "replaces": "meet",
+        "nuance_ko": "단순히 얼굴을 보는 것을 넘어 약속을 정하고 따로 시간을 내서 만날 때 주로 씁니다.",
+        "example": "I am planning to meet up with my old college friends this weekend.",
+        "my_line": "I usually meet up with my coworkers for lunch on Wednesdays."
+      },
+      {
+        "verb": "show up",
+        "meaning_ko": "나오다, 나타나다",
+        "replaces": "appear",
+        "nuance_ko": "모임이나 약속 장소에 (예상보다 늦거나 간신히) 모습을 드러낼 때 생동감 있게 자주 씁니다.",
+        "example": "Half of the guests failed to show up because of the heavy snow.",
+        "my_line": "I managed to show up just in time for the online meeting yesterday."
+      }
+    ]
   }
 ]
