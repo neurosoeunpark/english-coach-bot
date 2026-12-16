@@ -1208,5 +1208,27 @@
         "my_line": "I managed to show up just in time for the online meeting yesterday."
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "sent_at": "2026-12-16T09:40:20.674559+00:00",
+    "verbs": [
+      {
+        "verb": "iron out",
+        "meaning_ko": "문제점을 해결하다, 원만히 조율하다",
+        "replaces": "resolve",
+        "nuance_ko": "주름을 다리미로 펴듯 복잡한 문제나 작은 갈등을 부드럽게 해결할 때 원어민들이 자주 씁니다.",
+        "example": "We need to iron out a few scheduling conflicts before booking the venue.",
+        "my_line": "I had to iron out some technical issues with my computer this morning."
+      },
+      {
+        "verb": "patch up",
+        "meaning_ko": "관계나 문제를 임시로 수습하다, 급한 불을 끄다",
+        "replaces": "fix",
+        "nuance_ko": "찢어지거나 망가진 것을 임시로 꿰매어 고치듯, 관계나 문제를 급히 수습할 때 주로 사용합니다.",
+        "example": "They managed to patch up their differences and agreed to work together again.",
+        "my_line": "I tried to patch up the mistake in my report before sending it to my boss."
+      }
+    ]
   }
 ]
