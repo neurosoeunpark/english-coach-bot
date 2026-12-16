@@ -11539,5 +11539,354 @@
       ]
     },
     "translated": "2026-12-16T22:45+09:00"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
+    "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+    "source": "bbc",
+    "published": "2026-12-11",
+    "level": null,
+    "sent_date": "2026-12-17",
+    "message_id": "1582895728299081758",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Health",
+      "topic": "Health",
+      "title": "Navigating Hospital Crowding And The Reality Of Corridor Care",
+      "deck": "New findings reveal that thousands of patients experience makeshift hospital care, sparking urgent conversations about health services and patient dignity.",
+      "topic_ko": "응급실 병상 부족과 복도 치료",
+      "summary_ko": "최근 조사를 통해 영국의 많은 병원들이 응급실 공간 부족으로 복도에서 환자를 치료하는 현실이 밝혀졌습니다. 정부는 이를 해결하기 위해 노력하고 있으며 환자들의 존엄성과 안전에 대한 우려가 커지고 있습니다.",
+      "paragraphs": [
+        "Recent health reports have highlighted a challenging situation inside emergency departments across England. Many patients find themselves waiting in makeshift settings like hospital corridors when facilities become overwhelmingly full. A BBC analysis shows that over forty thousand people experienced this kind of treatment last November. Health officials are now trying to figure out how to address these severe capacity issues.",
+        "Nottingham University Hospitals NHS Trust recorded the highest rate of this practice recently. Leaders at the trust explained that they want to end corridor care as quickly as possible. They pointed out that these environments are simply not right for patients or hardworking staff members. While some major trusts struggle daily, a few smaller locations managed to record zero cases last month.",
+        "Government leaders have promised to eliminate the problem completely within the next two years. Health secretary Yvette Cooper described the current situation as completely unacceptable and deeply distressing for families. Meanwhile, public health advocates continue to share stories from families who felt deeply let down. Many older individuals and frail patients end up bearing the heaviest burden during these medical crises.",
+        "Nursing professionals warn that treating people in public hallways creates serious safety hazards. Staff often lack proper tools like call bells to monitor vulnerable individuals who need constant attention. Experts suggest that a shortage of community support outside hospitals forces too many people to turn to emergency rooms. Addressing these wider system failures will require careful planning and steady investment from health authorities.",
+        "Health departments are currently providing extra support to the hospital trusts facing the greatest challenges. Publishing regular data helps everyone track whether local facilities are making real progress over time. As communities discuss these findings, people wonder how quickly healthcare providers can restore proper standards. What steps can local hospitals take to ensure every patient receives a proper bed?"
+      ],
+      "pull_quote": "Care in these circumstances isn't safe, with no call bell for patients and staff unable to properly observe and intervene.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "facilities",
+          "word": "facility",
+          "meaning_ko": "시설, 기관",
+          "definition_en": "A place or building provided for a particular purpose.",
+          "example": "The local sports facility offers free swimming lessons."
+        },
+        {
+          "type": "word",
+          "in_text": "capacity",
+          "word": "capacity",
+          "meaning_ko": "수용력, 용량",
+          "definition_en": "The maximum amount that something can contain or hold.",
+          "example": "The stadium reached full capacity before the big game."
+        },
+        {
+          "type": "word",
+          "in_text": "environments",
+          "word": "environment",
+          "meaning_ko": "환경",
+          "definition_en": "The surroundings or conditions in which a person lives or operates.",
+          "example": "Working in a quiet environment helps me focus better."
+        },
+        {
+          "type": "word",
+          "in_text": "advocates",
+          "word": "advocate",
+          "meaning_ko": "옹호자, 지지자",
+          "definition_en": "A person who publicly supports or recommends a particular cause.",
+          "example": "Child health advocates pushed for healthier school lunch menus."
+        },
+        {
+          "type": "word",
+          "in_text": "hazards",
+          "word": "hazard",
+          "meaning_ko": "위험 요소",
+          "definition_en": "A danger or risk that could cause harm.",
+          "example": "Icy winter roads create serious driving hazards."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "find",
+          "word": "find out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To discover or obtain information about something.",
+          "example": "I want to find out when the next train departs."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or solve a problem through thought.",
+          "example": "She tried to figure out how the puzzle worked."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "end",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "To finally be in a particular situation or place.",
+          "example": "If you miss the bus, you will end up walking home."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "let",
+          "word": "let down",
+          "meaning_ko": "실망시키다",
+          "definition_en": "To fail to support or help someone as they expected.",
+          "example": "His broken promise really let his friends down."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "turn",
+          "word": "turn to",
+          "meaning_ko": "~에 의지하다",
+          "definition_en": "To go to someone or something for help or advice.",
+          "example": "Students can always turn to teachers for extra guidance."
+        }
+      ],
+      "questions": [
+        "Have you ever had to wait for a long time at a hospital emergency room?",
+        "Why do you think hospitals sometimes struggle with overcrowding during busy months?",
+        "How important is it for patients to have privacy and dignity when receiving medical care?",
+        "What can local communities do to support elderly or frail individuals who need medical help?",
+        "In your opinion, how can governments best improve public healthcare systems for everyone?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10971424",
+    "title": "Mercedes-Benz opens showroom at Incheon Airport",
+    "source": "koreaherald",
+    "published": "2026-12-16",
+    "level": null,
+    "sent_date": "2026-12-17",
+    "message_id": "1582895741616132176",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Business",
+      "topic": "Business",
+      "title": "Catching Flights And Luxury Cars At The Airport",
+      "deck": "Imagine sipping coffee in a private airport lounge before discovering the latest electric vehicles right inside the departure terminal.",
+      "topic_ko": "공항 속 럭셔리 쇼룸",
+      "summary_ko": "메르세데스벤츠 코리아가 인천국제공항 면세구역에 공항 스튜디오와 전용 라운지를 새롭게 열었습니다. 출국하는 여행객들은 이제 탑승을 기다리며 최신 전기차를 구경하고 편안한 휴식을 즐길 수 있습니다.",
+      "paragraphs": [
+        "Traveling through the airport often feels like a busy routine of security checks and endless walking. Imagine discovering a luxury car showroom tucked right inside the departure terminal before your flight. MercedesBenz Korea recently launched an exciting new space at Incheon Airport to surprise busy international travelers.",
+        "Located near Gate 269 in Terminal 2, the MercedesBenz Airport Studio welcomes departing passengers daily from morning until evening. Visitors can easily step inside to check out the all-electric GLC model on display. The company plans to show off other impressive vehicles as time goes on.",
+        "Next to the vehicle display area, a special lounge opens up exclusively for MercedesBenz Circle members. This quiet space provides comfortable seating along with nice coffee and snacks before boarding. It gives frequent travelers a peaceful spot to catch up on emails or simply relax.",
+        "This creative airport project builds upon the automaker's earlier studio opening in Seoul's Seongsu-dong district. Brands keep finding fresh ways to connect with people in unexpected locations outside traditional dealerships. Airports offer a wonderful environment to catch potential buyers when they have plenty of free time.",
+        "Would you enjoy exploring a luxury vehicle exhibition while waiting for an international flight? Many travelers love discovering fun surprises like this when walking through modern airport terminals. Perhaps airport spaces will soon feature even more exciting lifestyle brands for everyone to enjoy."
+      ],
+      "pull_quote": "Imagine discovering a luxury car showroom tucked right inside the departure terminal before your flight.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "routine",
+          "word": "routine",
+          "meaning_ko": "일상적인 일",
+          "definition_en": "A standard or habitual sequence of daily actions.",
+          "example": "Morning coffee is part of my daily routine."
+        },
+        {
+          "type": "word",
+          "in_text": "exhibition",
+          "word": "exhibition",
+          "meaning_ko": "전시회",
+          "definition_en": "A public display of works of art or items of interest.",
+          "example": "We visited the modern art exhibition yesterday."
+        },
+        {
+          "type": "word",
+          "in_text": "environment",
+          "word": "environment",
+          "meaning_ko": "환경",
+          "definition_en": "The surroundings or conditions in which a person operates.",
+          "example": "Our office provides a quiet working environment."
+        },
+        {
+          "type": "word",
+          "in_text": "frequent",
+          "word": "frequent",
+          "meaning_ko": "빈번한",
+          "definition_en": "Happening often or on a regular basis.",
+          "example": "She is a frequent traveler to Europe."
+        },
+        {
+          "type": "word",
+          "in_text": "terminal",
+          "word": "terminal",
+          "meaning_ko": "터미널",
+          "definition_en": "A station where transport services start or end.",
+          "example": "Our flight leaves from terminal two."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "tucked right inside",
+          "word": "tuck in",
+          "meaning_ko": "안쪽에 숨겨두다",
+          "definition_en": "To push or place something into a small or hidden space.",
+          "example": "She tucked the letter inside her book."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "step inside",
+          "word": "step inside",
+          "meaning_ko": "안으로 들어가다",
+          "definition_en": "To enter a room or building by walking.",
+          "example": "Please step inside and look around."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "show off",
+          "word": "show off",
+          "meaning_ko": "자랑하다",
+          "definition_en": "To display something proudly to other people.",
+          "example": "He loves to show off his new camera."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "opens up",
+          "word": "open up",
+          "meaning_ko": "열리다",
+          "definition_en": "To become available or accessible to people.",
+          "example": "A new cafe will open up downtown soon."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "catch up on",
+          "word": "catch up",
+          "meaning_ko": "밀린 일을 하다",
+          "definition_en": "To do something that you have not had time to do recently.",
+          "example": "I need to catch up on my reading."
+        }
+      ],
+      "questions": [
+        "What is the first thing you usually do when you arrive at an airport?",
+        "Have you ever seen unusual brand showrooms or popup stores inside airports?",
+        "Why do you think luxury car brands want to open spaces in airports?",
+        "Would you visit an airport lounge if you had access to free snacks and seating?",
+        "What kind of brand pop-ups would you most like to see while traveling?"
+      ]
+    }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/people-are-the-key-say-happiness-researchers/II6u2PJ1EfGLDCsehJjwgg",
+    "title": "People Are the Key, Say Happiness Researchers",
+    "source": "engoo",
+    "published": "2026-12-17",
+    "level": 8,
+    "sent_date": "2026-12-17",
+    "message_id": "1582895755545542698",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Lifestyle",
+      "topic": "Lifestyle",
+      "title": "What Truly Makes Us Happy Every Day",
+      "deck": "Happiness researchers reveal that building strong human connections and finding personal purpose matter much more than having endless money.",
+      "topic_ko": "행복의 진짜 비결과 인간관계",
+      "summary_ko": "행복 연구원들에 따르면 돈보다 중요한 것은 깊은 인간관계와 삶의 목적 의식입니다. 일상 속에서 감사함을 느끼고 주변 사람들과 따뜻한 교감을 나누는 것이 진정한 웰빙을 만듭니다.",
+      "paragraphs": [
+        "Have you ever wondered what really brings long-lasting joy into our daily lives? Many people assume that chasing wealth is the ultimate path to complete satisfaction. However, happiness researchers suggest a completely different perspective on what drives our personal well-being today. They point out that simple everyday habits and meaningful connections matter far more than heavy bank accounts.",
+        "First of all, building strong human relationships stands out as a major key to a joyful life. Sharing your thoughts with close friends helps you deal with stress much better. When you reach out to family members, you create a supportive network that brightens up your day. These wonderful social bonds give us a deep sense of belonging and inner peace.",
+        "In addition to great friendships, having a clear sense of purpose gives our daily routines a powerful direction. Whether you focus on creative projects or help others in your local community, feeling useful matters deeply. People often look into new hobbies to pick up inspiring skills that make them feel alive and motivated.",
+        "At the same time, practicing daily gratitude helps us notice the small, beautiful details around us. Taking time to look back on positive moments can easily turn a gloomy mood around. You might write down three nice things before you sleep to wrap up your day with a smile and a grateful heart.",
+        "While having some financial comfort definitely reduces daily worries, it is certainly not the whole story. True happiness usually comes from balancing financial stability with genuine human connections and a grateful mindset. How do you plan to bring more warmth and connection into your own routine this week?",
+        "So, what small habit will you try starting tomorrow to boost your daily mood?"
+      ],
+      "pull_quote": "True happiness usually comes from balancing financial stability with genuine human connections and a grateful mindset.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "completely different perspective",
+          "word": "perspective",
+          "meaning_ko": "관점",
+          "definition_en": "A particular attitude towards or way of regarding something.",
+          "example": "Her unique perspective made the meeting much more interesting."
+        },
+        {
+          "type": "word",
+          "in_text": "meaningful connections",
+          "word": "connection",
+          "meaning_ko": "연결, 관계",
+          "definition_en": "A relationship in which a person, thing, or idea is linked with something else.",
+          "example": "Building a strong connection takes time and effort."
+        },
+        {
+          "type": "word",
+          "in_text": "sense of belonging",
+          "word": "belonging",
+          "meaning_ko": "소속감",
+          "definition_en": "The feeling of being comfortable and happy in a particular place or group.",
+          "example": "The club gives new students a wonderful sense of belonging."
+        },
+        {
+          "type": "word",
+          "in_text": "financial stability",
+          "word": "stability",
+          "meaning_ko": "안정성",
+          "definition_en": "The state of being stable and not likely to change or fall apart.",
+          "example": "Job stability is very important for young adults today."
+        },
+        {
+          "type": "word",
+          "in_text": "grateful mindset",
+          "word": "mindset",
+          "meaning_ko": "사고방식, 태도",
+          "definition_en": "The established set of attitudes held by someone.",
+          "example": "A positive mindset helps you overcome tough challenges easily."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "They point out that",
+          "word": "point out",
+          "meaning_ko": "지적하다, 언급하다",
+          "definition_en": "To direct attention to something or someone.",
+          "example": "The teacher was quick to point out my spelling mistake."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "helps you deal with",
+          "word": "deal with",
+          "meaning_ko": "처리하다, 대처하다",
+          "definition_en": "To take action in order to solve a problem.",
+          "example": "She knows how to deal with difficult customers politely."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "When you reach out to",
+          "word": "reach out",
+          "meaning_ko": "연락하다, 손을 내밀다",
+          "definition_en": "To show that you are interested in someone and want to help.",
+          "example": "Feel free to reach out if you need any help."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "People often look into",
+          "word": "look into",
+          "meaning_ko": "조사하다, 알아보다",
+          "definition_en": "To try to find out about something.",
+          "example": "We need to look into cheaper flight options for our trip."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "to wrap up your day",
+          "word": "wrap up",
+          "meaning_ko": "마무리하다",
+          "definition_en": "To finish or complete something.",
+          "example": "Let us wrap up this meeting in five minutes."
+        }
+      ],
+      "questions": [
+        "What does happiness mean to you in your everyday life?",
+        "How do your friends and family help you reduce daily stress?",
+        "Do you think having more money always brings more personal satisfaction?",
+        "What are some simple things that usually brighten up your mood?",
+        "How do you practice gratitude during a busy work or school week?"
+      ]
+    }
   }
 ]
