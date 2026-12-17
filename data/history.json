@@ -1230,5 +1230,27 @@
         "my_line": "I tried to patch up the mistake in my report before sending it to my boss."
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "sent_at": "2026-12-17T09:40:22.066020+00:00",
+    "verbs": [
+      {
+        "verb": "set off",
+        "meaning_ko": "출발하다",
+        "replaces": "start a journey",
+        "nuance_ko": "주로 여행이나 긴 외출을 위해 집이나 현재 장소를 떠날 때 자주 씁니다.",
+        "example": "We need to set off early tomorrow morning to avoid the heavy rush hour traffic.",
+        "my_line": "I usually set off for work around seven-thirty to avoid the morning subway crowds."
+      },
+      {
+        "verb": "end up",
+        "meaning_ko": "결국 ~하게 되다",
+        "replaces": "finally become",
+        "nuance_ko": "예상치 못한 상황이나 결과로 귀결될 때 원어민들이 입버릇처럼 사용하는 표현입니다.",
+        "example": "Because of the sudden train delay, I ended up arriving at the meeting thirty minutes late.",
+        "my_line": "I missed my usual bus this morning and ended up taking a costly taxi to the office."
+      }
+    ]
   }
 ]
