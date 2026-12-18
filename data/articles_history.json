@@ -12237,5 +12237,353 @@
         "Are there any tasks that you believe humans should always do without robots?"
       ]
     }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+    "title": "Antibiotic use from childhood linked to higher odds of IBS in young adulthood",
+    "source": "sciencedaily",
+    "published": "2026-12-18",
+    "level": null,
+    "sent_date": "2026-12-19",
+    "message_id": "1583620896927518820",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Health",
+      "topic": "Health",
+      "title": "Could Childhood Antibiotics Lead To Digestive Trouble Later?",
+      "deck": "New research suggests that taking multiple antibiotic prescriptions from childhood through early adulthood might increase the likelihood of developing irritable bowel syndrome by age twenty-four.",
+      "topic_ko": "어린 시절 항생제 복용과 건강",
+      "summary_ko": "어린 시절부터 젊은 성인이 될 때까지 항생제를 자주 복용한 사람들은 이후 과민성 대장 증후군을 겪을 확률이 더 높다는 연구 결과가 나왔습니다. 전문가들은 약물 처방 횟수가 늘어날수록 위험도 함께 커진다는 사실을 발견했습니다.",
+      "paragraphs": [
+        "Have you ever wondered how childhood medicine affects your adult body? Recent scientific findings presented at a major medical conference suggest a fascinating connection. Researchers discovered that taking antibiotics from an early age might influence your digestive health years later. Many people take these common medicines without thinking twice about their long-term bodily effects.",
+        "The study followed a large group of participants from childhood until they reached twenty-four years old. Scientists used reliable prescription records to track exactly how many times each person took antibiotics. They found that individuals who received these drugs faced higher odds of developing a common digestive disorder. This condition often causes uncomfortable abdominal pain and unpredictable changes in daily bowel habits.",
+        "Interestingly, the data revealed a very clear pattern regarding prescription numbers. Participants with multiple prescription records showed steadily rising odds of experiencing stomach troubles as young adults. Specific classes of drugs, such as tetracyclines and cephalosporins, showed particularly strong statistical associations with the disorder. However, researchers emphasize that these observations point to a connection rather than proving direct causes.",
+        "Why might this relationship exist within our bodies? Experts point out that strong medications can easily disrupt the tiny microorganisms living inside our digestive tracts. Repeated exposure during formative years could alter these communities in ways that persist long after treatment ends. While scientists continue working to figure out the exact biological details, people are paying closer attention.",
+        "These discoveries open up wonderful conversations about modern medicine and personal wellness habits. Should doctors think more carefully before prescribing repeated courses of medication to young patients? We might all start looking at our medicine cabinets with fresh curiosity. How do you usually decide when it is truly necessary to take prescription drugs?"
+      ],
+      "pull_quote": "Participants with multiple prescription records showed steadily rising odds of experiencing stomach troubles as young adults.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "fascinating",
+          "word": "fascinating",
+          "meaning_ko": "매력적인",
+          "definition_en": "extremely interesting and attractive",
+          "example": "We had a fascinating conversation about modern medicine."
+        },
+        {
+          "type": "word",
+          "in_text": "individuals",
+          "word": "individual",
+          "meaning_ko": "개인",
+          "definition_en": "a single human being as distinct from a group",
+          "example": "Every individual has unique health needs."
+        },
+        {
+          "type": "word",
+          "in_text": "disorder",
+          "word": "disorder",
+          "meaning_ko": "장애",
+          "definition_en": "an illness that disrupts normal physical or mental functions",
+          "example": "She studies a common digestive disorder."
+        },
+        {
+          "type": "word",
+          "in_text": "steadily",
+          "word": "steadily",
+          "meaning_ko": "꾸준히",
+          "definition_en": "in a regular, even, and continuous manner",
+          "example": "His health improved steadily over the weeks."
+        },
+        {
+          "type": "word",
+          "in_text": "curiosity",
+          "word": "curiosity",
+          "meaning_ko": "호기심",
+          "definition_en": "a strong desire to know or learn something",
+          "example": "Her natural curiosity led her to science books."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "thinking twice",
+          "word": "think twice",
+          "meaning_ko": "심사숙고하다",
+          "definition_en": "to consider a matter carefully before deciding",
+          "example": "You should think twice before quitting your job."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다",
+          "definition_en": "to direct attention to something or someone",
+          "example": "The teacher tried to point out our mistakes kindly."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "end up",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "to finally be in a particular situation or place",
+          "example": "We might end up eating pizza tonight."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "working out",
+          "word": "work out",
+          "meaning_ko": "해결하다",
+          "definition_en": "to find an answer or solution to a problem",
+          "example": "Scientists are trying to work out the mystery."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "looking at",
+          "word": "look at",
+          "meaning_ko": "~을 바라보다",
+          "definition_en": "to turn your eyes towards something to see it",
+          "example": "Let us look at this interesting graph together."
+        }
+      ],
+      "questions": [
+        "How often do you take antibiotics when you feel sick?",
+        "Were you surprised to learn about the link between childhood medicine and adult digestive health?",
+        "Why do you think doctors sometimes prescribe antibiotics too quickly?",
+        "What are some natural ways you keep your body healthy and strong?",
+        "How would you balance taking necessary medications with protecting your long-term wellness?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6079678/an-unexpected-gift",
+    "title": "An unexpected gift",
+    "source": "npr",
+    "published": "2026-12-18",
+    "level": null,
+    "sent_date": "2026-12-19",
+    "message_id": "1583620913885225061",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Society",
+      "topic": "Society",
+      "title": "Heartwarming Family Surprises Across Generations",
+      "deck": "Discover how a touching father-son conversation through StoryCorps reveals deep bonds, unexpected humor, and the joy of welcoming a new generation.",
+      "topic_ko": "가족간의 따뜻한 대화와 세대 소통",
+      "summary_ko": "이 글은 스토리콥스 프로젝트를 통해 아버지와 아들이 나누는 감동적인 대화와 유쾌한 가족 이야기를 담고 있습니다. 오랜 거리와 시간 속에서도 두 사람의 깊은 유대감과 새로운 생명의 탄생이 주는 기쁨을 보여줍니다.",
+      "paragraphs": [
+        "Growing up can be complicated when parents live far apart from each other. Jesse Byrd Jr. experienced this challenge after his parents divorced when he was only five years old. His father moved away to New Orleans, leaving young Jesse to navigate life between two different worlds. Despite the physical distance, their emotional connection remained remarkably strong through the passing years.",
+        "Reflecting on those early days, Jesse Jr. once wished they could simply move Louisiana closer to California. His father humorously recalled how they briefly tried to make living arrangements work together. As Jesse grew older, he began to understand the complex logistics and family dynamics involved. He realized his mother needed him close by because his father had remarried and started a new family.",
+        "Interestingly, Jesse Sr. shared that not having his oldest son around all the time actually precipitated another joyful event. It eventually led to the birth of Jesse Jr.'s younger brother, who brought immense light into their lives. The brothers became very close after the father made sure they stayed connected. Families often find unexpected blessings hidden inside difficult circumstances and challenging life changes.",
+        "During a special recorded conversation for the Brightness in Black project, the father and son shared plenty of laughter. Toward the end of the chat, Jesse Jr. handed his dad a card containing an incredible surprise. His father jokingly threatened playful litigation about grandchildren before finally opening the envelope. Finding out he was going to be a grandpa completely melted his heart.",
+        "This touching intergenerational exchange is now safely archived at the Library of Congress for future listeners. It reminds everyone how honest conversations can heal old wounds and strengthen family ties. Welcoming little Atlas last March added a wonderful new chapter to their story. Ultimately, love and laughter help families overcome any distance that life might put in their way."
+      ],
+      "pull_quote": "Discover how a touching father-son conversation through StoryCorps reveals deep bonds, unexpected humor, and the joy of welcoming a new generation.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "physical distance",
+          "word": "distance",
+          "meaning_ko": "거리",
+          "definition_en": "The amount of space between two places or things.",
+          "example": "We stay connected despite the long distance."
+        },
+        {
+          "type": "word",
+          "in_text": "family dynamics",
+          "word": "dynamics",
+          "meaning_ko": "역학, 관계",
+          "definition_en": "The forces or properties which stimulate growth or change within a system.",
+          "example": "Every family has unique social dynamics."
+        },
+        {
+          "type": "word",
+          "in_text": "unexpected blessings",
+          "word": "blessing",
+          "meaning_ko": "축복",
+          "definition_en": "A beneficial thing for which one is grateful.",
+          "example": "Finding a good friend is a true blessing."
+        },
+        {
+          "type": "word",
+          "in_text": "playful litigation",
+          "word": "litigation",
+          "meaning_ko": "소송",
+          "definition_en": "The process of taking legal action.",
+          "example": "They avoided a long court litigation."
+        },
+        {
+          "type": "word",
+          "in_text": "intergenerational exchange",
+          "word": "exchange",
+          "meaning_ko": "교환, 대화",
+          "definition_en": "An act of giving one thing and receiving another.",
+          "example": "The cultural exchange program was successful."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "moved away",
+          "word": "move away",
+          "meaning_ko": "이사 가다",
+          "definition_en": "To go and live in a different place.",
+          "example": "My best friend had to move away last year."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "As Jesse grew older",
+          "word": "grow up",
+          "meaning_ko": "자라다",
+          "definition_en": "To develop from a child into an adult.",
+          "example": "Children grow up so fast these days."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "started a new family",
+          "word": "start over",
+          "meaning_ko": "새로 시작하다",
+          "definition_en": "To begin something again from the beginning.",
+          "example": "Sometimes we need to start over in life."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stayed connected",
+          "word": "stay connected",
+          "meaning_ko": "연락을 유지하다",
+          "definition_en": "To maintain communication with someone.",
+          "example": "Social media helps us stay connected globally."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "put in their way",
+          "word": "put in",
+          "meaning_ko": "방해하다, 넣다",
+          "definition_en": "To place something in a specific location.",
+          "example": "Do not let obstacles put in your way."
+        }
+      ],
+      "questions": [
+        "How do you usually stay in touch with family members who live far away?",
+        "What was the most surprising family story you have ever heard from an elder?",
+        "Why do you think sharing personal conversations through projects like StoryCorps is important?",
+        "How do family dynamics change when younger generations grow up and have their own children?",
+        "What is one special gift or surprise you will always remember receiving?"
+      ]
+    }
+  },
+  {
+    "url": "https://theconversation.com/ten-of-the-best-books-of-2026-according-to-experts-297414",
+    "title": "Ten of the best books of 2026 – according to experts",
+    "source": "conversation",
+    "published": "2026-12-15",
+    "level": null,
+    "sent_date": "2026-12-19",
+    "message_id": "1583620929907327116",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Arts",
+      "topic": "Arts",
+      "title": "Lost in Pages: The 2026 Books Everyone Is Talking About",
+      "deck": "Discover the standout literary works of 2026 that bring fresh stories, forgotten histories, and deeply human connections straight to our cozy reading corners.",
+      "topic_ko": "2026년 주목할 만한 문학 도서",
+      "summary_ko": "2026년은 독서를 장려하는 해를 맞아 놀라운 책들이 사랑받은 한 해였습니다. 전문가들이 추천하는 소설과 비소설 작품들은 독특한 이야기로 우리의 마음을 따뜻하게 적십니다.",
+      "paragraphs": [
+        "The year 2026 has turned out to be an absolute bumper period for book lovers everywhere. Governments and local communities have tried to get more people reading for pure pleasure. Luckily, publishing houses have delivered some truly outstanding titles that capture our imagination. From creative epistolary novels to powerful stories about human resilience, readers have plenty of wonderful choices to pick up this season.",
+        "Among the most talked-about fiction works is Rebecca Perry's clever debut novel. It invites curious readers to think deeply about how little we truly understand the past. Through an unnamed curator sorting out her memories, we look into an almost forgotten royal world. The story gently plays out how we often act as our own unreliable narrators when recalling our personal histories.",
+        "Over in the world of non-fiction, expert writers explore the beauty of teaching and human connection in surprising ways. One touching book features a humble high school history teacher in Massachusetts. He works hard to foster meaningful communication and encourages his students to reflect genuinely on life. These stories point out how vital compassion and care remain in our modern and busy lives.",
+        "Another wonderful recommendation looks closely at the delicate relationships within families during challenging times. Set against the quiet backdrop of the pandemic, it follows two sisters caring for their mother. Instead of making the experience feel overly bleak, the author highlights warmth and family bonds. It reminds us why reading about everyday human struggles brings such great comfort to our souls.",
+        "As we look ahead to cozy reading days, diving into these brilliant new titles feels like a wonderful treat. Whether you prefer imaginative historical fiction or touching family dramas, there is something special waiting for you. Why not brew a fresh cup of coffee, settle into your favorite armchair, and find out where a good story might take you next?"
+      ],
+      "pull_quote": "Instead of making the experience feel overly bleak, the author highlights warmth and family bonds.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "bumper period",
+          "word": "bumper",
+          "meaning_ko": "풍성한, 대단히 큰",
+          "definition_en": "unusually large or productive",
+          "example": "This year was a bumper season for apple growers."
+        },
+        {
+          "type": "word",
+          "in_text": "human resilience",
+          "word": "resilience",
+          "meaning_ko": "회복력, 탄력",
+          "definition_en": "the capacity to recover quickly from difficulties",
+          "example": "Her inner resilience helped her through tough times."
+        },
+        {
+          "type": "word",
+          "in_text": "unnamed curator",
+          "word": "curator",
+          "meaning_ko": "큐레이터, 관리자",
+          "definition_en": "a keeper or custodian of a museum or collection",
+          "example": "The museum curator arranged a stunning new art exhibit."
+        },
+        {
+          "type": "word",
+          "in_text": "vital compassion",
+          "word": "compassion",
+          "meaning_ko": "동정심, 연민",
+          "definition_en": "sympathetic pity and concern for the sufferings or misfortunes of others",
+          "example": "She showed deep compassion for stray animals."
+        },
+        {
+          "type": "word",
+          "in_text": "family dramas",
+          "word": "drama",
+          "meaning_ko": "드라마, 극적인 사건",
+          "definition_en": "an exciting, emotional, or unexpected series of events",
+          "example": "We watched a gripping family drama on television last night."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "has turned out",
+          "word": "turn out",
+          "meaning_ko": "결과가 되다, 판명되다",
+          "definition_en": "to prove to be in the end or develop in a certain way",
+          "example": "The weather turned out to be quite sunny."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "to pick up",
+          "word": "pick up",
+          "meaning_ko": "집어 들다, 골라잡다",
+          "definition_en": "to take hold of and lift or choose something",
+          "example": "I need to pick up a new notebook today."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "sorting out",
+          "word": "sort out",
+          "meaning_ko": "정리하다, 해결하다",
+          "definition_en": "to resolve a problem or organize something neatly",
+          "example": "Please sort out your papers before leaving."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look ahead",
+          "word": "look ahead",
+          "meaning_ko": "앞을 내다보다, 미래를 생각하다",
+          "definition_en": "to think about what will happen in the future",
+          "example": "It is important to look ahead when planning your career."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "settle into",
+          "word": "settle into",
+          "meaning_ko": "편안히 자리 잡다, 적응하다",
+          "definition_en": "to adapt or become comfortable in a new place or situation",
+          "example": "She quickly settled into her cozy new apartment."
+        }
+      ],
+      "questions": [
+        "What kind of books do you usually enjoy reading in your free time?",
+        "Do you prefer reading fiction stories or non-fiction books about real life?",
+        "How do you usually find out about new book recommendations?",
+        "Why do you think reading physical books remains so popular today?",
+        "If you could write a book about your own life, what would it be called?"
+      ]
+    }
   }
 ]
