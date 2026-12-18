@@ -1252,5 +1252,27 @@
         "my_line": "I missed my usual bus this morning and ended up taking a costly taxi to the office."
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "sent_at": "2026-12-18T09:40:27.690988+00:00",
+    "verbs": [
+      {
+        "verb": "dive into",
+        "meaning_ko": "깊이 파고들다, 몰두하다",
+        "replaces": "start",
+        "nuance_ko": "새로운 주제나 프로젝트를 본격적으로 열정적으로 시작할 때 원어민들이 자주 씁니다.",
+        "example": "Let us dive into the new online course materials right after our short break.",
+        "my_line": "I am planning to dive into a new programming book this weekend."
+      },
+      {
+        "verb": "keep up",
+        "meaning_ko": "뒤처지지 않고 따라가다",
+        "replaces": "continue",
+        "nuance_ko": "빠르게 진행되는 학습이나 업무 속도에 맞춰 계속 유지할 때 주로 사용합니다.",
+        "example": "It can be quite challenging to keep up with the fast pace of daily lessons.",
+        "my_line": "I try hard to keep up with my weekly English study goals without falling behind."
+      }
+    ]
   }
 ]
