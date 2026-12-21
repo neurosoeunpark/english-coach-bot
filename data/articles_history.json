@@ -12585,5 +12585,353 @@
         "If you could write a book about your own life, what would it be called?"
       ]
     }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/lightning-could-strike-twice-as-often-as-world-warms/E9p6LPfLEfG6bKOV-7kMNA",
+    "title": "Lightning Could Strike Twice as Often as World Warms",
+    "source": "engoo",
+    "published": "2026-12-18",
+    "level": 8,
+    "sent_date": "2026-12-22",
+    "message_id": "1584707955889152132",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Environment",
+      "topic": "Environment",
+      "title": "Will Global Warming Double Our Summer Lightning Storms?",
+      "deck": "Discover how rising global temperatures might dramatically increase dangerous lightning strikes across our changing world.",
+      "topic_ko": "지구 온난화와 번개 빈도 증가",
+      "summary_ko": "지구 온난화가 진행됨에 따라 번개 발생 빈도가 두 배로 늘어날 수 있다는 연구 내용입니다. 기후 변화가 우리 주변의 날씨와 자연환경에 미치는 영향에 대해 이야기합니다.",
+      "paragraphs": [
+        "Have you ever wondered how rising global temperatures might change the dramatic storms we see outside our windows? Recent climate research suggests that a warmer planet could dramatically increase the frequency of lightning strikes around the world. As our atmosphere continues to heat up, weather patterns shift in ways that create more powerful storms than before.",
+        "Scientists who study these weather changes look closely at what causes lightning and how climate research tracks these events. When the air holds more warmth and moisture, storm clouds build up much faster and stronger. This natural process sets the stage for frequent flashes that light up the night sky during heavy summer rainstorms.",
+        "Beyond just being a fascinating light show, this potential doubling of lightning carries serious impacts for our everyday lives. More frequent strikes mean a higher chance of dangerous forest fires and damage to local power grids. Communities everywhere need to understand these growing risks so they can prepare for wilder weather in the future.",
+        "Researchers continue to explore these climate patterns to help us stay safe while our world changes around us. By looking at past data and modern computer models, experts can figure out where future storms might hit hardest. This ongoing work gives us a better chance to protect our homes and natural landscapes from sudden weather threats.",
+        "What do you think about how our changing climate affects the simple thunderstorms we watch from indoors? It is amazing to see how tiny shifts in global temperatures can lead to such massive changes overhead. Maybe we should all pay a bit closer attention to the next big weather forecast before stepping outside today."
+      ],
+      "pull_quote": "As our atmosphere continues to heat up, weather patterns shift in ways that create more powerful storms than before.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "frequent",
+          "word": "frequent",
+          "meaning_ko": "빈번한",
+          "definition_en": "Happening often or on a regular basis.",
+          "example": "We had frequent rain showers this week."
+        },
+        {
+          "type": "word",
+          "in_text": "moisture",
+          "word": "moisture",
+          "meaning_ko": "습기, 수분",
+          "definition_en": "Small amounts of water or liquid in the air.",
+          "example": "The morning air is full of moisture."
+        },
+        {
+          "type": "word",
+          "in_text": "impacts",
+          "word": "impact",
+          "meaning_ko": "영향",
+          "definition_en": "A strong effect or impression on something.",
+          "example": "The new law had a big impact."
+        },
+        {
+          "type": "word",
+          "in_text": "landscapes",
+          "word": "landscape",
+          "meaning_ko": "풍경, 경치",
+          "definition_en": "Everything you can see across an area of land.",
+          "example": "The winter landscape looked completely white."
+        },
+        {
+          "type": "word",
+          "in_text": "forecast",
+          "word": "forecast",
+          "meaning_ko": "예보",
+          "definition_en": "A prediction about what weather will happen next.",
+          "example": "The weather forecast looks sunny for tomorrow."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "heat up",
+          "word": "heat up",
+          "meaning_ko": "뜨거워지다, 가열되다",
+          "definition_en": "To become warm or hot.",
+          "example": "The kitchen will heat up while cooking."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "build up",
+          "word": "build up",
+          "meaning_ko": "증가하다, 쌓이다",
+          "definition_en": "To increase in amount or strength over time.",
+          "example": "Dark clouds began to build up quickly."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "light up",
+          "word": "light up",
+          "meaning_ko": "환하게 밝히다",
+          "definition_en": "To shine bright with light.",
+          "example": "Fireworks light up the night sky."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stay safe",
+          "word": "stay safe",
+          "meaning_ko": "안전을 유지하다",
+          "definition_en": "To avoid danger or harm.",
+          "example": "Please stay safe during the big storm."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pay attention",
+          "word": "pay attention",
+          "meaning_ko": "주의를 기울이다",
+          "definition_en": "To watch or listen carefully to something.",
+          "example": "Always pay attention when crossing the street."
+        }
+      ],
+      "questions": [
+        "How do you usually feel when you hear loud thunder during a big storm?",
+        "Have you noticed any strange changes in the weather where you live recently?",
+        "Why do you think rising global temperatures can cause more powerful storms?",
+        "What are some good ways to prepare your home for severe weather events?",
+        "How important do you think it is to follow daily weather forecasts closely?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+    "title": "Forget the resolutions. 5 shifts to unlock joy",
+    "source": "npr",
+    "published": "2026-12-17",
+    "level": null,
+    "sent_date": "2026-12-22",
+    "message_id": "1584707973903818927",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Psychology",
+      "topic": "Psychology",
+      "title": "Why You Do Not Need to Fix Yourself Right Now",
+      "deck": "A Harvard psychiatrist and Zen priest shares simple ways to stop chasing perfection and find everyday joy right now.",
+      "topic_ko": "완벽주의에서 벗어나기",
+      "summary_ko": "하버드 정신과 의사이자 젠 승려인 로버트 월딩거 박사는 스스로를 고치려 애쓰는 대신 현재의 삶에 집중하라고 조언합니다. 사소한 걱정에서 벗어나 일상의 소중한 순간들을 알아차리면 마음의 평화와 진짜 행복을 찾을 수 있습니다.",
+      "paragraphs": [
+        "Every year around this time, endless messages start rolling in telling us to lose weight, organize our lives, and level up our careers. We are constantly flooded with advice suggesting that we are not smart or strong enough yet. This creates a heavy burden because we feel like we need to constantly fix ourselves to be happy.",
+        "Dr. Robert Waldinger, a Harvard psychiatrist and Zen priest, offers a radical thought by asking if there is actually anything to fix. As the director of the famous Harvard Study of Adult Development, he has spent decades learning what truly makes a good life. His latest book explores how shifting our perspective can free us from harsh self-criticism.",
+        "Many of us fall into the mindset of lack, which is the nagging feeling that we never have or do enough. Evolution taught our brains to scan for threats, so we easily give too much attention to negative thoughts and criticism. Waldinger explains that this mental habit creates a major distortion in how we view our daily experiences.",
+        "To retrain the brain, he suggests a practice called widening the container instead of pushing away our worries. When a difficult thought pops up, we should just sit with it while letting in other positive details around us. A single worry feels huge like salt in a cup, but it becomes harmless when stirred into a vast ocean.",
+        "Social media often feeds the myth that happiness is a rare prize that other people have already figured out and captured. However, real contentment comes from simply turning our attention away from what is missing and toward what is already present. Next time you feel stuck, take a pause and let the rest of your wonderful life in."
+      ],
+      "pull_quote": "What if there is nothing to fix?",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "perspective",
+          "word": "perspective",
+          "meaning_ko": "관점, 시각",
+          "definition_en": "A particular attitude towards or way of regarding something.",
+          "example": "Traveling abroad gives you a fresh perspective on life."
+        },
+        {
+          "type": "word",
+          "in_text": "mindset",
+          "word": "mindset",
+          "meaning_ko": "사고방식, 태도",
+          "definition_en": "The established attitudes held by someone.",
+          "example": "A positive mindset helps you overcome difficult challenges easily."
+        },
+        {
+          "type": "word",
+          "in_text": "distortion",
+          "word": "distortion",
+          "meaning_ko": "왜곡",
+          "definition_en": "The action of giving a misleading account or impression.",
+          "example": "Fear can cause a serious distortion of the facts."
+        },
+        {
+          "type": "word",
+          "in_text": "contentment",
+          "word": "contentment",
+          "meaning_ko": "만족, 안족감",
+          "definition_en": "A state of happiness and satisfaction.",
+          "example": "She finally found peace and contentment in her quiet hometown."
+        },
+        {
+          "type": "word",
+          "in_text": "myth",
+          "word": "myth",
+          "meaning_ko": "근거 없는 통념, 신화",
+          "definition_en": "A widely held but false belief or idea.",
+          "example": "It is a common myth that writing down goals guarantees success."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "rolling in",
+          "word": "roll in",
+          "meaning_ko": "밀려들다, 쇄도하다",
+          "definition_en": "To arrive in great numbers or quantities.",
+          "example": "Holiday greetings started rolling in early this morning."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pops up",
+          "word": "pop up",
+          "meaning_ko": "불쑥 나타나다",
+          "definition_en": "To appear suddenly or unexpectedly.",
+          "example": "Random memories always pop up when I listen to old songs."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "push away",
+          "word": "push away",
+          "meaning_ko": "밀어내다, 거부하다",
+          "definition_en": "To refuse to accept something such as a feeling or person.",
+          "example": "Do not push away good advice from your friends."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figured out",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or find the answer to something.",
+          "example": "She finally figured out how to use the new software."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "take a pause",
+          "word": "take a pause",
+          "meaning_ko": "잠시 멈추다",
+          "definition_en": "To stop an activity briefly before continuing.",
+          "example": "Take a pause and breathe deeply when you feel stressed."
+        }
+      ],
+      "questions": [
+        "Do you usually make New Year resolutions, or do you prefer to keep things as they are?",
+        "Why do you think people tend to focus more on criticism than on praise?",
+        "What are some common societal messages about success that you find annoying?",
+        "How do you usually calm your mind when you feel overwhelmed by worries?",
+        "In your opinion, what is the biggest difference between striving for goals and true contentment?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+    "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+    "source": "sciencedaily",
+    "published": "2026-12-19",
+    "level": null,
+    "sent_date": "2026-12-22",
+    "message_id": "1584707990261604382",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Food",
+      "topic": "Food",
+      "title": "Smart Food Swaps Make Healthy Eating Easy",
+      "deck": "Discover how making just a few simple ingredient changes can improve your daily meals while saving you money at the grocery store.",
+      "topic_ko": "건강하고 저렴한 식습관",
+      "summary_ko": "인공지능 연구를 통해 식단에서 한두 가지 재료만 바꾸어도 건강과 비용을 동시에 챙길 수 있음이 밝혀졌습니다. 복잡한 식단 개편 대신 작은 변화로 더 맛있는 식사를 즐길 수 있습니다.",
+      "paragraphs": [
+        "Eating healthier often feels like a difficult challenge because standard advice usually asks for complete dietary overhauls. Many people struggle to keep up with strict rules that demand giving up their absolute favorite dishes completely. However, recent scientific research suggests that reaching your nutritional goals might not require throwing out everything currently in your kitchen pantry today.",
+        "Instead of starting over completely, experts point out that making tiny tweaks can work wonders for your daily routine. A clever artificial intelligence system developed by researchers at the University of California, Davis, analyzed thousands of meals carefully. The smart technology looked for simple ingredient substitutions that could boost nutrition while keeping grocery bills surprisingly low.",
+        "The results showed that swapping just one to three ingredients could improve overall meal quality by about ten percent. At the same者 same time, these small adjustments managed to reduce estimated food costs by up to thirty-four percent nicely. Common suggestions included adding more fresh vegetables and legumes while cutting down on heavily processed items.",
+        "Researchers explain that these targeted swaps help meals stay recognizable and comforting without sacrificing familiar flavors at all. You do not need to figure out complicated recipes or spend hours planning fancy new dishes every single week. This practical method helps bridge the gap between strict health guidelines and what people actually love to eat.",
+        "Ultimately, bringing smart technology into the kitchen makes healthy choices feel much more achievable for busy everyday people. Would you be willing to try changing a single ingredient in your favorite dinner recipe tonight? Let us know how small changes might transform your personal cooking habits and grocery budget this week."
+      ],
+      "pull_quote": "Eating healthier often feels like a difficult challenge because standard advice usually asks for complete dietary overhauls.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "dietary overhauls",
+          "word": "overhaul",
+          "meaning_ko": "전면 개편",
+          "definition_en": "A complete change and improvement of a system or method.",
+          "example": "The company needs a major overhaul to succeed."
+        },
+        {
+          "type": "word",
+          "in_text": "ingredient substitutions",
+          "word": "substitution",
+          "meaning_ko": "대체",
+          "definition_en": "The action of replacing someone or something with another.",
+          "example": "You can make a simple substitution in this recipe."
+        },
+        {
+          "type": "word",
+          "in_text": "kitchen pantry",
+          "word": "pantry",
+          "meaning_ko": "식료품 저장실",
+          "definition_en": "A small room or closet where food is kept.",
+          "example": "Check the pantry before going to the market."
+        },
+        {
+          "type": "word",
+          "in_text": "tiny tweaks",
+          "word": "tweak",
+          "meaning_ko": "약간의 수정",
+          "definition_en": "A small change made to something to improve it.",
+          "example": "A few minor tweaks will fix the problem."
+        },
+        {
+          "type": "word",
+          "in_text": "vegetables and legumes",
+          "word": "legume",
+          "meaning_ko": "콩류",
+          "definition_en": "A plant that produces seeds in pods, like beans or peas.",
+          "example": "Eating more legumes is great for your health."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "keep up",
+          "word": "keep up",
+          "meaning_ko": "따라가다",
+          "definition_en": "To continue at the same speed or level.",
+          "example": "It is hard to keep up with fast trends."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "throwing out",
+          "word": "throw out",
+          "meaning_ko": "버리다",
+          "definition_en": "To get rid of something you no longer want.",
+          "example": "Do not throw out those leftover vegetables."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다",
+          "definition_en": "To direct attention to something important.",
+          "example": "She wanted to point out a useful shortcut."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cutting down",
+          "word": "cut down",
+          "meaning_ko": "줄이다",
+          "definition_en": "To reduce the amount or size of something.",
+          "example": "Try to cut down on sugary drinks today."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To understand or find the answer to something.",
+          "example": "Can you figure out how this app works?"
+        }
+      ],
+      "questions": [
+        "What is your favorite meal to cook during a busy week?",
+        "How do you usually try to keep your grocery spending under control?",
+        "Would you be willing to use an AI app to suggest healthier recipe changes?",
+        "What is one ingredient you could easily swap in your daily diet?",
+        "Do you think healthy food is generally too expensive in your area?"
+      ]
+    }
   }
 ]
