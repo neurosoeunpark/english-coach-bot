@@ -12933,5 +12933,353 @@
         "Do you think healthy food is generally too expensive in your area?"
       ]
     }
+  },
+  {
+    "url": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
+    "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+    "source": "conversation",
+    "published": "2026-12-17",
+    "level": null,
+    "sent_date": "2026-12-23",
+    "message_id": "1585069832687063114",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Space",
+      "topic": "Space",
+      "title": "Hunting For Distant Moons Beyond Our Solar System",
+      "deck": "Discovering hidden exomoons orbiting distant planets gives astronomers fresh and exciting new targets in the grand search for alien life.",
+      "topic_ko": "외계 위성과 생명체 탐색",
+      "summary_ko": "최근 천문학자들이 태양계 밖에서 새로운 외계 위성 후보들을 발견하며 우주 생명체 탐색의 지평을 넓히고 있습니다. 이 외계 위성들이 어떻게 생명체의 안식처가 될 수 있는지 살펴봅니다.",
+      "paragraphs": [
+        "Astronomers have recently announced the thrilling detection of three brand new exomoon candidates orbiting a distant exoplanet. If future observations confirm this discovery, it will prove that moons are not exclusive to our familiar solar system. Experts point out that finding these small worlds offers fresh and exciting targets in the ongoing search for alien life across the universe.",
+        "While planet Earth remains the only known home for biology, scientists have already found nearly 6,500 exoplanets. Many of these distant worlds appear genuinely habitable, featuring physical conditions that could support life. Researchers calculate that there are roughly three hundred million potentially habitable worlds orbiting Sun-like stars simply waiting to be explored throughout our vast galaxy.",
+        "In our own cosmic neighborhood, we can look at over four hundred moons orbiting giant planets like Jupiter and Saturn. Although they sit far beyond the traditional habitable zone, some of these icy moons hide deep subsurface oceans. Tidal heating from giant planets and internal radioactivity keep their water liquid instead of freezing solid into ice.",
+        "Scientists utilize powerful tools like the James Webb Space Telescope to catch tiny dips in brightness when a moon crosses a planet. Spotting these faint transits takes immense patience and careful data collection over many months. Researchers must rule out alternative explanations before they can officially confirm that a newly spotted candidate is a true exomoon.",
+        "Missions like NASA's upcoming Europa Clipper and Dragonfly will soon explore these fascinating icy worlds right on our cosmic doorstep. These upcoming adventures will help us figure out whether habitable conditions truly exist beneath frozen crusts or methane lakes. Ultimately, studying moons close to home inspires scientists to look even deeper into the cosmos."
+      ],
+      "pull_quote": "Finding these small worlds offers fresh and exciting targets in the ongoing search for alien life across the universe.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "candidates",
+          "word": "candidate",
+          "meaning_ko": "후보",
+          "definition_en": "A person or thing considered for a place or position.",
+          "example": "She is a strong candidate for the promotion."
+        },
+        {
+          "type": "word",
+          "in_text": "exclusive",
+          "word": "exclusive",
+          "meaning_ko": "독점적인, 한정된",
+          "definition_en": "Limited to a single person, group, or category.",
+          "example": "This club offers exclusive benefits to its members."
+        },
+        {
+          "type": "word",
+          "in_text": "habitable",
+          "word": "habitable",
+          "meaning_ko": "거주할 수 있는",
+          "definition_en": "Suitable or good enough to live in.",
+          "example": "Scientists search for habitable planets in other solar systems."
+        },
+        {
+          "type": "word",
+          "in_text": "subsurface",
+          "word": "subsurface",
+          "meaning_ko": "표면 아래의",
+          "definition_en": "Existing or occurring beneath the surface of the ground.",
+          "example": "Researchers discovered a subsurface lake on Mars."
+        },
+        {
+          "type": "word",
+          "in_text": "transit",
+          "word": "transit",
+          "meaning_ko": "통과, 운송",
+          "definition_en": "The movement of someone or something through a place.",
+          "example": "The transit of Venus across the sun is rare."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다, 언급하다",
+          "definition_en": "To direct attention to something or someone.",
+          "example": "She pointed out a mistake in my report."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "sit out",
+          "word": "sit out",
+          "meaning_ko": "참여하지 않고 쉬다",
+          "definition_en": "To choose not to participate in an activity.",
+          "example": "He decided to sit out the final game."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "rule out",
+          "word": "rule out",
+          "meaning_ko": "제외하다, 배제하다",
+          "definition_en": "To dismiss something as a possibility.",
+          "example": "Doctors cannot rule out a minor infection yet."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or find the answer to something.",
+          "example": "I need to figure out how this machine works."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look into",
+          "word": "look into",
+          "meaning_ko": "조사하다",
+          "definition_en": "To investigate or check the facts about something.",
+          "example": "Customer service will look into your complaint today."
+        }
+      ],
+      "questions": [
+        "What makes discovering exomoons so exciting for astronomers today?",
+        "Why do scientists believe that some icy moons could host liquid water?",
+        "How do telescopes detect planets and moons passing in front of stars?",
+        "Would you personally want to travel into deep space to visit another planet?",
+        "Do you think humanity will ever discover clear proof of alien life in our galaxy?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10977689",
+    "title": "Lee Kang-in voted top S. Korean footballer for 2nd straight year",
+    "source": "koreaherald",
+    "published": "2026-12-22",
+    "level": null,
+    "sent_date": "2026-12-23",
+    "message_id": "1585069850416644116",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Sports",
+      "topic": "Sports",
+      "title": "Celebrating South Korea's Football Stars And Their Amazing Year",
+      "deck": "Spain-based star Lee Kang-in and veteran defender Kim Hye-ri take home top honors at the annual Korea Football Association Awards.",
+      "topic_ko": "대한축구협회 올해의 선수",
+      "summary_ko": "이강인과 김혜리가 2026년 대한축구협회 시상식에서 각각 남녀 올해의 선수로 선정되었습니다. 이번 수상은 국내외 무대에서 활약한 선수들의 노력을 기념하는 자리였습니다.",
+      "paragraphs": [
+        "The annual Korea Football Association Awards ceremony recently brought together the biggest names in South Korean sports to celebrate brilliant athletic achievements. Held at the Seoul World Cup Stadium, the special event highlighted incredible moments from both domestic leagues and international competitions over the past year. Fans and players gathered to look back at unforgettable matches and cheer for their favorite football heroes.",
+        "Spain-based star midfielder Lee Kang-in captured the Male Player of the Year award for the second straight year. Lee finished ahead of Eom Ji-sung after putting together an impressive run of successes with his club teams. He earned recognition for winning his second consecutive UEFA Champions League title and third straight Ligue 1 title with Paris Saint-Germain before moving to Atletico Madrid.",
+        "On the women's side, veteran defender Kim Hye-ri made history by becoming the oldest winner of the Female Player of the Year award at age thirty-six. Kim helped Suwon FC Women claim the regular season title and the W Korea Cup while guiding the national team to a bronze medal at the Asian Games. Her steady leadership on the backline proved vital for the squad.",
+        "Other notable honorees included FC Seoul head coach Kim Gi-dong, who took home the Male Coach of the Year award after leading his club to a historic title. Meanwhile, captain Son Heung-min grabbed the Goal of the Year honor for his record-setting international goal against Uzbekistan. These awards show how vibrant and competitive South Korean football remains today on the global stage.",
+        "Looking back at these fantastic accomplishments, we can see how much dedication it takes to reach the top level of sport. Whether young talents are moving to top European leagues or veteran players are leading their teams with wisdom, local football continues to grow. What kind of sports moments do you find most exciting to watch with your friends?"
+      ],
+      "pull_quote": "The annual Korea Football Association Awards ceremony recently brought together the biggest names in South Korean sports to celebrate brilliant athletic achievements.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "ceremony",
+          "word": "ceremony",
+          "meaning_ko": "식, 의식",
+          "definition_en": "A formal public event held to celebrate a special occasion.",
+          "example": "We attended the graduation ceremony yesterday."
+        },
+        {
+          "type": "word",
+          "in_text": "achievements",
+          "word": "achievement",
+          "meaning_ko": "성취, 업적",
+          "definition_en": "Something very good and difficult that you have done.",
+          "example": "Winning the competition was a huge achievement."
+        },
+        {
+          "type": "word",
+          "in_text": "recognition",
+          "word": "recognition",
+          "meaning_ko": "인정, 표창",
+          "definition_en": "Special attention or praise given to someone for their work.",
+          "example": "She received recognition for her hard work."
+        },
+        {
+          "type": "word",
+          "in_text": "defender",
+          "word": "defense",
+          "meaning_ko": "수비수",
+          "definition_en": "A player whose job is to stop the other team from scoring.",
+          "example": "The defender blocked the shot just in time."
+        },
+        {
+          "type": "word",
+          "in_text": "dedication",
+          "word": "dedication",
+          "meaning_ko": "헌신, 전념",
+          "definition_en": "The hard work and effort that you put into an activity.",
+          "example": "His dedication to learning English is inspiring."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "brought together",
+          "word": "bring together",
+          "meaning_ko": "모으다, 결집시키다",
+          "definition_en": "To cause people to be together in the same place.",
+          "example": "Music can bring people together from all over."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look back",
+          "word": "look back",
+          "meaning_ko": "회상하다, 뒤돌아보다",
+          "definition_en": "To think about something that happened in the past.",
+          "example": "I love to look back at my childhood photos."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "putting together",
+          "word": "put together",
+          "meaning_ko": "만들다, 모으다",
+          "definition_en": "To prepare or produce something by collecting things.",
+          "example": "She put together a great presentation for class."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "took home",
+          "word": "take home",
+          "meaning_ko": "받다, 차지하다",
+          "definition_en": "To win a prize, award, or money in a competition.",
+          "example": "Our team hopes to take home the trophy today."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cheer for",
+          "word": "cheer for",
+          "meaning_ko": "응원하다",
+          "definition_en": "To shout loudly to show support for a team or player.",
+          "example": "We always cheer for our local soccer team."
+        }
+      ],
+      "questions": [
+        "Who is your favorite football player, and what do you like about their playing style?",
+        "Did you watch any matches during the recent World Cup or Asian Games?",
+        "Why do you think winning prestigious awards matters so much to professional athletes?",
+        "If you could travel anywhere to watch a live sports match, where would you go?",
+        "How do you usually celebrate when your favorite sports team wins an important game?"
+      ]
+    }
+  },
+  {
+    "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+    "title": "Grinding is making you worse",
+    "source": "psyche",
+    "published": "2026-12-22",
+    "level": null,
+    "sent_date": "2026-12-23",
+    "message_id": "1585069867915280659",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Lifestyle",
+      "topic": "Lifestyle",
+      "title": "Why Constant Hustle Culture Leaves Us Totally Exhausted",
+      "deck": "Many online influencers tell us to grind non-stop every single day, but rushing without a break might actually damage our creative potential and daily happiness.",
+      "topic_ko": "휴식과 지속 가능한 삶",
+      "summary_ko": "무조건적인 노력과 끊임없는 업무는 오히려 번아웃을 유발하며, 호기심과 여유를 갖는 것이 성공과 성장에 더 중요합니다. 쉼 없이 달리는 대신 적절한 휴식과 방향 전환을 통해 더 나은 삶의 방식을 찾아볼 수 있습니다.",
+      "paragraphs": [
+        "Many popular online influencers constantly tell us that achieving big dreams requires non-stop effort and waking up extremely early every morning. They believe that relentless productivity is the only way to reach success in our modern fast-paced world. However, chasing goals without any breaks often leads directly to terrible burnout and leaves our greatest ambitions completely unfulfilled in the end.",
+        "In an interesting video discussion, the well-known author and YouTuber Daniel Pink suggests that this exhausting grind culture is entirely wrong. Instead of working until you drop, he argues that true success comes from mixing intense focus with moments of pure play. Giving your mind the freedom to follow natural curiosity without strict rules helps you discover fresh and exciting ideas.",
+        "To build his case, Pink looks closely at decades of psychological research alongside the fascinating personal stories of high achievers. Figures like the famous author Dr Seuss and physicist Richard Feynman show that creativity requires mental flexibility rather than rigid discipline. Adaptability becomes just as valuable a virtue as raw grit when you face unexpected challenges along your journey.",
+        "When things get tough, people often worry that letting go of an old goal means complete failure. Yet stepping back and pivoting toward a new passion can actually open up wonderful doors you never knew existed. Moving past the trap of constant self-judgment lets you enjoy the process of learning instead of stressing over every tiny mistake you happen to make.",
+        "Ultimately, trying to force a strict work-life balance can feel way too limiting for our complex daily lives. Your personal needs and interests deserve plenty of room to grow organically over time without constant pressure. Maybe it is time to slow down a little, trust your instincts, and see where gentle curiosity takes you next."
+      ],
+      "pull_quote": "Adaptability becomes just as valuable a virtue as raw grit when you face unexpected challenges along your journey.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "relentless productivity",
+          "word": "relentless",
+          "meaning_ko": "끊임없는",
+          "definition_en": "Continuing without becoming weaker, less severe, or stopping.",
+          "example": "She showed relentless dedication to her new hobby."
+        },
+        {
+          "type": "word",
+          "in_text": "greatest ambitions",
+          "word": "ambition",
+          "meaning_ko": "야망",
+          "definition_en": "A strong desire to achieve something important.",
+          "example": "His main ambition is to write a novel."
+        },
+        {
+          "type": "word",
+          "in_text": "natural curiosity",
+          "word": "curiosity",
+          "meaning_ko": "호기심",
+          "definition_en": "A strong desire to know or learn something.",
+          "example": "Children have a natural curiosity about nature."
+        },
+        {
+          "type": "word",
+          "in_text": "mental flexibility",
+          "word": "flexibility",
+          "meaning_ko": "유연성",
+          "definition_en": "The ability to change or be changed easily.",
+          "example": "Yoga helps improve your physical flexibility."
+        },
+        {
+          "type": "word",
+          "in_text": "trust your instincts",
+          "word": "instinct",
+          "meaning_ko": "본능",
+          "definition_en": "A natural way of acting or thinking without learning it.",
+          "example": "I followed my instinct and turned left."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "reach success",
+          "word": "reach out",
+          "meaning_ko": "~에 도달하다",
+          "definition_en": "To achieve a certain level or goal.",
+          "example": "He worked hard to reach his goals."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "slow down",
+          "word": "wind down",
+          "meaning_ko": "긴장을 풀다",
+          "definition_en": "To rest and relax after a period of activity.",
+          "example": "I like to read books to wind down."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "letting go",
+          "word": "give up",
+          "meaning_ko": "포기하다",
+          "definition_en": "To stop trying to do something.",
+          "example": "Never give up when things get difficult."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "open up wonderful doors",
+          "word": "open up",
+          "meaning_ko": "열어주다",
+          "definition_en": "To make available or create new opportunities.",
+          "example": "Learning a new language can open up doors."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepping back",
+          "word": "step back",
+          "meaning_ko": "한 발 물러서다",
+          "definition_en": "To temporarily stop being involved in something to think.",
+          "example": "Step back and look at the whole picture."
+        }
+      ],
+      "questions": [
+        "How do you usually feel after working on a hard task for many hours?",
+        "Do you think working non-stop is necessary to achieve your personal dreams?",
+        "What kind of activities help you relax and follow your natural curiosity?",
+        "Have you ever decided to abandon a goal and start a completely new passion?",
+        "In your opinion, what does a truly balanced and happy daily life look like?"
+      ]
+    }
   }
 ]
