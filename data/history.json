@@ -1296,5 +1296,27 @@
         "my_line": "I had to turn down the extra shift since I need more rest."
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "sent_at": "2026-12-22T09:40:26.825718+00:00",
+    "verbs": [
+      {
+        "verb": "work on",
+        "meaning_ko": "공들이다, 개선하려고 노력하다",
+        "replaces": "improve",
+        "nuance_ko": "단순한 결과 개선이 아니라 현재 진행형으로 특정 약점이나 기술을 고치고 다듬는 과정을 나타낼 때 자주 씁니다.",
+        "example": "I need to work on my presentation skills before the big conference next month.",
+        "my_line": "This week, I am focusing on working on my English pronunciation every single morning."
+      },
+      {
+        "verb": "read up on",
+        "meaning_ko": "~에 대해 자세히 찾아 읽다",
+        "replaces": "read",
+        "nuance_ko": "어떤 주제에 대해 본격적으로 공부하거나 정보를 얻기 위해 관련 자료를 폭넓게 찾아볼 때 사용합니다.",
+        "example": "Before buying a new laptop, I always read up on the latest hardware reviews.",
+        "my_line": "I plan to read up on effective time management strategies this weekend."
+      }
+    ]
   }
 ]
