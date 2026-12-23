@@ -13281,5 +13281,358 @@
         "In your opinion, what does a truly balanced and happy daily life look like?"
       ]
     }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10978664",
+    "title": "Voice-controlled ChatGPT in action. We tested Skydive in Korea",
+    "source": "koreaherald",
+    "published": "2026-12-23",
+    "level": null,
+    "sent_date": "2026-12-24",
+    "message_id": "1585432303650345030",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "Letting AI Drive Your Computer",
+      "deck": "OpenAI's voice-controlled tool lets users navigate local websites and complete daily digital chores using only spoken English commands.",
+      "topic_ko": "AI 음성 제어 기능",
+      "summary_ko": "오헬에이의 새로운 음성 제어 기능이 컴퓨터 화면을 직접 조작하며 다양하느 일상 업무만을 매우 빠르게 처리해어 인복를 못늗다. 다만 일부 복잡한 절차에쇋는 여전히 한계를 드러낸다.",
+      "paragraphs": [
+        "Imagine telling your computer to find hand warmers at a local store and watching it instantly open the right website. This futuristic scenario is now possible thanks to a new voice-controlled feature introduced by OpenAI. The technology allows artificial intelligence to access your screen and operate applications while listening carefully to spoken instructions. Instead of typing every single query, users can simply speak their requests aloud.",
+        "A recent test in Seoul showed how this tool handles everyday digital tasks on local Korean websites. Speaking entirely in English, a reporter asked the system to locate affordable winter items and organize corporate earnings presentations. The software quickly navigated through web pages, downloaded necessary PDF files, and sorted them into dedicated folders. Watching the computer move between different applications in rapid succession felt surprisingly smooth and efficient.",
+        "Navigating complex local platforms can often be difficult for foreigners who do not speak the language fluently. However, this innovative assistant bypassed that hurdle by using popular map services and typing native search queries directly. It checked opening hours, parking arrangements, and walking directions within seconds. By handling unfamiliar digital environments effortlessly, the technology removes major daily inconveniences for international visitors living abroad.",
+        "Despite its impressive speed, the system still faces certain limitations when handling prolonged or complicated online processes. Extended tasks can sometimes drag on or experience delays due to poor internet connectivity. Furthermore, relying entirely on final automated summaries without checking the actual steps can lead to minor calculation mistakes. These occasional hiccups remind users that human supervision remains necessary for important digital errands.",
+        "Voice-driven artificial intelligence is clearly changing how we interact with our personal computers every day. As these tools continue to improve, they will likely take over even more routine administrative chores. Will people eventually trust autonomous software to manage their entire digital lives, or should humans always keep a watchful eye? Only time will tell as this smart technology evolves.",
+        "Could your digital assistant successfully order your favorite lunch without making any mistakes?",
+        "How would you feel about letting artificial intelligence organize all your important work documents?",
+        "What is the most frustrating online task you would love to hand over to a smart assistant?",
+        "Do you think voice-controlled computers will eventually replace traditional keyboards and mice completely?",
+        "How comfortable would you be using a foreign language to control local services through AI?"
+      ],
+      "pull_quote": "Watching the computer move between different applications in rapid succession felt surprisingly smooth and efficient.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "artificial intelligence",
+          "word": "artificial intelligence",
+          "meaning_ko": "인공지능",
+          "definition_en": "Computer systems able to perform tasks normally requiring human intelligence.",
+          "example": "Artificial intelligence is changing how we work."
+        },
+        {
+          "type": "word",
+          "in_text": "assistant",
+          "word": "assistant",
+          "meaning_ko": "보조자",
+          "definition_en": "A person or system that helps someone with their work.",
+          "example": "My digital assistant helps me stay organized."
+        },
+        {
+          "type": "word",
+          "in_text": "connectivity",
+          "word": "connectivity",
+          "meaning_ko": "연결성",
+          "definition_en": "The ability of a computer to connect to a network.",
+          "example": "Poor connectivity can slow down your work."
+        },
+        {
+          "type": "word",
+          "in_text": "supervision",
+          "word": "supervision",
+          "meaning_ko": "감독",
+          "definition_en": "The action of watching and directing someone or something.",
+          "example": "The project needs careful adult supervision."
+        },
+        {
+          "type": "word",
+          "in_text": "administrative",
+          "word": "administrative",
+          "meaning_ko": "행정의",
+          "definition_en": "Relating to the management of a business or organization.",
+          "example": "She spends her morning doing administrative chores."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "open",
+          "word": "open up",
+          "meaning_ko": "열리다",
+          "definition_en": "To become available or cause something to start.",
+          "example": "New opportunities will open up soon."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "take over",
+          "word": "take over",
+          "meaning_ko": "인수하다, 맡다",
+          "definition_en": "To assume control of something.",
+          "example": "The robot will take over the boring tasks."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "slow down",
+          "word": "slow down",
+          "meaning_ko": "속도가 느려지다",
+          "definition_en": "To reduce speed or become less active.",
+          "example": "The internet connection started to slow down."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carrying out",
+          "word": "carry out",
+          "meaning_ko": "행하다, 수행하다",
+          "definition_en": "To perform or complete a task.",
+          "example": "They carry out research every single day."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "end up",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "To finally be in a particular state or place.",
+          "example": "We might end up waiting for hours."
+        }
+      ],
+      "questions": [
+        "Could your digital assistant successfully order your favorite lunch without making any mistakes?",
+        "How would you feel about letting artificial intelligence organize all your important work documents?",
+        "What is the most frustrating online task you would love to hand over to a smart assistant?",
+        "Do you think voice-controlled computers will eventually replace traditional keyboards and mice completely?",
+        "How comfortable would you be using a foreign language to control local services through AI?"
+      ]
+    }
+  },
+  {
+    "url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
+    "title": "This is how smaller nations can check the AI superpowers",
+    "source": "restofworld",
+    "published": "2026-12-17",
+    "level": null,
+    "sent_date": "2026-12-24",
+    "message_id": "1585432321039802485",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Society",
+      "topic": "Society",
+      "title": "How Smaller Nations Can Keep AI in Check",
+      "deck": "A new idea suggests an independent international body could verify AI models, giving countries that can’t develop their own technology a way to trust what they buy.",
+      "topic_ko": "AI 검증과 국제 협력",
+      "summary_ko": "미국·중국 AI 모델을 구매하는 개발도상국이 스스로 확인할 방법이 없다는 문제를 다룹니다. 중립적인 국제 기구가 검증 역할을 하면 신뢰와 안전을 높일 수 있습니다.",
+      "paragraphs": [
+        "When the U.S. president and China’s leader meet, everyone expects a breakthrough on artificial intelligence. Yet the recent White House summit produced only a vague “Super Intelligence Dialogue” and a hotline for serious incidents – a modern version of the Cold War red phone. The catch? No one can independently verify what each side reports.",
+        "The real challenge falls on countries in Asia, Africa and Latin America that rely on U.S. or Chinese AI systems for public services. Without a way to check safety tests or compute usage, they must take the companies’ word for it. This leaves them vulnerable to hidden risks, from untested models to secret training runs that could spill over borders.",
+        "Enter the idea of a neutral international organization, perhaps under the UN, that can perform model and compute verification. Model verification confirms a system passed safety checks, while compute verification ensures the hardware is running approved workloads. New chip security features and zero‑knowledge proofs already make such checks technically possible.",
+        "Even with these tools, verification has limits. It can prove a specific claim – like a test was run on a certain model – but it cannot decide if the model is truly safe or enforce penalties if something goes wrong. Still, having an independent layer of trust could level the playing field for smaller nations and reduce reliance on big‑power promises.",
+        "If global powers eventually agree to limit risky AI development, the rest of the world will hear about it secondhand, if at all. An independent verification body could bridge that gap, giving every government a concrete way to confirm compliance and protect its citizens from unintended AI fallout."
+      ],
+      "pull_quote": "Verification can confirm a claim without giving away the model’s secret details.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "vulnerable",
+          "word": "vulnerable",
+          "meaning_ko": "취약한",
+          "definition_en": "easily harmed or affected",
+          "example": "Small countries are vulnerable to hidden AI risks."
+        },
+        {
+          "type": "word",
+          "in_text": "neutral",
+          "word": "neutral",
+          "meaning_ko": "중립적인",
+          "definition_en": "not taking sides",
+          "example": "A neutral body can earn global trust."
+        },
+        {
+          "type": "word",
+          "in_text": "framework",
+          "word": "framework",
+          "meaning_ko": "틀, 구조",
+          "definition_en": "a basic structure supporting something",
+          "example": "The verification framework needs clear rules."
+        },
+        {
+          "type": "word",
+          "in_text": "spill over",
+          "word": "spillover",
+          "meaning_ko": "넘어가다",
+          "definition_en": "to extend beyond its original limits",
+          "example": "AI failures can spill over borders."
+        },
+        {
+          "type": "word",
+          "in_text": "compliance",
+          "word": "compliance",
+          "meaning_ko": "준수",
+          "definition_en": "adhering to rules or standards",
+          "example": "Governments monitor AI compliance closely."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "take up",
+          "word": "take up",
+          "meaning_ko": "시간·공간을 차지하다",
+          "definition_en": "to occupy space or time",
+          "example": "Verification takes up valuable resources."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look into",
+          "word": "look into",
+          "meaning_ko": "조사하다",
+          "definition_en": "to investigate or examine",
+          "example": "Countries will look into verification methods."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "scale back",
+          "word": "scale back",
+          "meaning_ko": "축소하다",
+          "definition_en": "to reduce in size or extent",
+          "example": "They may need to scale back risky AI use."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "reach out",
+          "word": "reach out",
+          "meaning_ko": "연락하다",
+          "definition_en": "to make contact or ask for help",
+          "example": "Smaller nations reach out for neutral support."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "build on",
+          "word": "build on",
+          "meaning_ko": "바탕으로 하다",
+          "definition_en": "to develop further from something",
+          "example": "Verification builds on existing chip security."
+        }
+      ],
+      "questions": [
+        "How would an independent AI verification body affect your country's tech plans?",
+        "What worries you most about using AI systems from other nations?",
+        "Do you think neutral international groups can be trusted with high‑tech oversight?",
+        "Which verification method – model or compute – seems more important to you?",
+        "If you could suggest one rule for global AI safety, what would it be?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
+    "title": "These 3 common sleep habits may be quietly aging your brain",
+    "source": "sciencedaily",
+    "published": "2026-12-21",
+    "level": null,
+    "sent_date": "2026-12-24",
+    "message_id": "1585432335095177347",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Lifestyle",
+      "topic": "Lifestyle",
+      "title": "Could Your Daily Nap Be Aging Your Brain Fast?",
+      "deck": "Researchers at the University of Arizona discovered that three simple sleep habits might secretly speed up brain aging as we grow older.",
+      "topic_ko": "수면 습관과 뇌 건강",
+      "summary_ko": "애리조나 대학교 연구진은 잘못된 수면 습관이 뇌 노화를 촉진할 수 있다고 밝혔습니다. 적정 수면 시간을 지키고 낮잠을 줄이는 것이 뇌 건강을 지키는 데 중요합니다.",
+      "paragraphs": [
+        "Getting a good night of rest is wonderful for our daily energy levels and overall mood. However, a fascinating new study from the University of Arizona reveals that our nightly routines might also affect our long-term brain health. Scientists recently looked at brain scans and questionnaire data from more than 23,000 middle-aged and older adults to figure out how lifestyle choices shape our cognitive wellness over time.",
+        "The research team pointed out that sleep is a very complex behavior that deserves a closer look. While evaluating participants over a period of nine years, they focused on five specific sleep patterns, including duration, napping, and insomnia. They wanted to see how these everyday habits might pile up and leave physical marks on our delicate brain tissue as the years go by.",
+        "Out of all five behaviors, the team found that three habits stood out as major warning signs. Sleeping outside the recommended seven to nine hours, taking frequent daytime naps, and experiencing regular trouble sleeping were all linked to damaged areas in the brain. Interestingly, things like simple snoring or unintentional daytime dozing did not show the same worrying connection after checking for health factors.",
+        "The unexpected link between daytime napping and brain aging really surprised many scientists. While a quick rest usually helps us stay alert during a busy afternoon, long or frequent naps might signal underlying issues. Senior author Gene Alexander explained that they still need to figure out how nap length changes these outcomes, but modifying our daily routines could help us look after our minds.",
+        "Experts emphasize that these specific sleep behaviors are completely modifiable, giving us a great chance to make positive changes today. We can easily start setting better bedtime alarms and building healthier wind-down habits without needing complicated medical treatments. What simple changes will you try tonight to help your brain stay fresh and vibrant for tomorrow?"
+      ],
+      "pull_quote": "The research team pointed out that sleep is a very complex behavior that deserves a closer look.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "cognitive wellness",
+          "word": "cognitive",
+          "meaning_ko": "인지의",
+          "definition_en": "Connected with mental processes like thinking, learning, and remembering.",
+          "example": "Regular exercise supports good cognitive health in older adults."
+        },
+        {
+          "type": "word",
+          "in_text": "sleep duration",
+          "word": "duration",
+          "meaning_ko": "지속 시간",
+          "definition_en": "The length of time that something continues or lasts.",
+          "example": "The duration of the flight is about six hours."
+        },
+        {
+          "type": "word",
+          "in_text": "underlying issues",
+          "word": "underlying",
+          "meaning_ko": "근본적인",
+          "definition_en": "Hidden or internal causes that are not immediately obvious.",
+          "example": "Stress is often the underlying cause of frequent headaches."
+        },
+        {
+          "type": "word",
+          "in_text": "fresh and vibrant",
+          "word": "vibrant",
+          "meaning_ko": "활기찬",
+          "definition_en": "Full of energy, life, and enthusiasm.",
+          "example": "She has a vibrant personality that brightens the room."
+        },
+        {
+          "type": "word",
+          "in_text": "completely modifiable",
+          "word": "modifying",
+          "meaning_ko": "수정할 수 있는",
+          "definition_en": "Able to be changed or adapted to improve something.",
+          "example": "Modifying your diet can improve your energy levels."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "to figure out",
+          "word": "figure out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To understand or find the answer by thinking.",
+          "example": "I need to figure out how this coffee machine works."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pointed out",
+          "word": "point out",
+          "meaning_ko": "지적하다",
+          "definition_en": "To draw attention to something important or interesting.",
+          "example": "She pointed out a small mistake in my report."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stood out",
+          "word": "stand out",
+          "meaning_ko": "두드러지다",
+          "definition_en": "To be very noticeable and easily seen among others.",
+          "example": "His bright red jacket made him stand out."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "might pile up",
+          "word": "pile up",
+          "meaning_ko": "쌓이다",
+          "definition_en": "To accumulate or increase in quantity over time.",
+          "example": "Unwashed dishes tend to pile up quickly on weekends."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "wind-down habits",
+          "word": "wind down",
+          "meaning_ko": "긴장을 풀다",
+          "definition_en": "To relax gradually after a period of hard work or stress.",
+          "example": "I like to read a book to wind down before bed."
+        }
+      ],
+      "questions": [
+        "How many hours of sleep do you usually get on a normal weekday night?",
+        "Do you enjoy taking short afternoon naps when you feel tired during the day?",
+        "What relaxing bedtime habits do you use to wind down after a long day?",
+        "Why do you think modern lifestyle habits make it so hard for people to sleep well?",
+        "If you could change one daily routine to improve your brain health, what would it be?"
+      ]
+    }
   }
 ]
