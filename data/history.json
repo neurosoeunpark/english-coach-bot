@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "sent_at": "2026-10-01T09:40:18.432489+00:00",
-    "verbs": [
-      {
-        "verb": "catch up",
-        "meaning_ko": "근황을 나누다, (못 한 일을) 따라잡다",
-        "replaces": "talk",
-        "nuance_ko": "오랜만에 만난 사람과 밀린 이야기를 나누거나 안부를 물을 때 원어민들이 가장 즐겨 쓰는 자연스러운 표현입니다.",
-        "example": "We should grab a cup of coffee this weekend and catch up on everything.",
-        "my_line": "I am planning to catch up with my old college friend this Friday night."
-      },
-      {
-        "verb": "wind down",
-        "meaning_ko": "긴장을 풀고 쉬다",
-        "replaces": "relax",
-        "nuance_ko": "바쁜 하루나 한 주를 보낸 뒤 서서히 휴식 상태로 들어가며 긴장을 풀 때 주로 사용합니다.",
-        "example": "I usually listen to some soft acoustic music to wind down after work.",
-        "my_line": "I love to watch a funny movie to wind down after a long stressful day."
-      }
-    ]
-  },
-  {
     "date": "2026-10-02",
     "sent_at": "2026-10-02T09:40:23.659940+00:00",
     "verbs": [
@@ -1316,6 +1294,28 @@
         "nuance_ko": "물건의 재고나 시간, 돈 등이 소진되어 더 이상 없을 때 자연스럽게 씁니다.",
         "example": "We need to go grocery shopping because we ran out of milk.",
         "my_line": "I need to check my budget because my shopping money is about to run out."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "sent_at": "2026-12-24T09:40:24.133067+00:00",
+    "verbs": [
+      {
+        "verb": "wear out",
+        "meaning_ko": "지치게 하다, 닳게 하다",
+        "replaces": "tire",
+        "nuance_ko": "신체적이나 정신적으로 완전히 지쳐 에너지가 바닥날 때 원어민들이 자주 쓰는 표현입니다.",
+        "example": "Running a half marathon without proper training will completely wear you out.",
+        "my_line": "Working on this heavy project all week has really worn me out."
+      },
+      {
+        "verb": "bounce back",
+        "meaning_ko": "다시 기력을 회복하다, 다시 일어서다",
+        "replaces": "recover",
+        "nuance_ko": "힘든 일이나 병을 겪은 후 탄력 있게 원래 상태나 에너지로 되돌아올 때 생생하게 쓰입니다.",
+        "example": "After catching a bad flu last week, it took me a few days to bounce back.",
+        "my_line": "I usually need a good night of sleep to bounce back after a stressful week."
       }
     ]
   }
