@@ -13634,5 +13634,353 @@
         "If you could change one daily routine to improve your brain health, what would it be?"
       ]
     }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10980140",
+    "title": "Jeju, northern Gyeonggi to get their first tertiary hospitals",
+    "source": "koreaherald",
+    "published": "2026-12-24",
+    "level": null,
+    "sent_date": "2026-12-25",
+    "message_id": "1585794720041402711",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Health",
+      "topic": "Health",
+      "title": "Jeju and Northern Gyeonggi Celebrate New Tertiary Hospital Launches",
+      "deck": "In January, Jeju Island and northern Gyeonggi will host their first tertiary hospitals, expanding advanced care options and reshaping regional health access across South Korea.",
+      "topic_ko": "제주·북경기 1급 병원 개설",
+      "summary_ko": "제주와 북경기 지역에 최초의 1급 병원이 개원해 지역 주민들이 더 가까이에서 전문 치료를 받을 수 있게 됩니다. 보건복지부는 이를 통해 의료 접근성을 높이고, 지역별 응급 체계 강화도 기대하고 있습니다.",
+      "paragraphs": [
+        "The Ministry of Health and Welfare announced a milestone for two regions that have long waited for top‑tier care. Starting in January, Jeju National University Hospital will become the island’s first tertiary hospital, while Uijeongbu St. Mary’s Hospital takes the same step for northern Gyeonggi. Both facilities will now offer advanced treatment for complex conditions that previously required a trip to Seoul.",
+        "These new designations are part of a broader push to balance medical resources nationwide. The ministry trimmed the number of health‑care regions from eleven to fourteen, insisting each region host at least one tertiary centre. By separating Jeju from the Seoul region, patients on the island can stay local, cutting travel time and easing the burden on capital hospitals.",
+        "The selection process was competitive: out of 63 applicants, 47 earned the prestigious status for the 2027‑2029 period. While most hospitals kept their rankings, five, including Ewha Womans University Mokdong Hospital, lost tertiary status despite higher scores than some chosen facilities. This shift will lower National Health Insurance contributions for certain services at the downgraded hospitals.",
+        "Beyond the headline, the ministry also tightened standards for treating seriously ill patients and began evaluating how hospitals support emergency care. New incentives will reward hospitals that actively improve regional access, encouraging them to set up outreach clinics or tele‑medicine hubs. It’s a move that could reshape how care is delivered in remote areas.",
+        "Looking ahead, the real test will be how quickly these hospitals can scale up specialized departments and integrate community health programs. Will Jeju’s residents feel the benefits within a year? And can northern Gyeonggi’s patients finally avoid long commutes for critical procedures? Their experiences will likely guide future health‑policy tweaks across the country."
+      ],
+      "pull_quote": "Patients on Jeju can now stay local for complex treatments, cutting travel time and easing the burden on capital hospitals.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "milestone",
+          "word": "milestone",
+          "meaning_ko": "중요한 사건",
+          "definition_en": "a significant event marking progress",
+          "example": "Opening the hospital is a milestone for the island."
+        },
+        {
+          "type": "word",
+          "in_text": "competitive",
+          "word": "competitive",
+          "meaning_ko": "경쟁이 치열한",
+          "definition_en": "involving strong rivalry",
+          "example": "The selection process was highly competitive."
+        },
+        {
+          "type": "word",
+          "in_text": "incentives",
+          "word": "incentive",
+          "meaning_ko": "유인책",
+          "definition_en": "a reward that encourages a behavior",
+          "example": "New incentives will reward hospitals."
+        },
+        {
+          "type": "word",
+          "in_text": "outreach",
+          "word": "outreach",
+          "meaning_ko": "지원 활동",
+          "definition_en": "activities that extend services to a community",
+          "example": "Hospitals may set up outreach clinics."
+        },
+        {
+          "type": "word",
+          "in_text": "tightly",
+          "word": "tightly",
+          "meaning_ko": "엄격히",
+          "definition_en": "strictly or firmly",
+          "example": "The ministry tightened standards."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cut travel time",
+          "word": "cut down",
+          "meaning_ko": "줄이다",
+          "definition_en": "reduce the amount of something",
+          "example": "The new hospital cuts travel time."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "scale up specialized departments",
+          "word": "scale up",
+          "meaning_ko": "확대하다",
+          "definition_en": "increase in size or capacity",
+          "example": "Hospitals need to scale up quickly."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "roll out community health programs",
+          "word": "roll out",
+          "meaning_ko": "시작하다",
+          "definition_en": "introduce gradually",
+          "example": "They will roll out new programs."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "step up for northern Gyeonggi",
+          "word": "step up",
+          "meaning_ko": "증가하다",
+          "definition_en": "increase effort or involvement",
+          "example": "Uijeongbu St. Mary’s steps up care."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "Looking ahead",
+          "word": "look forward to",
+          "meaning_ko": "기대하다",
+          "definition_en": "anticipate future events",
+          "example": "We look forward to seeing results."
+        }
+      ],
+      "questions": [
+        "How would having a tertiary hospital nearby change your daily life?",
+        "What worries might people have about new hospitals opening in their area?",
+        "Do you think the government’s regional approach will improve overall health care?",
+        "Which services do you think are most important for a tertiary hospital to provide?",
+        "If you could suggest one improvement for the new hospitals, what would it be?"
+      ]
+    }
+  },
+  {
+    "url": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+    "title": "Why we can’t get enough of dystopian stories",
+    "source": "conversation",
+    "published": "2026-12-24",
+    "level": null,
+    "sent_date": "2026-12-25",
+    "message_id": "1585794735979757641",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Pop Culture",
+      "topic": "Pop Culture",
+      "title": "Why We Love Diving Into Dark Dystopian Worlds",
+      "deck": "From streaming hit shows to reading bestselling novels, modern audiences remain utterly fascinated by bleak fictional futures and dark societal warnings.",
+      "topic_ko": "디스토피아 스토리의 매력",
+      "summary_ko": "우리는 왜 어둡고 절망적인 디스토피아 이야기를 영화나 소설로 즐겨 소비할까요? 전문가 매트 레가트는 이것이 단순한 예언이 아니라 미래를 바꿀 강력한 경고라고 말합니다.",
+      "paragraphs": [
+        "People today spend hours watching bleak streaming series and reading heavy novels about ruined societies. Big cultural hits like Severance, Black Mirror, Dune, and The Hunger Games prove our deep obsession. Whenever we feel stressed about artificial intelligence and climate change, we often choose to relax by escaping into even worse fictional worlds.",
+        "University expert Matt Leggatt explains that our modern media habits make the world feel much darker. We keep grim news right at our fingertips every single second. Throughout history, major social changes have always inspired different waves of speculative fiction, from the Industrial Revolution to the Cold War and the rise of totalitarian governments.",
+        "Many readers assume that famous dystopian authors are simply talented prophets predicting the future correctly. However, writers like George Orwell actually wanted to prevent their horrible warnings from ever happening. They created scary stories to wake people up, not to guarantee that their dark visions would eventually come true.",
+        "After enjoying so many gloomy stories for decades, modern fans might finally be reaching saturation point. Audiences often feel a heavy sense of exhaustion because they cannot escape dark content anywhere. When television screens, novel pages, and daily news feeds all look completely terrifying, people naturally start wanting a fresh change of pace.",
+        "Leggatt suggests that we should try bringing back hopeful utopian thinking as a creative solution. Instead of thinking that better societies are totally unrealistic, we can use positive imagination as a helpful tool. Reconsidering our world through brighter ideas might help us design a much happier and healthier future together."
+      ],
+      "pull_quote": "We have become remarkably good at imagining how the world might go wrong.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "obsession",
+          "word": "obsession",
+          "meaning_ko": "집착",
+          "definition_en": "An idea or thought that continuously preoccupies or worries someone.",
+          "example": "His obsession with video games is getting worse."
+        },
+        {
+          "type": "word",
+          "in_text": "speculative",
+          "word": "speculative",
+          "meaning_ko": "추측에 근거한, 공상적인",
+          "definition_en": "Based on guesswork rather than clear knowledge.",
+          "example": "The novel is a speculative look at future cities."
+        },
+        {
+          "type": "word",
+          "in_text": "prophets",
+          "word": "prophet",
+          "meaning_ko": "예언자",
+          "definition_en": "A person who regards themselves or is regarded by others as a teacher of divine will.",
+          "example": "He felt like a prophet of doom today."
+        },
+        {
+          "type": "word",
+          "in_text": "exhaustion",
+          "word": "exhaustion",
+          "meaning_ko": "탈진, 극심한 피로",
+          "definition_en": "A state of extreme physical or mental tiredness.",
+          "example": "She collapsed from pure exhaustion after work."
+        },
+        {
+          "type": "word",
+          "in_text": "unrealistic",
+          "word": "unrealistic",
+          "meaning_ko": "비현실적인",
+          "definition_en": "Not showing or accepting things as they really are.",
+          "example": "That goal sounds a bit unrealistic right now."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "wind up",
+          "word": "wind up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "To find yourself in a particular place or situation.",
+          "example": "We might wind up watching a sad movie."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "wake up",
+          "word": "wake up",
+          "meaning_ko": "정신을 차리다, 깨닫다",
+          "definition_en": "To become aware of a problem or reality.",
+          "example": "We need to wake up to climate issues."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring back",
+          "word": "bring back",
+          "meaning_ko": "다시 가져오다, 부활시키다",
+          "definition_en": "To cause something to return or become popular again.",
+          "example": "They want to bring back old traditions."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look forward",
+          "word": "look forward",
+          "meaning_ko": "기대하다",
+          "definition_en": "To feel pleased and excited about something that is going to happen.",
+          "example": "I look forward to the holidays."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "break down",
+          "word": "break down",
+          "meaning_ko": "분석하다, 설명하다",
+          "definition_en": "To divide something into smaller parts for clarity.",
+          "example": "Let us break down this difficult topic."
+        }
+      ],
+      "questions": [
+        "What are some of your favorite dystopian movies or books, and why do you like them?",
+        "Do you think watching dark stories helps you relax, or does it make you more stressed?",
+        "Why do you think society is so fascinated by stories about the end of the world?",
+        "If you could live in any fictional book or movie world, which one would you choose?",
+        "Do you agree that we need more hopeful utopian stories instead of dark warnings?"
+      ]
+    }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/free-24-hour-hotline-offers-christmas-carols-sung-live/wKAW2vk0EfG7n6PVpnry8g",
+    "title": "Free 24-Hour Hotline Offers Christmas Carols Sung Live",
+    "source": "engoo",
+    "published": "2026-12-23",
+    "level": 7,
+    "sent_date": "2026-12-25",
+    "message_id": "1585794748814327889",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Lifestyle",
+      "topic": "Lifestyle",
+      "title": "Singing Students Spread Holiday Joy Through A Free Hotline",
+      "deck": "Discover how a group of dedicated students keeps a cheerful musical tradition alive by taking song requests around the clock.",
+      "topic_ko": "따뜻한 연말을 만드는 전화 캐럴",
+      "summary_ko": "학생들이 24시간 동안 무료로 캐럴을 불러주는 특별한 연말 전화 서비스가 소개됩니다. 따뜻한 목소리로 사람들에게 행복을 전하는 이 멋진 전통에 대해 알아봅니다.",
+      "paragraphs": [
+        "The holiday season brings many wonderful traditions, but few are quite as charming as a live singing hotline. Every December, university students step up to run a special service that spreads festive cheer over the phone. People from all around the world can call in at any hour to request their favorite traditional holiday songs.",
+        "This delightful project is known as Dial-A-Carol, and it has a remarkably long history behind it. Students work in shifts around the clock to make sure that nobody misses out on the fun. When tired callers ring up late at night, they are often surprised by the bright and energetic voices welcoming them on the other end.",
+        "Running such a busy hotline requires plenty of patience, energy, and a genuine love for seasonal music. The singers often pick up requests for classic carols they have sung dozens of times before. Even when their throats start to hurt, they push through the fatigue to bring a smile to every single caller.",
+        "Many listeners find that hearing a real human voice sing a cheerful tune instantly melts away their daily stress. It is a wonderful reminder of how simple acts of kindness can brighten someone's cold winter evening. You do not need expensive gifts to make a stranger feel special when a simple song works wonders.",
+        "Would you ever call a live music hotline just to hear your favorite seasonal tunes? Sharing music with strangers might feel a bit unusual, but it certainly makes the winter months feel much warmer. Perhaps this unique holiday custom will inspire you to spread a little extra joy in your own community."
+      ],
+      "pull_quote": "This delightful project is known as Dial-A-Carol, and it has a remarkably long history behind it.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "hotline",
+          "word": "hotline",
+          "meaning_ko": "직통 전화",
+          "definition_en": "A direct telephone line set up for a specific service.",
+          "example": "I called the helpline to get some quick advice."
+        },
+        {
+          "type": "word",
+          "in_text": "festive",
+          "word": "festive",
+          "meaning_ko": "축제 기분의",
+          "definition_en": "Cheerful and celebratory, often relating to a holiday.",
+          "example": "The room was decorated with bright festive lights."
+        },
+        {
+          "type": "word",
+          "in_text": "delightful",
+          "word": "delightful",
+          "meaning_ko": "아주 유쾌한",
+          "definition_en": "Very pleasant, attractive, or enjoyable.",
+          "example": "We had a delightful chat over afternoon coffee."
+        },
+        {
+          "type": "word",
+          "in_text": "fatigue",
+          "word": "fatigue",
+          "meaning_ko": "피로",
+          "definition_en": "Extreme tiredness resulting from mental or physical exertion.",
+          "example": "She took a short break to overcome her afternoon fatigue."
+        },
+        {
+          "type": "word",
+          "in_text": "custom",
+          "word": "custom",
+          "meaning_ko": "풍습",
+          "definition_en": "A traditional way of behaving or doing something.",
+          "example": "Lighting candles on birthdays is a common custom."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "step up",
+          "word": "step up",
+          "meaning_ko": "나서다",
+          "definition_en": "To take action or increase efforts when needed.",
+          "example": "He decided to step up and help organize the event."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "ring up",
+          "word": "ring up",
+          "meaning_ko": "전화하다",
+          "definition_en": "To make a telephone call to someone.",
+          "example": "Feel free to ring me up whenever you are free."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pick up",
+          "word": "pick up",
+          "meaning_ko": "받다",
+          "definition_en": "To answer a telephone call.",
+          "example": "Nobody is answering the phone; let us try calling again."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "push through",
+          "word": "push through",
+          "meaning_ko": "밀고 나가다",
+          "definition_en": "To continue doing something difficult until it is finished.",
+          "example": "We need to push through this tough task together."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "melt away",
+          "word": "melt away",
+          "meaning_ko": "눈 녹듯 사라지다",
+          "definition_en": "To disappear slowly and completely.",
+          "example": "His worries seemed to melt away upon hearing the news."
+        }
+      ],
+      "questions": [
+        "What is your favorite holiday tradition to enjoy during the winter season?",
+        "Have you ever called a special hotline or service just for fun?",
+        "How do you think hearing a live song over the phone makes people feel?",
+        "Would you ever volunteer to sing or talk to strangers on a holiday hotline?",
+        "What are some simple ways people can spread joy in their local neighborhoods?"
+      ]
+    }
   }
 ]
