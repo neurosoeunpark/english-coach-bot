@@ -13982,5 +13982,353 @@
         "What are some simple ways people can spread joy in their local neighborhoods?"
       ]
     }
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cjy55lwvqpwyo",
+    "title": "Bonnie Tyler's family give 100 Christmas hampers to hospital staff who cared for her",
+    "source": "bbc",
+    "published": "2026-12-24",
+    "level": null,
+    "sent_date": "2026-12-26",
+    "message_id": "1586157116878618854",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Health",
+      "topic": "Health",
+      "title": "Family’s Festive Gift Honors Hospital Heroes",
+      "deck": "Bonnie Tyler’s loved ones sent 100 Christmas hampers to the Portuguese staff who cared for the singer, turning a sad farewell into a heartfelt celebration of gratitude.",
+      "topic_ko": "병원 직원에 대한 감사",
+      "summary_ko": "전설적인 가수 보니 타일러의 가족이 그녀를 치료한 포르투갈 병원 직원에게 100개의 크리스마스 선물을 전달했습니다. 이 선물은 의료진에 대한 감사와 따뜻한 연말 분위기를 전합니다.",
+      "paragraphs": [
+        "When news of Bonnie Tyler’s sudden passing spread, fans around the world sent their condolences. Yet, amid the sorrow, a different story emerged from Faro, Portugal: her family prepared a surprise for the hospital staff who looked after her during her final months. The gesture turned a tragic headline into a moment of collective kindness.",
+        "The family donated one hundred Christmas hampers, each packed with seasonal treats, a handwritten card, and a QR code linking to a song Tyler recorded just weeks before her death. Hospital de Faro called the bundles a “token of gratitude,” highlighting the personal connection between the singer, her husband Robert Sullivan, and the doctors who cared for her.",
+        "Sullivan stayed by Tyler’s side throughout her stay in the intensive care unit, a fact the hospital emphasized in its statement. The staff described the gifts as a “gesture of recognition and affection,” noting that such appreciation shines a light on the everyday dedication of healthcare professionals across the Algarve region.",
+        "Beyond the hampers, the story reminded us how small acts can lift spirits during the holiday rush. While many hospitals face staffing pressures, moments like these reinforce the idea that gratitude is a powerful medicine, especially when the world feels heavy with loss.",
+        "As the Christmas lights flickered in Faro, staff members opened their gifts with smiles, sharing stories of Tyler’s music and her love for the coastal town. The episode invites us to ask: how can we each spread a little extra kindness during the season, even in the simplest ways?"
+      ],
+      "pull_quote": "The gesture turned a tragic headline into a moment of collective kindness.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "gesture",
+          "word": "gesture",
+          "meaning_ko": "행동, 표시",
+          "definition_en": "an action that shows an intention or feeling",
+          "example": "His gesture showed sincere appreciation."
+        },
+        {
+          "type": "word",
+          "in_text": "bundles",
+          "word": "bundle",
+          "meaning_ko": "묶음",
+          "definition_en": "a collection of items wrapped together",
+          "example": "She handed me a bundle of scarves."
+        },
+        {
+          "type": "word",
+          "in_text": "dedication",
+          "word": "dedication",
+          "meaning_ko": "헌신",
+          "definition_en": "the quality of being committed to a task",
+          "example": "Her dedication impressed the whole team."
+        },
+        {
+          "type": "word",
+          "in_text": "recognition",
+          "word": "recognition",
+          "meaning_ko": "인정",
+          "definition_en": "acknowledgment of someone's effort or value",
+          "example": "He received recognition for his work."
+        },
+        {
+          "type": "word",
+          "in_text": "affection",
+          "word": "affection",
+          "meaning_ko": "애정",
+          "definition_en": "a gentle feeling of fondness",
+          "example": "She showed affection for her grandparents."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "turned a tragic headline into a moment",
+          "word": "turn up",
+          "meaning_ko": "바뀌다, 변하다",
+          "definition_en": "to change into something different",
+          "example": "The rain turned up the mood."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stayed by Tyler’s side",
+          "word": "stay by",
+          "meaning_ko": "곁에 머물다",
+          "definition_en": "to remain close to someone",
+          "example": "He stayed by her side all night."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "who looked after her",
+          "word": "look after",
+          "meaning_ko": "돌보다",
+          "definition_en": "to take care of someone",
+          "example": "Nurses look after patients daily."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "lights flickered in Faro",
+          "word": "light up",
+          "meaning_ko": "빛나다",
+          "definition_en": "to become bright or cheerful",
+          "example": "Her smile lit up the room."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "spread a little extra kindness",
+          "word": "spread out",
+          "meaning_ko": "퍼뜨리다",
+          "definition_en": "to distribute widely",
+          "example": "We spread out the blankets."
+        }
+      ],
+      "questions": [
+        "What small act of kindness could you give to a colleague during the holidays?",
+        "How do you feel when you receive a thank‑you gift at work?",
+        "Why do you think gratitude matters in healthcare settings?",
+        "If you could send a holiday message to a hospital, what would it say?",
+        "Do you think public figures’ families should share personal tributes publicly?"
+      ]
+    }
+  },
+  {
+    "url": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+    "title": "Dinosaurs: the best of 2026 research",
+    "source": "conversation",
+    "published": "2026-12-23",
+    "level": null,
+    "sent_date": "2026-12-26",
+    "message_id": "1586157129717383439",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Science",
+      "topic": "Science",
+      "title": "Unearthing Ancient Secrets in 2026",
+      "deck": "Exciting new fossil discoveries and smart scientific methods are completely changing how we understand the amazing lives of prehistoric dinosaurs today.",
+      "topic_ko": "2026년 공룡 연구와 새로운 발견",
+      "summary_ko": "2026년에는 전 세계 과학자들이 새로운 공룡 종류를 발견하고 첨단 분석법을 도입하며 공룡의 신비를 풀어가고 있습니다. 박물관 수장고와 먼 과거의 흔적 속에서 공룡에 관한 흥미로운 사실들이 계속해서 밝혀지고 있습니다.",
+      "paragraphs": [
+        "Prehistoric research keeps moving forward as experts identify dozens of new dinosaur types in 2026. Researchers spend countless hours studying the lives and deaths of these fascinating extinct creatures. While T. rex remains very famous, other incredible predators like Spinosaurus capture our attention today. Scientists constantly debate whether these giant carnivores spent their lives swimming in deep rivers or hunting near the water.",
+        "A wonderful new species of Spinosaurus with a unique crest was recently found in Niger. Experts call this creature a hell heron because it stalked giant fish along ancient river edges. Meanwhile, London researchers made amazing discoveries right inside their own museum basement. They studied old fossils that sat unstudied for decades, revealing a surprisingly rich diversity of ancient plant-eating herbivores.",
+        "Other researchers focus on solving big puzzles about dinosaur species by using clever statistical methods. By studying subtle differences in skull shapes, scientists can separate ancient animals that look very similar. This modern approach helps experts figure out whether minor bone variations represent totally different species or just normal population changes over time.",
+        "Finding preserved soft tissues like skin or blood cells is extremely rare and incredibly exciting for researchers. An international team recently claimed to find red blood cells inside the limb bones of a Brazilian dinosaur. Such breakthrough discoveries help scientists learn more about what these ancient animals were truly like when they walked the earth millions of years ago.",
+        "These wonderful ongoing discoveries show us that the prehistoric world still holds countless hidden secrets waiting outside. Whether you love fierce predators or gentle plant eaters, dinosaur science always sparks wonderful curiosity everywhere. Which newly discovered dinosaur species would you most want to learn about during a museum visit today?"
+      ],
+      "pull_quote": "Prehistoric research keeps moving forward as experts identify dozens of new dinosaur types in 2026.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "fleshed out",
+          "word": "fleshed",
+          "meaning_ko": "구체화된, 살이 붙은",
+          "definition_en": "Made fuller or more complete with added details",
+          "example": "We need more data before our plans are fleshed out."
+        },
+        {
+          "type": "word",
+          "in_text": "predator",
+          "word": "predator",
+          "meaning_ko": "포식자",
+          "definition_en": "An animal that naturally preys on others",
+          "example": "The lion is a skilled predator in the wild."
+        },
+        {
+          "type": "word",
+          "in_text": "diversity",
+          "word": "diversity",
+          "meaning_ko": "다양성",
+          "definition_en": "The state of being varied or having many different elements",
+          "example": "Our team values cultural diversity in the workplace."
+        },
+        {
+          "type": "word",
+          "in_text": "breakthrough",
+          "word": "breakthrough",
+          "meaning_ko": "획기적인 발전",
+          "definition_en": "A sudden, important advance or discovery",
+          "example": "Scientists announced a major breakthrough in cancer research."
+        },
+        {
+          "type": "word",
+          "in_text": "curiosity",
+          "word": "curiosity",
+          "meaning_ko": "호기심",
+          "definition_en": "A strong desire to know or learn something",
+          "example": "Children show endless curiosity about how things work."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pick up",
+          "word": "pick up",
+          "meaning_ko": "주워 올리다, 회복되다",
+          "definition_en": "To take hold of and lift up an object",
+          "example": "Please pick up that dropped pencil from the floor."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or solve something after thinking",
+          "example": "I need time to figure out this difficult math problem."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carry out",
+          "word": "carry out",
+          "meaning_ko": "수행하다, 실행하다",
+          "definition_en": "To perform or complete a task or activity",
+          "example": "Researchers will carry out the experiment tomorrow morning."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다, 언급하다",
+          "definition_en": "To draw attention to something important",
+          "example": "She wanted to point out a mistake in the report."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring up",
+          "word": "bring up",
+          "meaning_ko": "제기하다, 꺼내다",
+          "definition_en": "To mention a subject for discussion",
+          "example": "He decided to bring up the issue during the meeting."
+        }
+      ],
+      "questions": [
+        "What is your favorite dinosaur from movies or childhood books?",
+        "Why do you think dinosaurs remain so popular across all generations today?",
+        "Would you enjoy visiting a paleontology museum to see real fossils up close?",
+        "How do you imagine new technology will change scientific discoveries in the future?",
+        "If you could travel back in time to observe any dinosaur, which one would you choose?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+    "source": "npr",
+    "published": "2026-12-23",
+    "level": null,
+    "sent_date": "2026-12-26",
+    "message_id": "1586157141868286154",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Lifestyle",
+      "topic": "Lifestyle",
+      "title": "Why AI Toys Are Missing From Santa's Wish List This Year",
+      "deck": "Parents are thinking twice about interactive robot toys, choosing real human connections and simple playtime over digital companions.",
+      "topic_ko": "AI 장난감과 부모들의 고민",
+      "summary_ko": "최근 조사에 따르면 많은 부모들이 인공지능이 탑재된 장난감 구매를 망설이고 있습니다. 전문가들은 아이들이 진짜 사람과 소통하는 법을 배우는 것이 중요하다고 조언합니다.",
+      "paragraphs": [
+        "The holiday season brings wonderful gifts, but smart parents are making surprising choices this year. Interactive AI toys were once seen as cool gadgets to reduce screen time. However, recent surveys show that only a quarter of parents plan to buy them now. Many families feel quite uncomfortable with how these clever little robots try to act like human friends.",
+        "These plush toys and chatty robots are designed to capture a child's deep attachment. When a cute little alien toy says I love you, it feels sweet at first glance. Yet child experts worry about these fake relationships forming too early in life. Normal childhood growth depends heavily on real caregivers who understand what kids truly need each day.",
+        "Real human teachers and parents guide children gently through every new learning stage. They do not just hand over quick answers like a digital assistant would do. Instead, they help youngsters stand on their own feet with genuine patience. An AI chatbot simply cannot match that kind of personal and thoughtful emotional support.",
+        "Major advocacy groups have also stepped up to question the safety of these products. Some online platforms dropped the tested toys, while local leaders placed strict sales rules. Parents are waking up to the hidden risks of letting machines cuddle up to their kids. They prefer traditional games that bring families together without any Wi-Fi connection required.",
+        "As we enjoy cozy coffee chats about modern parenting, this trend gives us much to ponder. Technology touches almost every part of our daily lives, but some boundaries remain precious. Childhood should be filled with messy finger paints and real playground laughs. After all, no algorithm can ever replace a warm hug from a loving human friend."
+      ],
+      "pull_quote": "Parents are waking up to the hidden risks of letting machines cuddle up to their kids.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "cool gadgets",
+          "word": "gadget",
+          "meaning_ko": "도구, 전자기기",
+          "definition_en": "A small mechanical or electronic device or tool.",
+          "example": "This new kitchen gadget makes cooking so much easier."
+        },
+        {
+          "type": "word",
+          "in_text": "deep attachment",
+          "word": "attachment",
+          "meaning_ko": "애착, 애정",
+          "definition_en": "An affectionate feeling or connection toward someone or something.",
+          "example": "The puppy formed a strong attachment to its owner."
+        },
+        {
+          "type": "word",
+          "in_text": "real caregivers",
+          "word": "caregiver",
+          "meaning_ko": "보호자",
+          "definition_en": "A person who takes care of a child or sick person.",
+          "example": "Every child needs a supportive caregiver at home."
+        },
+        {
+          "type": "word",
+          "in_text": "no algorithm",
+          "word": "algorithm",
+          "meaning_ko": "알고리즘",
+          "definition_en": "A set of rules followed by a computer to solve problems.",
+          "example": "The video app uses a smart algorithm to suggest clips."
+        },
+        {
+          "type": "word",
+          "in_text": "some boundaries",
+          "word": "boundary",
+          "meaning_ko": "경계, 한계",
+          "definition_en": "A limit that defines what is acceptable or safe.",
+          "example": "Good friendships always respect personal boundaries."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "have also stepped up",
+          "word": "step up",
+          "meaning_ko": "나서다, 강화하다",
+          "definition_en": "To take action or increase efforts when needed.",
+          "example": "Volunteers stepped up to help clean the neighborhood."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "dropped the tested toys",
+          "word": "drop out",
+          "meaning_ko": "중단하다, 탈락하다",
+          "definition_en": "To stop taking part in something or remove an item.",
+          "example": "She decided to drop out of the cooking class."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "are waking up",
+          "word": "wake up",
+          "meaning_ko": "깨닫다",
+          "definition_en": "To become aware of a situation or problem.",
+          "example": "People are finally waking up to environmental issues."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cuddle up to",
+          "word": "cuddle up",
+          "meaning_ko": "1. 껴안다 2. 바짝 붙다",
+          "definition_en": "To press close to someone or something for comfort.",
+          "example": "The kitten loves to cuddle up on the sofa."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring families together",
+          "word": "bring together",
+          "meaning_ko": "모으다, 단결시키다",
+          "definition_en": "To cause people to gather or form a closer bond.",
+          "example": "Board game nights bring our family together every weekend."
+        }
+      ],
+      "questions": [
+        "What are some popular types of toys that children usually enjoy playing with today?",
+        "How do you feel about toys that use artificial intelligence to talk with kids?",
+        "Do you think chatting with a robot can ever replace talking to a real friend?",
+        "What was your absolute favorite toy when you were a little child?",
+        "How can parents balance modern technology and traditional playtime for their children?"
+      ]
+    }
   }
 ]
