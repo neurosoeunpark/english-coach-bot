@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-10-02",
-    "sent_at": "2026-10-02T09:40:23.659940+00:00",
-    "verbs": [
-      {
-        "verb": "sort out",
-        "meaning_ko": "해결하다, 정리하다",
-        "replaces": "solve",
-        "nuance_ko": "복잡한 문제나 혼란스러운 상황을 깔끔하게 정리하고 해결할 때 원어민들이 가장 즐겨 쓰는 표현입니다.",
-        "example": "We need to sort out this billing error before the end of the day.",
-        "my_line": "I had a scheduling conflict this week, but thankfully I managed to sort it out."
-      },
-      {
-        "verb": "run into",
-        "meaning_ko": "예상치 못한 문제에 부딪히다",
-        "replaces": "encounter",
-        "nuance_ko": "계획을 진행하던 중 예상치 못한 난관이나 문제를 우연히 맞닥뜨렸을 때 자연스럽게 사용할 수 있습니다.",
-        "example": "The development team ran into a major technical issue during the software update.",
-        "my_line": "I ran into a few unexpected problems while working on my project yesterday."
-      }
-    ]
-  },
-  {
     "date": "2026-10-05",
     "sent_at": "2026-10-05T09:40:18.789015+00:00",
     "verbs": [
@@ -1316,6 +1294,28 @@
         "nuance_ko": "힘든 일이나 병을 겪은 후 탄력 있게 원래 상태나 에너지로 되돌아올 때 생생하게 쓰입니다.",
         "example": "After catching a bad flu last week, it took me a few days to bounce back.",
         "my_line": "I usually need a good night of sleep to bounce back after a stressful week."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "sent_at": "2026-12-25T09:40:20.594770+00:00",
+    "verbs": [
+      {
+        "verb": "brush up on",
+        "meaning_ko": "다시 익히다, 실력을 되살리다",
+        "replaces": "practice",
+        "nuance_ko": "이미 배웠지만 오랫동안 쓰지 않아 녹슬어버린 지식이나 기술을 짧은 시간 안에 다시 끌어올릴 때 씁니다.",
+        "example": "I need to brush up on my presentation skills before the big conference next month.",
+        "my_line": "I am planning to brush up on my English conversation skills during the weekend."
+      },
+      {
+        "verb": "figure out",
+        "meaning_ko": "이해하다, 알아내다",
+        "replaces": "solve",
+        "nuance_ko": "복잡한 문제나 사람의 행동 원리를 골똘히 생각해서 마침내 답을 찾아냈을 때 자연스럽게 사용합니다.",
+        "example": "It took me a few hours to figure out how to use this new software.",
+        "my_line": "I am still trying to figure out the best way to manage my daily study schedule."
       }
     ]
   }
