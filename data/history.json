@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-10-05",
-    "sent_at": "2026-10-05T09:40:18.789015+00:00",
-    "verbs": [
-      {
-        "verb": "head out",
-        "meaning_ko": "출발하다, 외출하다",
-        "replaces": "leave",
-        "nuance_ko": "단순히 떠나는 것보다 집이나 사무실에서 목적지로 나서는 활기찬 뉘앙스를 줍니다.",
-        "example": "I always head out a bit early to avoid the heavy morning traffic.",
-        "my_line": "I usually head out for work around 8 AM to beat the rush hour."
-      },
-      {
-        "verb": "hold up",
-        "meaning_ko": "(교통 등으로) 지연되다, 꼼짝 못 하게 하다",
-        "replaces": "delay",
-        "nuance_ko": "예상치 못한 문제나 교통 체증 때문에 멈춰 서 있을 때 원어민들이 입버릇처럼 쓰는 표현입니다.",
-        "example": "Bad weather on the highway can seriously hold up your daily commute.",
-        "my_line": "My train got delayed today, and that really held up my morning schedule."
-      }
-    ]
-  },
-  {
     "date": "2026-10-06",
     "sent_at": "2026-10-06T09:40:21.976376+00:00",
     "verbs": [
@@ -1316,6 +1294,28 @@
         "nuance_ko": "복잡한 문제나 사람의 행동 원리를 골똘히 생각해서 마침내 답을 찾아냈을 때 자연스럽게 사용합니다.",
         "example": "It took me a few hours to figure out how to use this new software.",
         "my_line": "I am still trying to figure out the best way to manage my daily study schedule."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "sent_at": "2026-12-28T09:40:29.429920+00:00",
+    "verbs": [
+      {
+        "verb": "run into",
+        "meaning_ko": "예상치 못한 문제에 부딪히다",
+        "replaces": "encounter",
+        "nuance_ko": "계획이나 작업 중 뜻밖의 어려움을 마주쳤을 때 원어민들이 일상적으로 자주 쓰는 표현입니다.",
+        "example": "We might run into some technical issues while updating the software system.",
+        "my_line": "I ran into a big problem with my project schedule this morning."
+      },
+      {
+        "verb": "sort out",
+        "meaning_ko": "문제를 해결하다, 정리하다",
+        "replaces": "solve",
+        "nuance_ko": "복잡한 문제나 혼란스러운 상황을 차분히 정리해서 해결할 때 매우 자연스럽게 쓰입니다.",
+        "example": "Don't worry too much about the mistake because we can easily sort it out.",
+        "my_line": "I need to sort out several urgent issues at work by tomorrow afternoon."
       }
     ]
   }
