@@ -14330,5 +14330,353 @@
         "How can parents balance modern technology and traditional playtime for their children?"
       ]
     }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+    "title": "Autism’s many genetic causes may share a surprising biological connection",
+    "source": "sciencedaily",
+    "published": "2026-12-27",
+    "level": null,
+    "sent_date": "2026-12-29",
+    "message_id": "1587244089550835885",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Science",
+      "topic": "Science",
+      "title": "Unlocking The Hidden Cellular Clues Behind Brain Development",
+      "deck": "A fascinating new study reveals that despite diverse genetic causes, autism spectrum conditions share surprising common biological mechanisms during early growth.",
+      "topic_ko": "뇌 발달과 유전적 연결고리",
+      "summary_ko": "과학자들이 다양한 유전적 변이를 가진 자폐증이 어떻게 뇌 세포에서 유사한 생물학적 변화를 일으키는지 밝혀냈습니다. 최신 기술을 활용한 이번 연구는 미래의 의료 치료법 개발에 중요한 단서를 제공합니다.",
+      "paragraphs": [
+        "Scientists have long known that hundreds of genes are linked to autism spectrum conditions, yet understanding their exact impact on the developing brain remains a major challenge. Researchers often wonder whether these diverse genetic causes produce similar biological changes or if every mutation acts entirely on its own. A groundbreaking new study published in Nature now offers exciting clues by looking closely at hidden molecular patterns.",
+        "Led by Gaia Novarino at the Institute of Science and Technology Austria, a dedicated team set out to investigate these complex biological questions. As part of her doctoral research, Lena Schwarz compared molecular activity across multiple genetic models and developmental stages. To handle the massive amount of information, the team relied on a powerful modern technique called single-nucleus multi-omics sequencing.",
+        "This advanced method allows experts to examine several layers of biological data at the level of individual cell nuclei. By looking at DNA, RNA, and chemical modifications simultaneously, researchers can pinpoint exactly how specific cell types respond to genetic mutations. Such a detailed approach would have been virtually impossible a decade ago, making this technological leap truly remarkable for modern neuroscience.",
+        "Despite the wide variety of genes involved, the study uncovered that many of the same cell types and molecular processes were affected across different models. These fascinating similarities showed up most clearly during early brain development, even though each genetic model still displayed its own unique molecular signature. Such shared pathways suggest that future therapies might target common mechanisms rather than every single mutation.",
+        "Ultimately, these discoveries help bridge the gap between complex genetics and practical medical solutions for neurodevelopmental disorders. As researchers continue to break down mountains of biological data, our understanding of the human brain grows steadily clearer. What other hidden connections might modern science uncover as researchers peer deeper into our microscopic cells?"
+      ],
+      "pull_quote": "Despite the wide variety of genes involved, the study uncovered that many of the same cell types and molecular processes were affected across different models.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "mutations",
+          "word": "mutation",
+          "meaning_ko": "돌연변이",
+          "definition_en": "A permanent change in the DNA sequence of an organism.",
+          "example": "Scientists study genetic mutations to understand various health conditions."
+        },
+        {
+          "type": "word",
+          "in_text": "molecular",
+          "word": "molecular",
+          "meaning_ko": "분자의",
+          "definition_en": "Relating to molecules, which are groups of atoms bonded together.",
+          "example": "The researcher analyzed molecular activity in the cell samples."
+        },
+        {
+          "type": "word",
+          "in_text": "signature",
+          "word": "signature",
+          "meaning_ko": "특징, 서명",
+          "definition_en": "A distinctive pattern or characteristic that identifies something.",
+          "example": "Each disease has a unique molecular signature in the body."
+        },
+        {
+          "type": "word",
+          "in_text": "pathways",
+          "word": "pathway",
+          "meaning_ko": "경로, 회로",
+          "definition_en": "A series of actions among molecules in a cell that leads to a certain product or change.",
+          "example": "Researchers mapped the biological pathway to find new drug targets."
+        },
+        {
+          "type": "word",
+          "in_text": "groundbreaking",
+          "word": "breakthrough",
+          "meaning_ko": "획기적인 발견",
+          "definition_en": "An important discovery or development that helps solve a problem.",
+          "example": "The team celebrated a major breakthrough in cancer research."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "set out",
+          "word": "set out",
+          "meaning_ko": "착수하다, 출발하다",
+          "definition_en": "To start a journey or begin a deliberate task with a specific aim.",
+          "example": "The scientists set out to find a cure for the disease."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "looking at",
+          "word": "look at",
+          "meaning_ko": "~을 살펴보다",
+          "definition_en": "To examine or consider something carefully.",
+          "example": "We need to look at the data before making a decision."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "showed up",
+          "word": "show up",
+          "meaning_ko": "나타나다, 드러나다",
+          "definition_en": "To become visible or make an appearance.",
+          "example": "Clear patterns began to show up in the survey results."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "break down",
+          "word": "break down",
+          "meaning_ko": "분해하다, 분석하다",
+          "definition_en": "To divide something into smaller parts to make it easier to understand.",
+          "example": "The teacher tried to break down the complex scientific theory."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "peer into",
+          "word": "peer into",
+          "meaning_ko": "들여다보다",
+          "definition_en": "To look closely or search into something with curiosity.",
+          "example": "The microscope allows us to peer into tiny cells."
+        }
+      ],
+      "questions": [
+        "What do you find most fascinating about how modern technology helps scientists study the brain?",
+        "Why do you think researchers often look for shared patterns instead of studying every single detail separately?",
+        "How has advanced technology changed the way we discover new information in science and medicine?",
+        "If you could ask a scientist one question about their recent research, what would it be?",
+        "Do you believe that understanding genetic connections will lead to better treatments in the near future?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.ted.com/talks/tim_cernak_meet_the_chemists_saving_endangered_animals",
+    "title": "Meet the chemists saving endangered animals",
+    "source": "ted",
+    "published": "2026-12-17",
+    "level": null,
+    "sent_date": "2026-12-29",
+    "message_id": "1587244104947994814",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Health",
+      "topic": "Health",
+      "title": "How Chemistry Could Save Rare Animals From Extinction",
+      "deck": "Discover how innovative medicine is crossing from human healthcare into the wild to protect endangered species from disappearing forever.",
+      "topic_ko": "동물을 구하는 화학",
+      "summary_ko": "화학자 팀 서낙은 인간을 위해 약을 만들던 경험을 살려 멸종 위기에 처한 동물들을 위한 생명 구호 약품을 개발하고 있습니다. 과학의 발전이 어떻게 바다거북이나 파나마황금개구리 같은 생명들을 지켜내는지 알아봅니다.",
+      "paragraphs": [
+        "We live in a wonderful golden age of science and amazing technological progress today. However, many incredible animal species are still going extinct across our fragile planet. Scientists often struggle to figure out how to protect wildlife from sudden diseases and dangerous environmental threats. Luckily, clever researchers are starting to look at familiar problems through completely fresh and unexpected new eyes.",
+        "At TED2026, chemist Tim Cernak shared a fascinating idea that bridges human medicine and wildlife preservation. After spending a successful career inventing life-saving drugs for people, he decided to change direction. He noticed a major gap in modern conservation efforts and wanted to use his skills differently. This inspiring realization led him to create an exciting new scientific path called conservation chemistry.",
+        "This creative field aims to design powerful medicines specifically for vulnerable creatures facing the threat of extinction. Think about rare animals like sea turtles and bright Panamanian golden frogs struggling to survive in nature. Traditional conservation usually focuses only on protecting habitats and keeping animals safe from human harm. Bringing chemistry into the picture adds a vital tool to help sick wildlife heal.",
+        "Developing specialized drugs for unusual animal bodies is certainly not an easy task for any expert. Researchers must carefully figure out how different formulas affect various species without causing unexpected harm. As more scientists team up to back up these efforts, the medical possibilities begin to grow rapidly. People are starting to see that laboratory innovation can play a massive role in saving nature.",
+        "Could this clever blend of medicine and ecology completely change how we protect endangered wildlife tomorrow? Many experts believe that thinking outside traditional boundaries will help us solve some of our biggest environmental challenges. When brilliant minds point their talents toward helping animals, wonderful breakthroughs usually follow. What other unexpected areas do you think science should explore next to protect our natural world?"
+      ],
+      "pull_quote": "This creative field aims to design powerful medicines specifically for vulnerable creatures facing the threat of extinction.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "fragile planet",
+          "word": "fragile",
+          "meaning_ko": "취약한",
+          "definition_en": "easily broken or damaged, needing careful treatment",
+          "example": "Our planet has a fragile ecosystem that needs care."
+        },
+        {
+          "type": "word",
+          "in_text": "wildlife preservation",
+          "word": "preservation",
+          "meaning_ko": "보존",
+          "definition_en": "the act of keeping something safe from harm or destruction",
+          "example": "Wildlife preservation is important for future generations."
+        },
+        {
+          "type": "word",
+          "in_text": "vulnerable creatures",
+          "word": "vulnerable",
+          "meaning_ko": "취약한",
+          "definition_en": "exposed to the possibility of being attacked or harmed",
+          "example": "Young animals are especially vulnerable during winter."
+        },
+        {
+          "type": "word",
+          "in_text": "different formulas",
+          "word": "formula",
+          "meaning_ko": "공식, 제조법",
+          "definition_en": "a particular method or chemical mixture for making something",
+          "example": "The scientist tested a new formula in the lab."
+        },
+        {
+          "type": "word",
+          "in_text": "traditional boundaries",
+          "word": "boundary",
+          "meaning_ko": "경계",
+          "definition_en": "a line that marks the limits of an area or a concept",
+          "example": "Good research often pushes past traditional boundaries."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "알아내다",
+          "definition_en": "to understand or solve something after thinking about it",
+          "example": "I need to figure out this tricky puzzle."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look at",
+          "word": "look at",
+          "meaning_ko": "~을 바라보다",
+          "definition_en": "to turn your eyes toward something to see it",
+          "example": "Please look at the board for instructions."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "focus on",
+          "word": "focus on",
+          "meaning_ko": "~에 집중하다",
+          "definition_en": "to give attention to a particular thing",
+          "example": "We should focus on solving the main problem."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "back up",
+          "word": "back up",
+          "meaning_ko": "지지하다, 뒷받침하다",
+          "definition_en": "to give support or proof to an idea or person",
+          "example": "Data can back up your argument easily."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "end up",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "to finally be in a particular situation or place",
+          "example": "If you are not careful, you might end up lost."
+        }
+      ],
+      "questions": [
+        "What was the most surprising fact you learned about conservation chemistry from the article?",
+        "Why do you think protecting endangered animals is important for human life too?",
+        "If you were a scientist, which animal species would you want to help save first?",
+        "How can modern technology and medicine work better together to protect nature?",
+        "Do you think everyday people can do anything to support wildlife preservation in cities?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6080226/chestnuts-and-champagne-jacques-pepins-christmas-traditions",
+    "title": "Chestnuts and champagne: Jacques Pepin's Christmas traditions",
+    "source": "npr",
+    "published": "2026-12-25",
+    "level": null,
+    "sent_date": "2026-12-29",
+    "message_id": "1587244120173453516",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Food",
+      "topic": "Food",
+      "title": "Cooking Up Family Traditions With Jacques Pépin",
+      "deck": "The famous chef and his daughter share how holiday kitchen aromas and simple dishes bring generations of family together.",
+      "topic_ko": "가족과 함께 나누는 요리 추억",
+      "summary_ko": "유명 셰프 자크 펩과 그의 딸 클로딘이 크리스마스 요리의 추억과 향수가 어떻게 가족을 연결하는지 이야기합니다. 이들은 어릴 적 기억이 담긴 음식과 따뜻한 주방의 분위기를 나눕니다.",
+      "paragraphs": [
+        "Holiday celebrations are often filled with a web of wonderful memories stretching back to our childhood days. Famous French chef Jacques Pépin and his daughter Claudine recently shared their special family traditions in a delightful conversation. They talked about how cooking for Christmas is all about being together and remembering the past. For them, festive meals usually feature traditional dishes like a big bird, rich liver pâté, and sweet treats.",
+        "A wonderful holiday meal often starts long before anyone sits down at the dining table. Claudine explains that the very first thing you smell in the morning is fresh coffee filling the air. As the day goes on, the kitchen aromas evolve naturally as they start braising or roasting ingredients. Simple yet delicious items like warm bread with butter or potato leek soup make the day truly special.",
+        "Food smells play a powerful role because they can trigger vivid childhood feelings and emotions instantly. Jacques points out that the smell always comes first, long before you even taste the food. During his childhood during World War II, his father would sometimes return home for a couple of days. The wonderful smell of a roasted chicken or goose would immediately fill up the cozy house with joy.",
+        "Another classic holiday tradition in their family involves peeling and roasting chestnuts together in the oven. Jacques enthusiastically recommends making a simple chestnut purée or roasting them for family gatherings. These comforting scents and flavors serve as a big sign that the holidays have finally arrived. Sharing these simple pleasures helps generations connect and create new lasting memories around the table.",
+        "Every family has their own unique ways of celebrating the winter season with favorite foods and drinks. Whether you prefer elegant feasts or relaxed meals with loved ones, holiday cooking brings people closer together. What kind of special dishes or comforting smells make your own family gatherings feel truly complete?"
+      ],
+      "pull_quote": "All of our holiday celebrations are laced with a web of memories, often stretching back to our childhoods.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "traditions",
+          "word": "tradition",
+          "meaning_ko": "전통",
+          "definition_en": "A custom or belief passed down through generations.",
+          "example": "We have a family tradition of baking cookies together."
+        },
+        {
+          "type": "word",
+          "in_text": "aromas",
+          "word": "aroma",
+          "meaning_ko": "향기",
+          "definition_en": "A noticeable and usually pleasant smell.",
+          "example": "The sweet aroma of fresh bread filled the room."
+        },
+        {
+          "type": "word",
+          "in_text": "festive",
+          "word": "festive",
+          "meaning_ko": "축제 기분의",
+          "definition_en": "Cheerful and celebratory, suitable for a festival or holiday.",
+          "example": "They wore colorful sweaters to match the festive mood."
+        },
+        {
+          "type": "word",
+          "in_text": "childhood",
+          "word": "childhood",
+          "meaning_ko": "어린 시절",
+          "definition_en": "The period of time when a person is a child.",
+          "example": "She spent her happy childhood near the countryside."
+        },
+        {
+          "type": "word",
+          "in_text": "gatherings",
+          "word": "gatherings",
+          "meaning_ko": "모임",
+          "definition_en": "An assembly of people for a particular purpose.",
+          "example": "Weekend family gatherings are always full of laughter."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "sit down",
+          "word": "sit down",
+          "meaning_ko": "자리에 앉다",
+          "definition_en": "To take a seat.",
+          "example": "Please sit down and enjoy the meal with us."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "go on",
+          "word": "go on",
+          "meaning_ko": "계속되다",
+          "definition_en": "To continue happening or taking place.",
+          "example": "The fun party went on until midnight."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "fill up",
+          "word": "fill up",
+          "meaning_ko": "가득 채우다",
+          "definition_en": "To become completely full or to make something full.",
+          "example": "The delicious smell began to fill up the kitchen."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "bring people closer together",
+          "word": "bring together",
+          "meaning_ko": "모으다, 결속시키다",
+          "definition_en": "To cause people to unite or become friendly.",
+          "example": "Good food and music always bring people together."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "end up",
+          "word": "end up",
+          "meaning_ko": "결국 ~하게 되다",
+          "definition_en": "To finally reach a particular state or place.",
+          "example": "We ended up ordering pizza for dinner."
+        }
+      ],
+      "questions": [
+        "What was your favorite food memory from your own childhood?",
+        "Do you think food smells are the strongest trigger for old memories?",
+        "What traditional dishes does your family enjoy eating during the holidays?",
+        "Would you prefer to cook a big festive meal at home or go out to a restaurant?",
+        "Which holiday recipe would you love to learn how to make perfectly?"
+      ]
+    }
   }
 ]
