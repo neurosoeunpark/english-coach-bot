@@ -14678,5 +14678,353 @@
         "Which holiday recipe would you love to learn how to make perfectly?"
       ]
     }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10982984",
+    "title": "Hana donates vehicles to disability care facilities in expanding support program",
+    "source": "koreaherald",
+    "published": "2026-12-29",
+    "level": null,
+    "sent_date": "2026-12-30",
+    "message_id": "1587606498442485791",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Business",
+      "topic": "Business",
+      "title": "Wheels Of Change For Disability Care Facilities",
+      "deck": "Discover how a major financial group is driving positive social impact by providing specially equipped vehicles to support independent living.",
+      "topic_ko": "기업의 장애인 이동 지원 프로그램",
+      "summary_ko": "하나금융그룹이 장애인 복지시설의 이동 편의와 독립적인 삶을 돕기 위해 특장 차량을 기증했습니다. 이번 지원은 시설 이용자들이 더 넓은 세상과 소통하고 일상에 활력을 얻는 계기가 되고 있습니다.",
+      "paragraphs": [
+        "Getting around town can be surprisingly difficult for people living in disability care facilities. Many of these centers sit quietly on city outskirts where public transportation options are limited. This lack of access often leaves residents feeling isolated from the wider community. Local groups frequently look for creative ways to bridge this everyday gap and bring fresh energy into daily routines.",
+        "To tackle this issue, Hana Financial Group recently stepped up to help fifteen different welfare facilities. The organization expanded its vehicle donation program to include vocational, medical, and community rehabilitation centers. They carefully handed out a variety of useful cars, including compact models, electric vehicles, and special wheelchair lift options. These thoughtful choices aim to make travel much smoother for everyone involved.",
+        "Choosing the right locations took a careful review process managed by a panel of dedicated experts. They checked factors like resident numbers, severe disability ratios, and overall vehicle urgency. Facilities had to be operating for over three years to qualify for the recent support. This fair system ensures that aging transport fleets get replaced where they are needed most right now.",
+        "Chairman Ham Young-joo shared hopes that this friendly initiative goes far beyond basic transportation. The ultimate goal is bringing new vitality to lives and connecting individuals with exciting opportunities. By backing inclusive finance efforts, the group hopes to champion freedom of movement. Such practical assistance helps build a society where everyone can explore the world without unnecessary travel barriers.",
+        "Beyond handing over car keys, the organization runs several other warm social contribution projects throughout the year. These helpful programs range from thoughtful welfare facility renovations to creative art competitions. They also provide learning aids for youth and specialized vocational training assistance. It is wonderful to see how simple corporate actions can gradually open up brighter futures for local communities."
+      ],
+      "pull_quote": "We hope this initiative goes beyond providing transportation, bringing new vitality to the daily lives of people with disabilities and connecting them with more opportunities",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "outskirts",
+          "word": "outskirts",
+          "meaning_ko": "교외, 변두리",
+          "definition_en": "The parts of a town or city that are furthest from the center.",
+          "example": "They live on the quiet outskirts of the city."
+        },
+        {
+          "type": "word",
+          "in_text": "vitality",
+          "word": "vitality",
+          "meaning_ko": "활력",
+          "definition_en": "Energy and enthusiasm.",
+          "example": "Her speech was full of youthful vitality."
+        },
+        {
+          "type": "word",
+          "in_text": "initiative",
+          "word": "initiative",
+          "meaning_ko": "계획, 주도권",
+          "definition_en": "A new plan or process to achieve something or solve a problem.",
+          "example": "The company launched a new green initiative."
+        },
+        {
+          "type": "word",
+          "in_text": "barrier",
+          "word": "barrier",
+          "meaning_ko": "장벽, 장애물",
+          "definition_en": "A rule, problem, or situation that prevents something from happening.",
+          "example": "Language should never be a barrier to friendship."
+        },
+        {
+          "type": "word",
+          "in_text": "fleet",
+          "word": "fleet",
+          "meaning_ko": "차량 무리, 함대",
+          "definition_en": "A group of motor vehicles owned by a single company.",
+          "example": "The delivery company added new vans to its fleet."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look for",
+          "word": "look for",
+          "meaning_ko": "~을 찾다",
+          "definition_en": "To try to find something by searching.",
+          "example": "I am looking for my lost keys."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "step up",
+          "word": "step up",
+          "meaning_ko": "나서다, 강화하다",
+          "definition_en": "To increase an amount or effort to improve a situation.",
+          "example": "We need to step up our marketing efforts."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "hand out",
+          "word": "hand out",
+          "meaning_ko": "나눠주다",
+          "definition_en": "To distribute things to a group of people.",
+          "example": "The teacher will hand out the worksheets now."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "go beyond",
+          "word": "go beyond",
+          "meaning_ko": "~을 넘어서다",
+          "definition_en": "To be more than or better than something else.",
+          "example": "This service goes beyond simple customer support."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carrying out",
+          "word": "carry out",
+          "meaning_ko": "수행하다, 실행하다",
+          "definition_en": "To perform or complete a task or activity.",
+          "example": "Scientists carry out research in the laboratory."
+        }
+      ],
+      "questions": [
+        "How does having good transportation change the daily lives of people living in care facilities?",
+        "What challenges do you think people with mobility issues face in your own neighborhood?",
+        "Why do you think it is important for large financial companies to support local welfare projects?",
+        "If you could design a new community support program, what would it focus on and why?",
+        "How can everyday citizens contribute to making their local towns more accessible for everyone?"
+      ]
+    }
+  },
+  {
+    "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
+    "title": "How grassroots workers are taking back AI power",
+    "source": "restofworld",
+    "published": "2026-12-23",
+    "level": null,
+    "sent_date": "2026-12-30",
+    "message_id": "1587606513663615164",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "Grassroots Workers Are Building Their Own Local AI Tools",
+      "deck": "Workers and cooperatives around the world are creating ethical and local artificial intelligence models to challenge the dominance of Big Tech companies.",
+      "topic_ko": "풀뿌리 노동자들의 독자적 AI 구축",
+      "summary_ko": "브라질과 케냐 등지의 노동자 조합들이 거대 기술 기업에 맞서 자신들만의 윤리적인 AI 모델을 만들고 있습니다. 이들은 지역 사회의 필요에 맞춘 소형 오픈 모델을 통해 기술 주권을 되찾으려 합니다.",
+      "paragraphs": [
+        "Around the world, ordinary workers are starting to build their own unique artificial intelligence tools. In São Paulo, a local bookstore recently hosted a live demonstration of a clever homegrown chatbot. This project helps farmers answer difficult questions about soil health, crop production, and pest control easily. Although it looks tiny compared to ChatGPT, it represents a massive wave of grassroots technological change.",
+        "These inspiring projects ask a very important question about the future of digital innovation. Instead of letting giant global corporations control everything, workers and cooperatives want to take back the power. They believe that technology should serve local communities rather than extract value from them. People from Brazil to Kenya are stepping up to design systems that truly reflect their everyday needs and values.",
+        "At a special meeting in Bangkok, experts gathered to discuss the fascinating concept of the solidarity stack. This idea views artificial intelligence not as a single product but as an entire ecosystem. It includes everything from the natural resources used for computing to the human labor behind data labeling. Supporters argue that every single layer of this digital stack should belong to democratic public ownership.",
+        "Building these alternative tools has become much easier today because developers can use small open models on modest budgets. For example, cooperatives in Argentina build programs that safely remove personal data from court rulings before publication. Meanwhile, Maasai women in Tanzania turned their financial records into a data cooperative to secure local loans successfully. These creative solutions prove that localized technology can solve real community problems.",
+        "Despite these wonderful achievements, the movement still faces major challenges in everyday adoption and long-term survival. Many local unions and cash-strapped groups still rely on free commercial chatbots because they are convenient. However, having democratic ownership changes how people think about digital tools and solve difficult dilemmas. As more communities step up, they slowly figure out how to stand on their own feet technologically."
+      ],
+      "pull_quote": "These inspiring projects ask a very important question about the future of digital innovation.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "grassroots",
+          "word": "grassroots",
+          "meaning_ko": "풀뿌리의, 일반 민중의",
+          "definition_en": "involving ordinary people in a society or organization rather than leaders",
+          "example": "The grassroots campaign brought real change to our neighborhood."
+        },
+        {
+          "type": "word",
+          "in_text": "cooperative",
+          "word": "cooperative",
+          "meaning_ko": "협동조합",
+          "definition_en": "a farm, business, or other organization which is owned and run jointly by its members",
+          "example": "Local farmers formed a cooperative to sell their fresh organic produce."
+        },
+        {
+          "type": "word",
+          "in_text": "dominance",
+          "word": "dominance",
+          "meaning_ko": "우위, 지배",
+          "definition_en": "the state or condition of being more important, powerful, or successful than others",
+          "example": "The company maintained its market dominance for over a decade."
+        },
+        {
+          "type": "word",
+          "in_text": "ecosystem",
+          "word": "ecosystem",
+          "meaning_ko": "생태계",
+          "definition_en": "a complex network or interconnected system",
+          "example": "Startups need a supportive ecosystem to grow and succeed."
+        },
+        {
+          "type": "word",
+          "in_text": "sovereignty",
+          "word": "sovereignty",
+          "meaning_ko": "주권, 자주권",
+          "definition_en": "supreme power or authority, or self-governing statehood",
+          "example": "Countries strive to protect their digital sovereignty in the modern age."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "set up",
+          "word": "set up",
+          "meaning_ko": "설립하다, 마련하다",
+          "definition_en": "to create or arrange something",
+          "example": "They decided to set up a new club for book lovers."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepping up",
+          "word": "step up",
+          "meaning_ko": "나서다, 강화하다",
+          "definition_en": "to take action when there is a need or opportunity",
+          "example": "Volunteers need to step up and help with the community garden."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "rely on",
+          "word": "rely on",
+          "meaning_ko": "의존하다, 믿다",
+          "definition_en": "to depend on someone or something for help or support",
+          "example": "Many students rely on public transport to get to campus."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "to understand or find the answer to a problem",
+          "example": "She tried to figure out how to fix the broken printer."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stand on",
+          "word": "stand on",
+          "meaning_ko": "자립하다",
+          "definition_en": "to be independent and able to support oneself",
+          "example": "After graduation, he was finally ready to stand on his own feet."
+        }
+      ],
+      "questions": [
+        "Have you ever used a specialized chatbot or AI tool for a specific hobby or job?",
+        "Why do you think most people prefer using free commercial chatbots instead of local alternatives?",
+        "What are some advantages when ordinary workers own the technology they use every day?",
+        "How might local communities in your country benefit from building their own unique AI models?",
+        "Do you think small cooperatives can successfully compete against massive technology corporations in the future?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo",
+    "title": "Five of Clint Eastwood's essential films and how to watch them",
+    "source": "bbc",
+    "published": "2026-12-24",
+    "level": null,
+    "sent_date": "2026-12-30",
+    "message_id": "1587606528280633344",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Pop Culture",
+      "topic": "Pop Culture",
+      "title": "Celebrating The Cinematic Legacy Of A Hollywood Icon",
+      "deck": "Hollywood has been paying tribute to Clint Eastwood following his incredible life in film, celebrating the unforgettable characters he brought to the screen.",
+      "topic_ko": "클린트 이스트우드의 영화 세계",
+      "summary_ko": "할리우드의 전설적인 배우이자 감독인 클린트 이스트우드의 대표작들을 되돌아봅니다. 그의 다양한 연기 변신과 명작 영화들의 매력을 가볍게 살펴봅니다.",
+      "paragraphs": [
+        "Hollywood recently started paying tribute to Clint Eastwood, a legendary figure known as one of America's greatest actors and directors. Passing away at the age of ninety-six, he left behind an amazing collection of movies that generations of fans truly cherish. From his early days as a tough cowboy to his later roles as a gentle romantic, his incredible range always kept audiences completely hooked.",
+        "Many movie lovers first fell in love with his classic Western films, where he played ice-cool characters searching for hidden gold. These spaghetti Westerns combined nail-biting tension with unforgettable musical scores that still echo in our minds today. Famous directors often look back at these iconic scenes with deep admiration, drawing inspiration for their own modern thrillers and action blockbusters.",
+        "Later in his career, he stepped behind the camera to direct powerful dramas that challenged traditional storytelling norms. He managed to strip away the usual myths about frontier life to show raw, honest human emotions. Critics began to look past his tough-guy image and realized they were watching a true master of filmmaking shape the modern cinematic landscape with quiet confidence.",
+        "Even when playing a gritty detective on the busy streets of San Francisco, he brought a unique personal charm to every single scene. People loved quoting his memorable lines while debating the fine line between right and wrong. Of course, some stories sparked lively discussions among viewers, but that always made his filmography even more fascinating to explore over a cup of coffee.",
+        "Which of his classic movies would you pick for a cozy weekend film marathon with friends? Whether you prefer sweeping desert adventures or tender romantic dramas, his cinematic journey offers something special for every viewer. Let us dive into our favorite movie memories and share what makes these timeless stories worth watching all over again."
+      ],
+      "pull_quote": "From his early days as a tough cowboy to his later roles as a gentle romantic, his incredible range always kept audiences completely hooked.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "paying tribute",
+          "word": "tribute",
+          "meaning_ko": "헌정, 경의",
+          "definition_en": "An act or statement showing respect and gratitude.",
+          "example": "Fans paid a warm tribute to the retiring actor."
+        },
+        {
+          "type": "word",
+          "in_text": "truly cherish",
+          "word": "cherish",
+          "meaning_ko": "소중히 여기다",
+          "definition_en": "To care for something deeply and protect it lovingly.",
+          "example": "I will always cherish these wonderful childhood memories."
+        },
+        {
+          "type": "word",
+          "in_text": "deep admiration",
+          "word": "admire",
+          "meaning_ko": "존경하다, 감탄하다",
+          "definition_en": "To look at someone or something with warm approval.",
+          "example": "We all admire her dedication to learning new skills."
+        },
+        {
+          "type": "word",
+          "in_text": "frontier life",
+          "word": "frontier",
+          "meaning_ko": "개척지, 변방",
+          "definition_en": "The extreme limit of settled land beyond which wilderness begins.",
+          "example": "Early settlers faced many harsh challenges on the frontier."
+        },
+        {
+          "type": "word",
+          "in_text": "more fascinating",
+          "word": "fascinating",
+          "meaning_ko": "매혹적인",
+          "definition_en": "Extremely interesting and charming.",
+          "example": "She told us a fascinating story about her travels."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "Passing away",
+          "word": "pass away",
+          "meaning_ko": "세상을 떠나다, 사망하다",
+          "definition_en": "A polite expression for dying.",
+          "example": "His grandfather passed away peacefully last winter."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look back",
+          "word": "look back",
+          "meaning_ko": "되돌아보다, 회상하다",
+          "definition_en": "To think about something that happened in the past.",
+          "example": "We always look back on our school days with a smile."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepped behind",
+          "word": "step behind",
+          "meaning_ko": "~의 뒤로 가다",
+          "definition_en": "To move into a position behind something.",
+          "example": "She stepped behind the counter to help the customer."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "strip away",
+          "word": "strip away",
+          "meaning_ko": "벗겨내다, 제거하다",
+          "definition_en": "To remove outer layers to reveal what is underneath.",
+          "example": "The documentary tries to strip away the celebrity myths."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "dive into",
+          "word": "dive into",
+          "meaning_ko": "몰두하다, 빠져들다",
+          "definition_en": "To start doing something with enthusiasm.",
+          "example": "Let us dive into the main topic of our lesson today."
+        }
+      ],
+      "questions": [
+        "What is your favorite classic movie genre to watch on a lazy weekend?",
+        "Have you ever seen any famous Western films from Hollywood's golden era?",
+        "Do you prefer watching action-packed blockbusters or quiet romantic dramas?",
+        "Why do you think certain classic actors remain cultural icons for so many decades?",
+        "How do you usually choose a new movie or TV show to watch?"
+      ]
+    }
   }
 ]
