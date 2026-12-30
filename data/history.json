@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-10-07",
-    "sent_at": "2026-10-07T09:40:18.530429+00:00",
-    "verbs": [
-      {
-        "verb": "burn out",
-        "meaning_ko": "지쳐버리다, 번아웃되다",
-        "replaces": "get exhausted",
-        "nuance_ko": "과도한 일이나 스트레스로 인해 에너지가 완전히 바닥났을 때 일상적으로 자주 씁니다.",
-        "example": "If you work too many hours without a break, you will quickly burn out.",
-        "my_line": "I sometimes worry that I might burn out if I take on too many projects."
-      },
-      {
-        "verb": "calm down",
-        "meaning_ko": "진정하다",
-        "replaces": "relax",
-        "nuance_ko": "흥분하거나 화가 난 상태를 가라앉힐 때 가장 자연스럽게 쓰는 표현입니다.",
-        "example": "Take a deep breath and try to calm down before you make a decision.",
-        "my_line": "I usually listen to soft acoustic music to calm down after a stressful day."
-      }
-    ]
-  },
-  {
     "date": "2026-10-08",
     "sent_at": "2026-10-08T09:40:20.966869+00:00",
     "verbs": [
@@ -1316,6 +1294,28 @@
         "nuance_ko": "학습이나 업무 스케줄에서 계획보다 속도가 느려질 때 원어민들이 아주 자연스럽게 사용하는 표현입니다.",
         "example": "It is easy to fall behind on your study goals if you get too busy.",
         "my_line": "I sometimes fall behind on my reading goals when my work gets too hectic."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "sent_at": "2026-12-30T09:40:25.607814+00:00",
+    "verbs": [
+      {
+        "verb": "doze off",
+        "meaning_ko": "깜빡 잠들다",
+        "replaces": "fall asleep",
+        "nuance_ko": "의도치 않게 스르륵 잠에 빠져들 때 주로 쓰며, 낮이나 회의 중에 피곤해서 조는 상황에 딱 어울립니다.",
+        "example": "I always tend to doze off during long afternoon meetings at the office.",
+        "my_line": "I almost dozed off while watching a boring documentary on TV last night."
+      },
+      {
+        "verb": "burn out",
+        "meaning_ko": "번아웃되다, 진이 빠지다",
+        "replaces": "get exhausted",
+        "nuance_ko": "일에 너무 치여서 신체적·정신적으로 완전히 에너지가 바닥났을 때 원어민들이 일상적으로 쓰는 표현입니다.",
+        "example": "You need to take regular breaks so you do not burn out from working too hard.",
+        "my_line": "I felt like I was going to burn out after handling too many projects this week."
       }
     ]
   }
