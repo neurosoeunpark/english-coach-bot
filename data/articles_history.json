@@ -15026,5 +15026,353 @@
         "How do you usually choose a new movie or TV show to watch?"
       ]
     }
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+    "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+    "source": "bbc",
+    "published": "2026-12-24",
+    "level": null,
+    "sent_date": "2026-12-31",
+    "message_id": "1587968985549373535",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Arts",
+      "topic": "Arts",
+      "title": "Celebrating The Cinematic Legacy Of A Hollywood Icon",
+      "deck": "Looking back at the remarkable seven-decade journey of a legendary actor and director who reshaped the American Western forever.",
+      "topic_ko": "할리우드 거장의 영화적 유산",
+      "summary_ko": "이 글은 70년 동안 영화계에서 활약하며 서부극의 아이콘이 된 클린트 이스트우드의 삶과 연기 여정을 되돌아봅니다. 평탄치 않았던 초기 시절부터 할리우드 최고의 배우이자 감독이 되기까지의 흥미로운 이야기를 담고 있습니다.",
+      "paragraphs": [
+        "Hollywood has seen countless famous faces come and go, but few figures left as huge a mark as the legendary actor. Known for playing silent and morally complex characters, he became an unforgettable symbol of classic cinema. Over a career spanning seven incredible decades, he transformed from a struggling young worker into one of the most respected directors of the post-War era.",
+        "Born in San Francisco in 1930, his early life was far from glamorous as his family constantly moved around for work. Before stepping into the spotlight, he tried out various odd jobs including working as a lifeguard and a grocery assistant. Life took an unexpected turn when a studio executive spotted him on an army base and invited him to audition for a contract.",
+        "Despite getting his big break in the popular television series Rawhide, he often grew tired of playing the traditional nice guy. He wanted to break away from conventional roles and explore something much darker and more compelling. When Italian director Sergio Leone came looking for a fresh face, our actor jumped at the chance to reinvent the classic Western hero completely.",
+        "This bold collaboration introduced audiences to a quiet, cold-eyed anti-hero who relied on action rather than polite words to solve problems. With his signature poncho and cigar, he captured the imagination of moviegoers around the globe and quickly turned into a massive box office draw. Those iconic films proved that breaking away from safe choices can sometimes lead to incredible success.",
+        "Today, film fans continue to look back on his remarkable body of work with deep admiration and respect. How do modern actors manage to build such long-lasting careers in today's fast-paced entertainment world? Perhaps taking risks and daring to try unconventional paths remain the best secrets to staying relevant for decades."
+      ],
+      "pull_quote": "Over a career spanning seven incredible decades, he transformed from a struggling young worker into one of the most respected directors of the post-War era.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "countless",
+          "word": "countless",
+          "meaning_ko": "무수한, 셀 수 없이 많은",
+          "definition_en": "Too many to be counted; very many.",
+          "example": "She has read countless books about history."
+        },
+        {
+          "type": "word",
+          "in_text": "glamorous",
+          "word": "glamorous",
+          "meaning_ko": "화려한, 매력적인",
+          "definition_en": "Attractive in an exciting and special way.",
+          "example": "His job looks glamorous, but it is very hard work."
+        },
+        {
+          "type": "word",
+          "in_text": "unconventional",
+          "word": "unconventional",
+          "meaning_ko": "관습에 얽매이지 않는, 독창적인",
+          "definition_en": "Not based on what is generally done or believed.",
+          "example": "She has an unconventional approach to solving math problems."
+        },
+        {
+          "type": "word",
+          "in_text": "audiences",
+          "word": "audiences",
+          "meaning_ko": "관중, 시청자",
+          "definition_en": "The assembled spectators or listeners at a public event.",
+          "example": "The movie entertained audiences of all ages."
+        },
+        {
+          "type": "word",
+          "in_text": "admiration",
+          "word": "admiration",
+          "meaning_ko": "존경, 감탄",
+          "definition_en": "Respect and warm approval.",
+          "example": "I have great admiration for her dedication."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "come and go",
+          "word": "come and go",
+          "meaning_ko": "왔다 가다, 생겼다 사라지다",
+          "definition_en": "To arrive and depart continuously.",
+          "example": "Fashions come and go very quickly nowadays."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepping into",
+          "word": "step into",
+          "meaning_ko": "~에 들어가다, 나서다",
+          "definition_en": "To enter a particular state, role, or place.",
+          "example": "She is ready to step into her new management role."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "grew tired",
+          "word": "grow tired",
+          "meaning_ko": "증오하다, 싫증 나다",
+          "definition_en": "To become weary or bored of something.",
+          "example": "He grew tired of eating the same lunch every day."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "break away",
+          "word": "break away",
+          "meaning_ko": "떨어져 나오다, 탈피하다",
+          "definition_en": "To escape from someone or become independent.",
+          "example": "The young artist wanted to break away from traditional styles."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look back",
+          "word": "look back",
+          "meaning_ko": "회상하다, 되돌아보다",
+          "definition_en": "To think about something that happened in the past.",
+          "example": "We look back on our school days with great fondness."
+        }
+      ],
+      "questions": [
+        "What kind of movies or TV shows do you usually enjoy watching in your free time?",
+        "Have you ever seen any classic Western movies from the past?",
+        "Why do you think certain actors manage to stay famous for many decades?",
+        "Would you prefer a quiet life in the countryside or a busy life in a big city?",
+        "How important do you think it is for artists to take risks in their careers?"
+      ]
+    }
+  },
+  {
+    "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/",
+    "title": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+    "source": "restofworld",
+    "published": "2026-12-30",
+    "level": null,
+    "sent_date": "2026-12-31",
+    "message_id": "1587969002091581552",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "How Smart Tech Is Protecting Mountain Communities From Disasters",
+      "deck": "Smart technology and advanced weather forecasting methods are helping scientists protect mountain regions from dangerous and unexpected climate disasters.",
+      "topic_ko": "AI와 산악 재난 예보 기술",
+      "summary_ko": "기후 변화로 위기에 처한 히말라야 산맥에서 과학자들이 인공지능과 새로운 관측 기술을 활용해 재난 예보 정확도를 높이고 있습니다. 첨단 센서와 머신러닝이 어떻게 위험을 미리 감지하고 지역 주민들을 도울 수 있는지 살펴봅니다.",
+      "paragraphs": [
+        "Mountain glaciers around the world are shrinking rapidly as global temperatures continue to rise every single year. These massive frozen areas act as the main water source for billions of people living nearby. However, researchers are working with huge uncertainties because measuring snowfall in remote mountain peaks is extremely difficult. Traditional instruments often fail to capture accurate data due to harsh winds and limited power supplies in high altitudes.",
+        "To solve this problem, brilliant scientists at the British Antarctic Survey are turning to innovative technological solutions. Siddharth Gumber and his dedicated research team propose using mountain lakes as natural pressure-sensing surfaces. By placing standard water-pressure sensors directly on the lakebeds, they can record subtle changes in pressure when snow falls. This clever method provides much more reliable snowfall measurements over wide areas than older conventional gauges ever could.",
+        "In addition to smart pressure sensors, modern researchers are applying machine learning techniques to automate glacier mapping from satellite imagery. These advanced computer systems help experts process massive amounts of visual data much faster than human workers. By combining these fresh observations with sophisticated weather models, scientists finally obtain detailed maps showing seasonal snow accumulation. Such precise details reveal exactly where dangerous hot spots are forming across the mountain ranges.",
+        "Having accurate maps is absolutely crucial for giving local communities and tourists timely warnings before extreme events strike. Recent deadly floods in Nepal and Tibet tragically proved that every single minute matters when glaciers suddenly collapse. Better forecasting allows authorities to advise travelers to stay away and helps residents prepare for potential dangers. Technology successfully bridges the dangerous knowledge gap between unpredictable nature and vulnerable human populations living downstream.",
+        "While global climate talks face difficult challenges, local technological innovations offer a real ray of hope for the future. Researchers will continue to refine their computer models and deploy better sensors across fragile mountain ecosystems worldwide. People living near major river basins can look forward to safer days as smart forecasting systems keep improving. Could these advanced digital tools eventually become our best defense against sudden natural disasters in remote regions?"
+      ],
+      "pull_quote": "every single minute matters when glaciers suddenly collapse",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "uncertainties",
+          "word": "uncertainty",
+          "meaning_ko": "불확실성",
+          "definition_en": "a situation in which something is not known or certain",
+          "example": "There is much uncertainty about the future of the project."
+        },
+        {
+          "type": "word",
+          "in_text": "instruments",
+          "word": "instrument",
+          "meaning_ko": "기구, 장비",
+          "definition_en": "a tool or device used for delicate or scientific work",
+          "example": "The scientist checked every instrument before the experiment started."
+        },
+        {
+          "type": "word",
+          "in_text": "accumulation",
+          "word": "accumulation",
+          "meaning_ko": "축적, 쌓임",
+          "definition_en": "the process of getting more and more of something over time",
+          "example": "Snow accumulation on the roof can cause serious structural damage."
+        },
+        {
+          "type": "word",
+          "in_text": "crucial",
+          "word": "crucial",
+          "meaning_ko": "중대한, 결정적인",
+          "definition_en": "extremely important or necessary",
+          "example": "Good communication is crucial for a successful team project."
+        },
+        {
+          "type": "word",
+          "in_text": "vulnerable",
+          "word": "vulnerable",
+          "meaning_ko": "취약한",
+          "definition_en": "able to be easily hurt or harmed physically or emotionally",
+          "example": "Young plants are vulnerable to sudden frost in early spring."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "turning to",
+          "word": "turn to",
+          "meaning_ko": "의지하다, 향하다",
+          "definition_en": "to start using something or ask someone for help",
+          "example": "Many students turn to online videos when they need extra help."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "carried out",
+          "word": "carry out",
+          "meaning_ko": "수행하다, 실행하다",
+          "definition_en": "to perform or complete a task or activity",
+          "example": "The engineers will carry out safety tests on the bridge tomorrow."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stay away",
+          "word": "stay away",
+          "meaning_ko": "멀리하다, 가지 않다",
+          "definition_en": "to avoid going near a place or person",
+          "example": "Visitors must stay away from the construction site for safety."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "look forward to",
+          "word": "look forward to",
+          "meaning_ko": "고대하다, 기대하다",
+          "definition_en": "to feel pleased and excited about something that is going to happen",
+          "example": "I look forward to meeting your family this weekend."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "keep up",
+          "word": "keep up",
+          "meaning_ko": "유지하다, 따라잡다",
+          "definition_en": "to continue at the same speed or level",
+          "example": "It is hard to keep up with the latest fashion trends."
+        }
+      ],
+      "questions": [
+        "How do you usually find out about sudden weather changes or natural disasters in your area?",
+        "Why do you think measuring snowfall in high mountains is so difficult for scientists?",
+        "In what ways can artificial intelligence help protect communities from environmental dangers?",
+        "Do you think modern technology can solve most of our climate change problems?",
+        "How would you feel about traveling to mountainous regions that have risks of sudden glacier floods?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+    "title": "Scientists discover a surprisingly human trait in baboons",
+    "source": "sciencedaily",
+    "published": "2026-12-24",
+    "level": null,
+    "sent_date": "2026-12-31",
+    "message_id": "1587969017191207053",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Animals",
+      "topic": "Animals",
+      "title": "When Monkeys Choose Harder Puzzles Over Easy Snacks",
+      "deck": "An intriguing new study reveals that certain clever baboons willingly skip guaranteed food rewards just to tackle more challenging mental puzzles.",
+      "topic_ko": "원숭이의 호기심과 학습 동기",
+      "summary_ko": "프랑스의 연구진이 바보을 대상으로 실험한 결과, 일부 원숭이들은 쉬운 간식 대신 어려운 퍼즐을 자발적으로 선택하는 모습을 보여주었습니다. 이는 배움 자체를 즐기는 호기심이 인간에게만 국한되지 않을 수 있음을 시사합니다.",
+      "paragraphs": [
+        "Have you ever wondered if animals enjoy learning new things just for fun? Scientists have long known that many smart primates are curious about their surroundings. However, wanting to learn simply for the pure pleasure of discovery was previously documented only in humans. A fascinating recent experiment conducted by Noëmon Baudouin and colleagues now challenges this old idea.",
+        "The study involved twenty-two clever baboons living at a primatology station in France. Using a simple touchscreen, the monkeys could select from several tasks to earn food rewards. The challenges differed in difficulty, and the animals participated entirely of their own free will. Most of the monkeys generally favored the easiest challenge, picking it about two-thirds of the time.",
+        "Interestingly, two specific baboons named Mako and Lome displayed a surprisingly different pattern. Both showed a strong preference for much more demanding tasks, despite having access to easier alternatives. Their unusual behavior suggests that some animals are willing to sacrifice immediate benefits for a challenging experience. They seem to find the opportunity to improve their abilities deeply satisfying.",
+        "The researchers caution that their experiment involved a relatively small group of captive animals with extensive training. Further studies will help determine if similar behaviors appear among wild populations facing natural challenges. Still, these findings offer a wonderful glimpse into the curious minds of our primate relatives. Learning for the sake of learning might actually be a shared trait.",
+        "Would you prefer taking an easy route to get a reward, or would you pick a tough challenge just to test your skills? It is fun to think about why some individuals naturally crave mental stimulation. Grab your coffee and let us chat about what drives our own daily curiosity and motivation!"
+      ],
+      "pull_quote": "Both showed a strong preference for much more demanding tasks, despite having access to easier alternatives.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "curiosity",
+          "word": "curiosity",
+          "meaning_ko": "호기심",
+          "definition_en": "A strong desire to know or learn something new.",
+          "example": "Her natural curiosity led her to explore the forest."
+        },
+        {
+          "type": "word",
+          "in_text": "alternatives",
+          "word": "alternative",
+          "meaning_ko": "대안",
+          "definition_en": "Available as another possibility or choice.",
+          "example": "We need to find a better alternative plan."
+        },
+        {
+          "type": "word",
+          "in_text": "satisfying",
+          "word": "satisfaction",
+          "meaning_ko": "만족감",
+          "definition_en": "Fulfillment of one's wishes, expectations, or needs.",
+          "example": "Solving a difficult puzzle brings great satisfaction."
+        },
+        {
+          "type": "word",
+          "in_text": "populations",
+          "word": "population",
+          "meaning_ko": "개체군, 인구",
+          "definition_en": "A particular section or group of animals or people.",
+          "example": "The local bird population grew this spring."
+        },
+        {
+          "type": "word",
+          "in_text": "stimulation",
+          "word": "stimulation",
+          "meaning_ko": "자극",
+          "definition_en": "Action that rouses interest, enthusiasm, or mental activity.",
+          "example": "Good books provide wonderful mental stimulation."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "conducted",
+          "word": "carry out",
+          "meaning_ko": "수행하다",
+          "definition_en": "To perform or complete a task or experiment.",
+          "example": "Scientists carry out tests in the laboratory."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "determine",
+          "word": "find out",
+          "meaning_ko": "알아내다",
+          "definition_en": "To discover a fact or piece of information.",
+          "example": "Let us find out what time the cafe opens."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "caution",
+          "word": "point out",
+          "meaning_ko": "지적하다",
+          "definition_en": "To draw attention to something important.",
+          "example": "She was quick to point out the mistake."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "appear",
+          "word": "show up",
+          "meaning_ko": "나타나다",
+          "definition_en": "To become visible or make an appearance.",
+          "example": "New ideas often show up when you relax."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "think about",
+          "word": "figure out",
+          "meaning_ko": "이해하다, 알아내다",
+          "definition_en": "To understand or solve something by thinking.",
+          "example": "I need to figure out this tricky puzzle."
+        }
+      ],
+      "questions": [
+        "Do you think animals can genuinely feel happy when they solve a difficult problem?",
+        "Would you rather choose an easy task for a sure reward or a hard one for fun?",
+        "What is the most challenging puzzle or game you have ever tried to solve?",
+        "How do you keep yourself motivated when learning a brand new skill or language?",
+        "Why do you think some people enjoy mental challenges while others prefer relaxation?"
+      ]
+    }
   }
 ]
