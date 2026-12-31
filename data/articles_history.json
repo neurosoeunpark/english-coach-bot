@@ -15374,5 +15374,353 @@
         "Why do you think some people enjoy mental challenges while others prefer relaxation?"
       ]
     }
+  },
+  {
+    "url": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/",
+    "title": "China’s AI data center boom is drawing in non-tech companies — and debt",
+    "source": "restofworld",
+    "published": "2026-12-28",
+    "level": null,
+    "sent_date": "2027-01-01",
+    "message_id": "1588331305916047460",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Business",
+      "topic": "Business",
+      "title": "Traditional Businesses Chase The Tech Gold Rush",
+      "deck": "As economic growth slows down, non-tech companies in China are taking on heavy debt to build new data centers.",
+      "topic_ko": "전통 기업들의 AI 데이터센터 투자 열풍",
+      "summary_ko": "중국의 전통 기업들이 경기 둔화 속에서 AI 데이터센터 사업에 뛰어들며 막대한 부채를 떠안고 있습니다. 전문가들은 이러한 무리한 투자가 자원 낭비와 재정적 위험으로 이어질 수 있다고 경고합니다.",
+      "paragraphs": [
+        "Have you ever imagined a toy maker or a textile company diving headfirst into the tech world? Across China, traditional businesses are rushing to cash in on the current artificial intelligence boom by building new data centers. As the wider economy slows down, companies from various sectors are looking for fresh ways to find growth. They want to rent out computing power and tap into government support.",
+        "Over the past year, dozens of unexpected firms have announced ambitious plans to buy high-end chips and hardware. For instance, a well-known toy manufacturer and even a traditional medicine producer have jumped into this digital gold rush. Many of these businesses rely heavily on borrowed money to finance their grand projects. Unfortunately, this quick money grab is already showing serious signs of financial strain.",
+        "Several firms have been forced to cancel their expensive hardware deals halfway through the process. An aerospace equipment enterprise recently called off a massive server purchase because the supplier failed to deliver on time. Other kitchen appliance brands have scaled back their investments and cut the total value of their computing deals. Analysts point out that these sudden cancellations highlight deep financial risks.",
+        "Taking on huge loans can drastically change a company's financial health in a very short time. Some traditional firms expect their liability-to-asset ratios to skyrocket as they borrow millions to purchase servers. Experts explain that local companies have a long history of crowding into popular state-backed strategic industries. However, this trend often leads to an oversupply of less capable computing power alongside a shortage of advanced chips.",
+        "Ultimately, this widespread rush raises important questions about modern corporate strategy and sustainable growth. When struggling businesses chase trendy markets without proper preparation, they risk wasting precious capital on unused hardware. Will these high-stakes digital bets pay off, or will mounting debt catch up with them? It is fascinating to watch how traditional industries try to reinvent themselves in the digital age."
+      ],
+      "pull_quote": "Unfortunately, this quick money grab is already showing serious signs of financial strain.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "debt",
+          "word": "debt",
+          "meaning_ko": "부채",
+          "definition_en": "Money that is owed to someone else.",
+          "example": "They had to borrow money to pay off debt."
+        },
+        {
+          "type": "word",
+          "in_text": "capacity",
+          "word": "capacity",
+          "meaning_ko": "용량, 수용력",
+          "definition_en": "The amount that something can hold or produce.",
+          "example": "The factory increased its production capacity this year."
+        },
+        {
+          "type": "word",
+          "in_text": "imbalance",
+          "word": "imbalance",
+          "meaning_ko": "불균형",
+          "definition_en": "A situation where things are not equal or balanced.",
+          "example": "There is a growing imbalance between supply and demand."
+        },
+        {
+          "type": "word",
+          "in_text": "capital",
+          "word": "capital",
+          "meaning_ko": "자본",
+          "definition_en": "Wealth in the form of money or other assets.",
+          "example": "The startup needs more capital to grow."
+        },
+        {
+          "type": "word",
+          "in_text": "strain",
+          "word": "strain",
+          "meaning_ko": "부담, 압박",
+          "definition_en": "Pressure or tension on something.",
+          "example": "The project put a huge strain on our team."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "diving",
+          "word": "dive in",
+          "meaning_ko": "열정적으로 뛰어들다",
+          "definition_en": "To start doing something with great enthusiasm.",
+          "example": "Let us dive in and discuss the main points."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "cash in",
+          "word": "cash in",
+          "meaning_ko": "수익을 올리다, 이용하다",
+          "definition_en": "To make money from an event or situation.",
+          "example": "Many shops try to cash in on the holiday season."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "called off",
+          "word": "call off",
+          "meaning_ko": "취소하다",
+          "definition_en": "To decide that a planned event will not happen.",
+          "example": "They had to call off the meeting due to rain."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "scaled back",
+          "word": "scale back",
+          "meaning_ko": "규모를 줄이다",
+          "definition_en": "To make something smaller in size or amount.",
+          "example": "We need to scale back our expenses next month."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "catch up",
+          "word": "catch up",
+          "meaning_ko": "따라잡다, (문제가) 따라붙다",
+          "definition_en": "To reach the same level or stage as others.",
+          "example": "Hard work will eventually catch up with your stress levels."
+        }
+      ],
+      "questions": [
+        "Have you ever noticed traditional companies trying to start new tech businesses?",
+        "Why do you think non-tech businesses decide to invest in artificial intelligence?",
+        "What are some major risks when companies borrow too much money for projects?",
+        "How does a slowing economy usually change the way businesses make decisions?",
+        "Would you invest your own money in a trendy industry during hard times?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6090608/new-mexicos-spicy-take-on-holiday-cookies",
+    "title": "New Mexico's spicy take on holiday cookies",
+    "source": "npr",
+    "published": "2026-12-27",
+    "level": null,
+    "sent_date": "2027-01-01",
+    "message_id": "1588331319023239299",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Food",
+      "topic": "Food",
+      "title": "A Spicy Twist On Traditional Holiday Cookies",
+      "deck": "Discover how a charming bakery in Santa Fe gives classic shortbread a fiery upgrade with traditional red and green chile powders.",
+      "topic_ko": "뉴멕시코의 매콤한 홀리데이 쿠키",
+      "summary_ko": "뉴멕시코주의 전통 쿠키인 비스코치토에 칠레 가루를 더해 달콤하면서도 매콤한 맛을 즐기는 현지 문화를 소개합니다. 16세기부터 이어져 온 이 특별한 과자는 겨울철 사람들에게 포근한 추억과 즐거움을 선사합니다.",
+      "paragraphs": [
+        "Winter holidays bring many wonderful sweet treats that people love to enjoy together. While most festive cookies feature simple cinnamon and sugar, one unique state has a remarkably spicy take. In New Mexico, traditional holiday cookies get dusted with red and green chile powder. This unexpected combination adds a savory kick to a much-loved dessert.",
+        "Biscochitos are flaky shortbread cookies made with lard and a hint of anise. Spanish colonists first brought these delightful pastries to the region back in the sixteenth century. They quickly turned into a cherished regional favorite for weddings, family parties, and Christmas celebrations. By nineteen eighty-nine, the sweet treat officially became the state cookie.",
+        "Visitors walking into local bakeries can now try exciting modern variations alongside classic flavors. Some adventurous food lovers opt for cookies covered in green or red chili dust. This bold mix creates a wonderful balance of sweet and savory tastes. People who generally dislike overly sugary snacks often find this spicy version absolutely delicious.",
+        "Local bakery owners work hard to keep up with massive demand during the busy holiday season. They often bake thousands of these nostalgic cookies every single day. The comforting smell of spices and baking dough brings back warm childhood memories for many residents. It truly connects generations of families who grew up sharing these treats.",
+        "Would you ever dare to try a cookie seasoned with hot chili powder? Traditional recipes connect us deeply to local history and cultural heritage. Food often brings unexpected surprises when different flavor profiles come together in creative ways. Perhaps you might want to bake your own spicy batch this winter season."
+      ],
+      "pull_quote": "This unexpected combination adds a savory kick to a much-loved dessert.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "savory",
+          "word": "savory",
+          "meaning_ko": "짭조름한, 매콤한",
+          "definition_en": "Belonging to the category that is salty or spicy rather than sweet.",
+          "example": "I prefer savory snacks over sweet candy."
+        },
+        {
+          "type": "word",
+          "in_text": "flaky",
+          "word": "flaky",
+          "meaning_ko": "부서지기 쉬운, 층이 진",
+          "definition_en": "Consisting of thin small layers that break off easily.",
+          "example": "The fresh croissant was wonderfully buttery and flaky."
+        },
+        {
+          "type": "word",
+          "in_text": "colonists",
+          "word": "colonist",
+          "meaning_ko": "식민 개척자",
+          "definition_en": "A settler in or inhabitant of a colony.",
+          "example": "Early colonists built small wooden houses near the river."
+        },
+        {
+          "type": "word",
+          "in_text": "variations",
+          "word": "variation",
+          "meaning_ko": "변형, 각양각색",
+          "definition_en": "A slightly different version of something else.",
+          "example": "This cafe offers a tasty variation of apple pie."
+        },
+        {
+          "type": "word",
+          "in_text": "heritage",
+          "word": "heritage",
+          "meaning_ko": "유산, 전통",
+          "definition_en": "Traditions and qualities passed down from previous generations.",
+          "example": "They are very proud of their cultural heritage."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "brings back",
+          "word": "bring back",
+          "meaning_ko": "기억나게 하다, 되살리다",
+          "definition_en": "To cause someone to remember something from the past.",
+          "example": "Old photographs always bring back happy childhood memories."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "opt for",
+          "word": "opt for",
+          "meaning_ko": "~을 선택하다",
+          "definition_en": "To make a choice from a range of possibilities.",
+          "example": "I will opt for the green tea today."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "keep up",
+          "word": "keep up",
+          "meaning_ko": "~을 따라가다, 유지하다",
+          "definition_en": "To continue at the same rate or speed.",
+          "example": "It is hard to keep up with fast fashion trends."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "come together",
+          "word": "come together",
+          "meaning_ko": "모이다, 합쳐지다",
+          "definition_en": "To unite or merge into a coherent whole.",
+          "example": "All the puzzle pieces finally came together nicely."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "grew up",
+          "word": "grow up",
+          "meaning_ko": "성장하다, 어른이 되다",
+          "definition_en": "To develop from a child into an adult.",
+          "example": "She grew up in a small mountain town."
+        }
+      ],
+      "questions": [
+        "What is your favorite traditional snack or dessert from your hometown?",
+        "Do you prefer sweet foods or savory foods when you need a quick snack?",
+        "How do holiday foods and treats help create special family memories in Korea?",
+        "Would you be willing to try a cookie seasoned with spicy chili powder?",
+        "Why do you think traditional recipes are so important to local food culture?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10985086",
+    "title": "[Exclusive] BTS fans slam influencers over 3CE promos at Malaysian concerts. Brand says it gifted tickets",
+    "source": "koreaherald",
+    "published": "2026-12-31",
+    "level": null,
+    "sent_date": "2027-01-01",
+    "message_id": "1588331332629696515",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Fashion",
+      "topic": "Fashion",
+      "title": "When Beauty Brands And Concerts Collide On Social Media",
+      "deck": "Influencer marketing gets a reality check as fans debate the line between genuine concert excitement and hidden beauty product promos.",
+      "topic_ko": "뷰티 브랜드와 인플루언서 마케팅",
+      "summary_ko": "인플루언서들이 콘서트 영상에서 특정 화장품을 자주 노출하면서 숨은 광고 논란이 불거졌습니다. 브랜드 측은 티켓을 선물했을 뿐 강요는 없었다고 밝혔습니다.",
+      "paragraphs": [
+        "Imagine heading to a massive stadium concert to see your absolute favorite musical superstars perform live on stage. You capture the magical atmosphere on your phone and share the clips with online friends. Recently, a group of social media creators found themselves caught in a major online debate after doing exactly that during a popular world tour stop.",
+        "These popular internet personalities received free VIP concert tickets as part of a beauty brand event held in Kuala Lumpur. As they documented their exciting travels, followers noticed cosmetic items appearing repeatedly in their hotel rooms, airplane seats, and inside the bustling stadium venue. Viewers quickly started to point out these frequent appearances in the background of their personal videos.",
+        "Many dedicated music fans began to question whether these seemingly spontaneous concert vlogs were actually hidden advertisements. Some followers argued that mixing promotional beauty items with emotional live music experiences feels dishonest and misleading. They pointed out that honesty matters greatly when creators share their daily lives and favorite moments with loyal communities online.",
+        "The cosmetic company behind the event quickly stepped forward to address the growing wave of online criticism. Representatives clarified that they gifted tickets for a special product launch but never asked creators to feature the band or imply official partnerships. Even so, the heated discussion highlights how tricky modern brand collaborations can become in the digital age.",
+        "As social media continues to blur the lines between personal sharing and paid promotion, audiences are demanding much clearer labels. Whether you are reviewing skincare items or sharing festival memories, transparency is becoming the ultimate expectation. How do you usually figure out if an online recommendation is a genuine personal favorite or a sponsored post?"
+      ],
+      "pull_quote": "Imagine heading to a massive stadium concert to see your absolute favorite musical superstars perform live on stage.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "atmosphere",
+          "word": "atmosphere",
+          "meaning_ko": "분위기",
+          "definition_en": "The character, feeling, or mood of a place or situation.",
+          "example": "The cozy cafe had a warm and welcoming atmosphere."
+        },
+        {
+          "type": "word",
+          "in_text": "personalities",
+          "word": "personality",
+          "meaning_ko": "유명인, 개성",
+          "definition_en": "A well-known famous person, especially in entertainment or media.",
+          "example": "Several popular television personalities attended the charity event."
+        },
+        {
+          "type": "word",
+          "in_text": "spontaneous",
+          "word": "spontaneous",
+          "meaning_ko": "자발적인, 즉흥적인",
+          "definition_en": "Done or happening naturally, without being planned in advance.",
+          "example": "They made a spontaneous trip to the beach."
+        },
+        {
+          "type": "word",
+          "in_text": "partnerships",
+          "word": "partnership",
+          "meaning_ko": "협력 관계, 파트너십",
+          "definition_en": "A relationship between two people, organizations, or businesses.",
+          "example": "The two companies announced a new marketing partnership."
+        },
+        {
+          "type": "word",
+          "in_text": "transparency",
+          "word": "transparency",
+          "meaning_ko": "투명성",
+          "definition_en": "The quality of being open and honest without secrets.",
+          "example": "Customers appreciate transparency in business pricing policies."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figure out",
+          "word": "find out",
+          "meaning_ko": "알아내다, 이해하다",
+          "definition_en": "To discover or determine something by thinking or studying.",
+          "example": "I need to figure out this tricky puzzle."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepped forward",
+          "word": "step forward",
+          "meaning_ko": "나서다",
+          "definition_en": "To offer help or come to attention voluntarily.",
+          "example": "A generous witness stepped forward to help police."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "point out",
+          "word": "point out",
+          "meaning_ko": "지적하다, 언급하다",
+          "definition_en": "To direct attention toward something or someone.",
+          "example": "She pointed out a small typo in the report."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "mixing",
+          "word": "mix up",
+          "meaning_ko": "혼동하다, 섞다",
+          "definition_en": "To confuse two or more things or people.",
+          "example": "I always mix up their names because they look alike."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "caught",
+          "word": "catch up",
+          "meaning_ko": "따라잡다, (소식을) 나누다",
+          "definition_en": "To reach the same position as someone else or talk after time apart.",
+          "example": "Let us grab coffee and catch up this weekend."
+        }
+      ],
+      "questions": [
+        "How do you usually feel when you discover a favorite creator posted a hidden advertisement?",
+        "Have you ever bought a product simply because an online creator recommended it?",
+        "Why do you think young fans care so much about honesty in social media content?",
+        "What is the best way for brands and influencers to show transparency online?",
+        "Would you enjoy receiving free concert tickets in exchange for documenting a brand event?"
+      ]
+    }
   }
 ]
