@@ -1,27 +1,5 @@
 [
   {
-    "date": "2026-10-09",
-    "sent_at": "2026-10-09T09:40:20.943423+00:00",
-    "verbs": [
-      {
-        "verb": "run by",
-        "meaning_ko": "간단히 의견을 묻다, 상의하다",
-        "replaces": "discuss",
-        "nuance_ko": "공식적인 회의 전이나 결정을 내리기 전에 상대방에게 아이디어를 가볍게 공유하고 반응을 볼 때 원어민들이 자주 씁니다.",
-        "example": "Let me run this new schedule idea by my manager before we finalize it.",
-        "my_line": "I need to run my project proposal by my team leader this afternoon."
-      },
-      {
-        "verb": "step in",
-        "meaning_ko": "개입하다, 도와주다",
-        "replaces": "help",
-        "nuance_ko": "누군가 어려움을 겪고 있거나 문제가 생겼을 때 자원해서 도움을 주거나 상황을 수습하기 위해 나설 때 사용합니다.",
-        "example": "My colleague had to step in and help me finish the presentation on time.",
-        "my_line": "I had to step in when our team faced an unexpected technical issue yesterday."
-      }
-    ]
-  },
-  {
     "date": "2026-10-12",
     "sent_at": "2026-10-12T09:40:18.452741+00:00",
     "verbs": [
@@ -1316,6 +1294,28 @@
         "nuance_ko": "교통 체증이나 예상치 못한 문제로 인해 일이나 이동이 멈춰 서 있을 때 주로 수동태나 명사(hold-up)로 많이 쓰입니다.",
         "example": "A sudden heavy snowfall on the highway held up traffic for over two hours.",
         "my_line": "My commute was held up this morning because of a signal problem on the train."
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "sent_at": "2027-01-01T09:40:49.580046+00:00",
+    "verbs": [
+      {
+        "verb": "pull over",
+        "meaning_ko": "차를 길가에 대다",
+        "replaces": "stop the car",
+        "nuance_ko": "운전 중 도로가나 정차 가능한 곳에 잠시 차를 멈출 때 원어민들이 가장 자주 쓰는 표현입니다.",
+        "example": "The police officer asked the driver to pull over safely on the right side.",
+        "my_line": "I had to pull over to check my navigation app because I missed my exit."
+      },
+      {
+        "verb": "run into",
+        "meaning_ko": "(교통 체증 등에) 부딪히다",
+        "replaces": "encounter",
+        "nuance_ko": "예기치 못한 문제나 심한 교통 정체 속에 빠졌을 때 자연스럽게 사용할 수 있습니다.",
+        "example": "We always run into heavy traffic if we leave the house after eight.",
+        "my_line": "I usually run into terrible traffic jams whenever I drive to work on Monday mornings."
       }
     ]
   }
