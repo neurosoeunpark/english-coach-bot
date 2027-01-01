@@ -15722,5 +15722,353 @@
         "Would you enjoy receiving free concert tickets in exchange for documenting a brand event?"
       ]
     }
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
+    "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
+    "source": "sciencedaily",
+    "published": "2026-12-29",
+    "level": null,
+    "sent_date": "2027-01-02",
+    "message_id": "1588693713217917058",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Tech",
+      "topic": "Tech",
+      "title": "A Simple Trick Brings The Quantum Internet Closer To Reality",
+      "deck": "Researchers at Griffith University discovered that placing a quantum amplifier halfway along a communication channel could solve major signal loss problems.",
+      "topic_ko": "양자 인터넷과 기술 발전",
+      "summary_ko": "그리피스 대학교 연구진이 통신 채널 중간에 양자 증폭기를 배치하여 신호 손실 문제를 해결할 수 있는 새로운 방법을 발견했습니다. 이 실험 결과는 미래의 초안전 통신망 구축을 앞당기는 중요한 계기가 될 것입니다.",
+      "paragraphs": [
+        "Building a future quantum internet requires sending delicate information across very long distances without losing data. Signals naturally weaken as they travel through optical fibers, making long-range quantum communication a difficult challenge. Researchers at Griffith University recently tested an unexpected way to improve transmission success rates. By changing where they placed their equipment, they found a smart solution to a persistent problem.",
+        "Traditional communication methods usually try to boost a weakened signal after it has already traveled its full distance. However, the Griffith team figured out that things work much better when you strengthen the signal halfway along the journey. Placing a quantum amplifier right in the middle substantially increased the likelihood of successful signal transmission during their laboratory experiments.",
+        "Although moving the amplifier did not change the overall quality of the amplification process, it dramatically increased how often the transmission succeeded. This clever adjustment helps researchers get around a fundamental limit known as the direct transmission rate. Reaching this milestone usually demands extremely complex devices called quantum repeaters that scientists are still working hard to develop.",
+        "Unlike other complicated repeater-free approaches, this new method is not restricted just to secure key sharing. The successful findings were strongly supported by theoretical predictions from collaborators at The University of Queensland. Published in Science Advances, this breakthrough brings practical long-distance quantum communication one step closer to everyday reality for scientists around the world.",
+        "Future quantum networks will likely support ultra-secure communications and distributed quantum computing once engineers iron out the remaining technical hurdles. As research teams figure out how to set up these systems, we might see faster networks appear sooner than expected. How do you imagine our daily lives might change once quantum internet technology finally arrives in our homes?"
+      ],
+      "pull_quote": "Placing a quantum amplifier right in the middle substantially increased the likelihood of successful signal transmission during their laboratory experiments.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "substantially",
+          "word": "substantial",
+          "meaning_ko": "상당한, 많이",
+          "definition_en": "Large in amount, value, or importance.",
+          "example": "There was a substantial increase in website traffic."
+        },
+        {
+          "type": "word",
+          "in_text": "persistent",
+          "word": "persistent",
+          "meaning_ko": "지속적인, 끈질긴",
+          "definition_en": "Continuing firmly over a long period of time.",
+          "example": "She found a solution to a persistent technical issue."
+        },
+        {
+          "type": "word",
+          "in_text": "likelihood",
+          "word": "likelihood",
+          "meaning_ko": "가능성",
+          "definition_en": "The chance of something happening.",
+          "example": "The likelihood of rain is quite high today."
+        },
+        {
+          "type": "word",
+          "in_text": "fundamental",
+          "word": "fundamental",
+          "meaning_ko": "근본적인, 핵심적인",
+          "definition_en": "Forming a necessary base or core of an system.",
+          "example": "Understanding math is fundamental to learning coding."
+        },
+        {
+          "type": "word",
+          "in_text": "milestone",
+          "word": "milestone",
+          "meaning_ko": "중요한 단계[이정표]",
+          "definition_en": "An important event in the development of something.",
+          "example": "Graduating college is a major milestone in life."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "figured out",
+          "word": "figure out",
+          "meaning_ko": "알아내다, 이해하다",
+          "definition_en": "To understand or solve something by thinking.",
+          "example": "I need to figure out how this app works."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "get around",
+          "word": "get around",
+          "meaning_ko": "피하다, 극복하다",
+          "definition_en": "To deal with a problem or avoid a difficulty.",
+          "example": "We found a clever way to get around the rule."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "iron out",
+          "word": "iron out",
+          "meaning_ko": "해결하다, 원만히 처리하다",
+          "definition_en": "To solve a problem or settle differences.",
+          "example": "Let us iron out the details before our meeting."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "set up",
+          "word": "set up",
+          "meaning_ko": "설치하다, 준비하다",
+          "definition_en": "To arrange or organize something for use.",
+          "example": "He helped me set up my new computer."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "brings",
+          "word": "bring about",
+          "meaning_ko": "야기하다, 초래하다",
+          "definition_en": "To make something happen.",
+          "example": "New technology often brings about major changes."
+        }
+      ],
+      "questions": [
+        "What was the main problem that quantum signals faced over long distances?",
+        "How did the researchers solve the signal loss problem during their experiments?",
+        "Why is exceeding the direct transmission rate considered a significant achievement?",
+        "How do you think faster quantum internet might change our everyday digital lives?",
+        "Would you like to work in cutting-edge tech research like quantum physics? Why or why not?"
+      ]
+    }
+  },
+  {
+    "url": "https://engoo.com/app/daily-news/article/be-direct-no-emoji-what-to-avoid-in-work-emails/svHllgttEfGQzC8dl-ylzQ",
+    "title": "Be Direct, No Emoji: What to Avoid in Work Emails",
+    "source": "engoo",
+    "published": "2026-12-28",
+    "level": 8,
+    "sent_date": "2027-01-02",
+    "message_id": "1588693727478554766",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Work",
+      "topic": "Work",
+      "title": "Why Your Work Emails Should Skip the Emojis",
+      "deck": "Discover why dropping casual emojis and exclamation marks for direct, professional language can completely change how your colleagues perceive your daily messages.",
+      "topic_ko": "직장 이메일 작성법",
+      "summary_ko": "업무용 이메일에서 이모지와 과도한 캐주얼 표현을 피하고 명확하고 전문적인 언어를 사용해야 하는 이유를 알아봅니다. 직장인들이 더 신뢰감 있는 소통을 할 수 있도록 돕는 실용적인 팁을 소개합니다.",
+      "paragraphs": [
+        "Have you ever spent way too long staring at your inbox, wondering if using an emoji makes you look too casual? Sending messages at the office can sometimes feel like walking through a minefield of digital etiquette rules. Many young professionals want to come across as friendly, so they load up their updates with cute symbols and bright punctuation marks. However, stepping back to look at the bigger picture reveals why a simpler approach usually wins out in the end.",
+        "Recent discussions suggest that sticking to direct and professional language is honestly the safest bet for workplace emails. When you drop those cheerful emojis and unnecessary exclamation marks, your core message instantly becomes much clearer to read. People do not have to guess your mood because your words speak for themselves with confidence and clarity. Stripping away the extra fluff helps you build stronger professional respect among your teammates from day one.",
+        "Of course, figuring out this balance can definitely wear you down if you overthink every single word you type. You might worry that keeping things strictly professional will make you sound cold or distant to your favorite coworkers. Yet, setting aside casual habits does not mean you have to turn into a robot behind your screen. It simply means focusing on respectful phrasing that lets your actual competence shine through without any silly distractions getting in the way.",
+        "Think about how much time you might save if you stop second-guessing every punctuation mark before hitting send. Instead of stressing over whether a smiley face is appropriate for your boss, you can just spell out your thoughts clearly. This straightforward habit prevents annoying misunderstandings that often pop up when digital text lacks proper tone indicators. Ultimately, clear communication stands out as the ultimate superpower in any busy modern office environment.",
+        "How often do you catch yourself adding extra exclamation marks just to sound polite in your messages? Maybe it is time to try cleaning up your drafts and see how people respond to a more direct style. Are you willing to give up your favorite emojis during work hours to sound more professional? Let us chat about your own email habits and find out what works best for your daily office routine."
+      ],
+      "pull_quote": "Clear communication stands out as the ultimate superpower in any busy modern office environment.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "etiquette",
+          "word": "etiquette",
+          "meaning_ko": "예절, 에티켓",
+          "definition_en": "The customary code of polite behavior in society or among members of a profession.",
+          "example": "Good email etiquette helps you look professional at work."
+        },
+        {
+          "type": "word",
+          "in_text": "professional",
+          "word": "professional",
+          "meaning_ko": "전문적인",
+          "definition_en": "Relating to or belonging to a profession with high standards.",
+          "example": "She always maintains a professional attitude in meetings."
+        },
+        {
+          "type": "word",
+          "in_text": "competence",
+          "word": "competence",
+          "meaning_ko": "능력, 역량",
+          "definition_en": "The ability to do something successfully or efficiently.",
+          "example": "His technical competence impressed the manager during the project."
+        },
+        {
+          "type": "word",
+          "in_text": "misunderstandings",
+          "word": "misunderstanding",
+          "meaning_ko": "오해",
+          "definition_en": "A failure to understand something correctly.",
+          "example": "Clear instructions prevent any misunderstanding among team members."
+        },
+        {
+          "type": "word",
+          "in_text": "routine",
+          "word": "routine",
+          "meaning_ko": "일과, 루틴",
+          "definition_en": "A sequence of actions regularly followed.",
+          "example": "Checking emails is the first task in my morning routine."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "come across",
+          "word": "come across",
+          "meaning_ko": "인상을 주다",
+          "definition_en": "To make a particular impression.",
+          "example": "He wants to come across as confident in the interview."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "load up",
+          "word": "load up",
+          "meaning_ko": "가득 채우다",
+          "definition_en": "To fill something with a large amount of things.",
+          "example": "Do not load up your schedule with too many meetings."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "stepping back",
+          "word": "step back",
+          "meaning_ko": "한 발 물러서서 보다",
+          "definition_en": "To stop and think about a situation from a broader perspective.",
+          "example": "Step back and look at the whole project plan."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "wear you down",
+          "word": "wear down",
+          "meaning_ko": "지치게 하다",
+          "definition_en": "To make someone feel tired and exhausted over time.",
+          "example": "Stressful deadlines can wear you down quickly."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "pop up",
+          "word": "pop up",
+          "meaning_ko": "불쑥 나타나다",
+          "definition_en": "To appear or happen suddenly or unexpectedly.",
+          "example": "New problems always pop up when least expected."
+        }
+      ],
+      "questions": [
+        "How do you usually feel when someone sends you a work email without any punctuation or greetings?",
+        "Do you think using emojis in professional messages makes people look friendlier or less competent?",
+        "Have you ever experienced a funny or awkward misunderstanding because of a poorly worded text?",
+        "What are some simple rules you follow to keep your workplace communication clear and polite?",
+        "Would you find it difficult to completely stop using emojis and exclamation marks at work?"
+      ]
+    }
+  },
+  {
+    "url": "https://www.koreaherald.com/article/10985383",
+    "title": "Seoul’s ‘bread pilgrimages’ win over tourists",
+    "source": "koreaherald",
+    "published": "2026-12-31",
+    "level": null,
+    "sent_date": "2027-01-02",
+    "message_id": "1588693741797904465",
+    "channel_id": "1554702336193208435",
+    "card": {
+      "type": "generated",
+      "kicker": "Food",
+      "topic": "Food",
+      "title": "Why International Travelers Are Obsessed With Seoul's Bakeries",
+      "deck": "Forget traditional sightseeing because international visitors are now exploring the vibrant streets of Seoul on delicious daily bread pilgrimages.",
+      "topic_ko": "서울의 빵지순례 열풍",
+      "summary_ko": "외국인 관광객들이 서울의 유명 빵집을 찾아 줄을 서며 한국의 독특한 베이커리 문화를 즐기고 있습니다. 단순한 관광을 넘어 현지인의 일상을 체험하는 새로운 여행 트렌드로 자리 잡았습니다.",
+      "paragraphs": [
+        "For many food lovers, discovering a signature pastry can be reason enough to travel across an entire city. International visitors in Seoul are now joining locals on popular bread pilgrimages, seeking out trendy bakeries and queuing for hours. Foreign card spending at local bakeries has grown significantly over the past year, showing that snacks often beat out traditional sightseeing.",
+        "This tasty trend is spreading far beyond standard tourist hubs into quiet residential districts. While Seongsu-dong remains a massive hotspot for eager foodies, neighborhood spots across the capital are also welcoming curious travelers. Visitors often map out their favorite stops after watching viral videos on social media, eager to jump right into the lively local foodie scene.",
+        "Experts explain that modern Korean bakeries offer much more than a quick bite to eat. These stylish spaces focus heavily on cozy atmospheres, unique interior designs, and creative local ingredients. People love to hang out, take aesthetic photos, and soak up the relaxing vibes while enjoying fresh treats with a cup of coffee.",
+        "This exciting phenomenon highlights how everyday lifestyles can easily turn into unforgettable travel experiences. Instead of just checking off famous landmarks, travelers want to eat what locals eat and live like residents. Standing in long lines together creates a fun shared moment that brings different cultures closer over warm, delicious pastries.",
+        "Would you be willing to wait in a very long line just to try a viral pastry? Many travelers say the wait is totally worth it when a sweet reward is waiting at the end. What is the most memorable bakery treat you have ever discovered during your own travels?"
+      ],
+      "pull_quote": "Foreign card spending at local bakeries has grown significantly over the past year, showing that snacks often beat out traditional sightseeing.",
+      "vocab": [
+        {
+          "type": "word",
+          "in_text": "signature",
+          "word": "signature",
+          "meaning_ko": "대표적인, 시그니처의",
+          "definition_en": "characteristic of a particular person, group, or thing",
+          "example": "This cafe is famous for its signature chocolate cake."
+        },
+        {
+          "type": "word",
+          "in_text": "hotspot",
+          "word": "hotspot",
+          "meaning_ko": "인기 있는 장소",
+          "definition_en": "a popular and busy place for a particular activity",
+          "example": "The new rooftop bar is a major weekend hotspot."
+        },
+        {
+          "type": "word",
+          "in_text": "aesthetic",
+          "word": "aesthetic",
+          "meaning_ko": "미적인, 보기 좋은",
+          "definition_en": "concerned with beauty or the appreciation of beauty",
+          "example": "She loves taking aesthetic photos of her morning coffee."
+        },
+        {
+          "type": "word",
+          "in_text": "phenomenon",
+          "word": "phenomenon",
+          "meaning_ko": "현상",
+          "definition_en": "a fact or situation that is observed to happen",
+          "example": "Viral food trends become a global phenomenon very quickly."
+        },
+        {
+          "type": "word",
+          "in_text": "landmark",
+          "word": "landmark",
+          "meaning_ko": "랜드마크, 주요 명소",
+          "definition_en": "an object or feature of a landscape or town that is easily seen",
+          "example": "The old stone bridge is the town's most famous landmark."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "beat out",
+          "word": "beat out",
+          "meaning_ko": "~를 이기다, 능가하다",
+          "definition_en": "to defeat someone in a competition or comparison",
+          "example": "Fresh local snacks easily beat out standard sightseeing tours."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "spreading far",
+          "word": "spread out",
+          "meaning_ko": "퍼지다, 분산되다",
+          "definition_en": "to cover a larger area over time",
+          "example": "The trendy cafes are spreading out across the city."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "hang out",
+          "word": "hang out",
+          "meaning_ko": "시간을 보내다",
+          "definition_en": "to spend time relaxing or socializing informally",
+          "example": "Friends love to hang out at quiet neighborhood coffee shops."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "soak up",
+          "word": "soak up",
+          "meaning_ko": "~을 마음껏 즐기다, 흡수하다",
+          "definition_en": "to experience something enjoyable with great pleasure",
+          "example": "We sat on the terrace to soak up the morning sun."
+        },
+        {
+          "type": "phrasal_verb",
+          "in_text": "check off",
+          "word": "check off",
+          "meaning_ko": "목록을 지워가다, 확인하다",
+          "definition_en": "to mark an item on a list as completed",
+          "example": "She likes to check off places on her travel bucket list."
+        }
+      ],
+      "questions": [
+        "Have you ever waited in a long line for a trendy food item?",
+        "What kind of atmosphere do you usually look for in a good cafe?",
+        "Do you prefer visiting famous tourist landmarks or exploring quiet local neighborhoods?",
+        "Why do you think sharing food photos on social media has become so popular?",
+        "If you could create your own signature pastry, what ingredients would you use?"
+      ]
+    }
   }
 ]
